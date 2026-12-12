@@ -1,0 +1,671 @@
+warning: 'kingfisher': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/kingfisher/Sources/Info.plist
+Building for debugging...
+[Pre-planning 1 / 124]
+[Planning deferred tasks]
+[1 / 6] Kingfisher
+[2 / 7] Kingfisher
+[3 / 8] Kingfisher
+[7 / 11] Kingfisher_Kingfisher
+[13 / 22] Kingfisher
+/RESEARCH_ROOT/kingfisher/Sources/General/ImageSource/AVAssetImageDataProvider.swift:146:79: warning: 'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead. [#DeprecatedDeclaration]
+144 |         }
+145 | #else
+146 |         guard let destination = CGImageDestinationCreateWithData(mutableData, kUTTypeJPEG, 1, nil) else {
+    |                                                                               `- warning: 'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead. [#DeprecatedDeclaration]
+147 |             return nil
+148 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[14 / 22] Kingfisher
+[15 / 22] Kingfisher
+/RESEARCH_ROOT/kingfisher/Sources/General/KingfisherManager.swift:875:53: warning: 'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope [#ImplicitStrongCapture]
+ 859 |                 forcedExtension: options.forcedExtension,
+ 860 |                 callbackQueue: .untouch
+ 861 |             ) { originalImageCacheType in
+     |               |- note: 'self' implicitly strongly captured here
+     |               `- note: add 'self' as a capture list item to silence
+ 862 |                 let canAcceptDiskCache = !options.fromMemoryCacheOrRefresh
+ 863 |                 let canUseOriginalImageCache =
+     :
+ 873 |                         context: context,
+ 874 |                         options: options,
+ 875 |                         fallbackToDownload: { [weak self] in
+     |                                                     |- warning: 'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope [#ImplicitStrongCapture]
+     |                                                     `- note: explicitly assign the capture list item to silence
+ 876 |                             guard let self else { return }
+ 877 |                             _ = self.loadAndCacheImage(
+
+[#ImplicitStrongCapture]: <https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture>
+[17 / 22] Kingfisher
+[18 / 22] Kingfisher
+/RESEARCH_ROOT/kingfisher/Sources/Image/Image.swift:348:57: warning: 'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead. [#DeprecatedDeclaration]
+346 |         let info: [String: Any] = [
+347 |             kCGImageSourceShouldCache as String: true,
+348 |             kCGImageSourceTypeIdentifierHint as String: kUTTypeGIF
+    |                                                         `- warning: 'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead. [#DeprecatedDeclaration]
+349 |         ]
+350 |         #endif
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[20 / 23] Kingfisher
+[21 / 23] ResearchRepro-product
+[24 / 26] ResearchRepro-product
+[28 / 29] ResearchRepro-product
+[31 / 31] ResearchRepro-product
+[32 / 32] Kingfisher-product
+Build complete! (35,97 sec)
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite ResearchRepro started.
+􀟈  Test cancellationBeforeAttachmentIsRemembered() started.
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 0
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 1
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 2
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 3
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 4
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 5
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 6
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 7
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 8
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 9
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 10
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 11
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 12
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 13
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 14
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 15
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 16
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 17
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 18
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 19
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 20
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 21
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 22
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 23
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 24
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 25
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 26
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 27
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 28
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 29
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 30
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 31
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 32
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 33
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 34
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 35
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 36
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 37
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 38
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 39
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 40
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 41
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 42
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 43
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 44
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 45
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 46
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 47
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 48
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 49
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 50
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 51
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 52
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 53
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 54
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 55
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 56
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 57
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 58
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 59
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 60
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 61
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 62
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 63
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 64
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 65
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 66
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 67
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 68
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 69
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 70
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 71
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 72
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 73
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 74
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 75
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 76
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 77
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 78
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 79
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 80
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 81
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 82
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 83
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 84
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 85
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 86
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 87
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 88
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 89
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 90
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 91
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 92
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 93
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 94
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 95
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 96
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 97
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 98
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() recorded an issue at ResearchRepro.swift:28:13: Expectation failed: underlying.isCancelled
+􀄵  cancel-before-attach iteration 99
+􀄵  underlying.isCancelled → false
+􀄵    underlying → Task<(), Never>(_task: (Opaque Value))
+􀄵      _task → (Opaque Value)
+􀄵    isCancelled → false
+􀢄  Test cancellationBeforeAttachmentIsRemembered() failed after 0.006 seconds with 100 issues.
+􀟈  Test cancellationAfterAttachmentControl() started.
+􁁛  Test cancellationAfterAttachmentControl() passed after 0.001 seconds.
+􀟈  Test noCancellationControl() started.
+􁁛  Test noCancellationControl() passed after 0.001 seconds.
+􀢄  Suite ResearchRepro failed after 0.007 seconds with 100 issues.
+􀢄  Test run with 3 tests in 1 suite failed after 0.007 seconds with 100 issues.
+Note: Some test targets reported failures:
+  - ResearchRepro (Swift Testing)

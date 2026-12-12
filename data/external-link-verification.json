@@ -1,0 +1,61 @@
+{
+  "checked_on": "2026-12-12",
+  "method": "HTTP GET with redirects; existence, not content validation",
+  "checks": [
+    {
+      "url": "https://clang.llvm.org/docs/ThreadSanitizer.html",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://clang.llvm.org/docs/ThreadSanitizer.html"
+    },
+    {
+      "url": "https://cseweb.ucsd.edu/~yiying/RustStudy-PLDI20.pdf",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://cseweb.ucsd.edu/~yiying/RustStudy-PLDI20.pdf"
+    },
+    {
+      "url": "https://forums.swift.org/t/pitch-split-continuation/90096",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://forums.swift.org/t/pitch-split-continuation/90096"
+    },
+    {
+      "url": "https://gaoyu-cn.github.io/paper/2017-ase-nodecb.pdf",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://gaoyu-cn.github.io/paper/2017-ase-nodecb.pdf"
+    },
+    {
+      "url": "https://mbagherz.bitbucket.io/lab-correct-software/papers/akka-actor-bugs.pdf",
+      "verified": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate (_ssl.c:1129)>",
+      "web_tool_readable": true,
+      "note": "Direct local TLS verification failed; web tool opened the same 32-page PDF on 2026-12-12. Local certificate-chain issue remains recorded."
+    },
+    {
+      "url": "https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/concurrency-bugs.pdf",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://www.cs.columbia.edu/~junfeng/08fa-e6998/sched/readings/concurrency-bugs.pdf"
+    },
+    {
+      "url": "https://www.eecg.utoronto.ca/~yuan/papers/fse11.pdf",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://www.eecg.utoronto.ca/~yuan/papers/fse11.pdf"
+    },
+    {
+      "url": "https://www.swift.org/blog/swift-5.10-released/",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://www.swift.org/blog/swift-5.10-released/"
+    },
+    {
+      "url": "https://www.usenix.org/system/files/osdi22-sethi.pdf",
+      "verified": true,
+      "http_status": 200,
+      "resolved_url": "https://www.usenix.org/system/files/osdi22-sethi.pdf"
+    }
+  ]
+}

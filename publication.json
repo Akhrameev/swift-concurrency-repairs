@@ -1,20 +1,28 @@
 {
   "title": "What Swift Concurrency Repairs Actually Guarantee",
-  "version": "1.0",
-  "date": "2026-11-06",
+  "version": "1.1",
+  "date": "2026-12-12",
   "authors": [
-    "Ehsan Azish"
+    "Ehsan Azish",
+    "Pavel Akhrameev"
   ],
   "arxiv": null,
-  "zenodo": "https://doi.org/10.5281/zenodo.24005436",
+  "zenodo": null,
   "github": "https://github.com/EhsanAzish80/swift-concurrency-repairs",
   "html": "https://3nsofts.com/insights/swift-concurrency-repair-guarantees",
-  "pdf": "https://3nsofts.com/research/swift-concurrency-repairs/swift-concurrency-repairs-v1.0.pdf",
+  "pdf": "report/swift-concurrency-repairs-v1.1.pdf",
   "swift_forums": "https://forums.swift.org/t/pitch-split-continuation/90096/15",
-  "repository_pdf": "https://github.com/EhsanAzish80/swift-concurrency-repairs/blob/main/report/swift-concurrency-repairs-v1.0.pdf",
+  "repository_pdf": "https://github.com/EhsanAzish80/swift-concurrency-repairs/blob/v1.1/report/swift-concurrency-repairs-v1.1.pdf",
   "licenses": {
     "report_and_data": "CC-BY-4.0",
     "scripts_and_original_fixtures": "MIT",
     "third_party": "original licenses preserved"
-  }
+  },
+  "status": "review preparation; not released",
+  "previous_version": {
+    "version": "1.0",
+    "zenodo": "https://doi.org/10.5281/zenodo.24005436",
+    "pdf": "report/swift-concurrency-repairs-v1.0.pdf"
+  },
+  "release_tasks": "After merge: tag v1.1.0; Zenodo new version under existing concept DOI, adding both creators; Swift Forums update. No publication authorized in this PR."
 }

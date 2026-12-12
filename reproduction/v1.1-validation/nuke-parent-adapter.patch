@@ -1,0 +1,156 @@
+diff --git a/Package.swift b/Package.swift
+index 41af88b4..a031420f 100644
+--- a/Package.swift
++++ b/Package.swift
+@@ -23,3 +23,5 @@ let package = Package(
+         .target(name: "NukeExtensions", dependencies: ["Nuke"])
+     ]
+ )
++
++package.targets.append(.testTarget(name: "CommitValidation", dependencies: ["Nuke"], path: "Tests", sources: ["Helpers", "Mocks", "NukeTests/ImagePipelineTests/ImagePipelineDelegateTests.swift"], resources: [.process("Resources")]))
+diff --git a/Tests/Helpers/Helpers.swift b/Tests/Helpers/Helpers.swift
+index 35c93e51..b257dc99 100644
+--- a/Tests/Helpers/Helpers.swift
++++ b/Tests/Helpers/Helpers.swift
+@@ -19,7 +19,7 @@ private final class BundleToken {}
+ // Test data.
+ enum Test {
+     static func url(forResource name: String, extension ext: String) -> URL {
+-        let bundle = Bundle(for: BundleToken.self)
++        let bundle = Bundle.module
+         return bundle.url(forResource: name, withExtension: ext)!
+     }
+ 
+diff --git a/Tests/Helpers/NukeExtensions.swift b/Tests/Helpers/NukeExtensions.swift
+index e248b848..1dc67919 100644
+--- a/Tests/Helpers/NukeExtensions.swift
++++ b/Tests/Helpers/NukeExtensions.swift
+@@ -5,7 +5,7 @@
+ import Foundation
+ import Nuke
+ 
+-extension ImagePipeline.Error: @retroactive Equatable {
++extension ImagePipeline.Error: Equatable {
+     public static func == (lhs: ImagePipeline.Error, rhs: ImagePipeline.Error) -> Bool {
+         switch (lhs, rhs) {
+         case (.dataMissingInCache, .dataMissingInCache),
+@@ -26,7 +26,7 @@ extension ImagePipeline.Error: @retroactive Equatable {
+     }
+ }
+ 
+-extension ImageTask.Event: @retroactive Equatable {
++extension ImageTask.Event: Equatable {
+     public static func == (lhs: ImageTask.Event, rhs: ImageTask.Event) -> Bool {
+         switch (lhs, rhs) {
+         case let (.progress(lhs), .progress(rhs)):
+@@ -41,7 +41,7 @@ extension ImageTask.Event: @retroactive Equatable {
+     }
+ }
+ 
+-extension ImageResponse: @retroactive Equatable {
++extension ImageResponse: Equatable {
+     public static func == (lhs: ImageResponse, rhs: ImageResponse) -> Bool {
+         return lhs.image === rhs.image
+     }
+diff --git a/Tests/Helpers/TestExpectation.swift b/Tests/Helpers/TestExpectation.swift
+index f5b0f047..8e0b82d2 100644
+--- a/Tests/Helpers/TestExpectation.swift
++++ b/Tests/Helpers/TestExpectation.swift
+@@ -219,6 +219,35 @@ func waitForCancellation(of operation: TaskQueue.Operation, while action: () ->
+     operation.onCancelled = nil
+ }
+ 
++/// A one-shot gate: `wait()` suspends until someone calls `open()`. Use it to
++/// hold code at a known suspension point while the test does something else.
++final class AsyncGate: @unchecked Sendable {
++    private let lock = NSLock()
++    private var isOpen = false
++    private var waiters: [UnsafeContinuation<Void, Never>] = []
++
++    init() {}
++
++    func open() {
++        let waiters = lock.withLock { () -> [UnsafeContinuation<Void, Never>] in
++            isOpen = true
++            defer { self.waiters = [] }
++            return self.waiters
++        }
++        for waiter in waiters { waiter.resume() }
++    }
++
++    func wait() async {
++        await withUnsafeContinuation { continuation in
++            let isOpen = lock.withLock { () -> Bool in
++                if !self.isOpen { waiters.append(continuation) }
++                return self.isOpen
++            }
++            if isOpen { continuation.resume() }
++        }
++    }
++}
++
+ /// A simple mutable reference wrapper for use in test closures.
+ final class Ref<T>: @unchecked Sendable {
+     var value: T
+diff --git a/Tests/NukeTests/ImagePipelineTests/ImagePipelineDelegateTests.swift b/Tests/NukeTests/ImagePipelineTests/ImagePipelineDelegateTests.swift
+index 7af5e346..6bbdc436 100644
+--- a/Tests/NukeTests/ImagePipelineTests/ImagePipelineDelegateTests.swift
++++ b/Tests/NukeTests/ImagePipelineTests/ImagePipelineDelegateTests.swift
+@@ -132,6 +132,39 @@ struct ImagePipelineDelegateTests {
+         }
+     }
+ 
++    @Test(arguments: [false, true])
++    func cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue: Bool) async throws {
++        // GIVEN a delegate that suspends inside `willLoadData`
++        let entered = AsyncGate(), proceed = AsyncGate()
++        delegate.willLoadDataEntered = entered
++        delegate.willLoadDataProceed = proceed
++
++        var request = Test.request
++        if skipDataLoadingQueue {
++            request.options.insert(.skipDataLoadingQueue)
++        }
++
++        // WHEN the task is cancelled while `willLoadData` is suspended
++        let task = pipeline.imageTask(with: request)
++        let response = Task { try await task.response }
++        await entered.wait()
++        task.cancel()
++        await drainPipeline()
++        proceed.open()
++        await #expect(throws: ImagePipeline.Error.cancelled) {
++            try await response.value
++        }
++        await drainPipeline()
++
++        // THEN the data loading never starts and the queue slot is released
++        #expect(dataLoader.createdTaskCount == 0)
++        #expect(await pipeline.configuration.dataLoadingQueue.operationCount == 0)
++    }
++
++    private func drainPipeline() async {
++        await Task { @ImagePipelineActor in }.value
++    }
++
+     @Test func willLoadDataIsNotCalledForCustomDataFetch() async throws {
+         // GIVEN a request using a custom data fetch closure
+         let request = ImageRequest(id: "test", data: {
+@@ -154,6 +187,8 @@ private final class MockImagePipelineDelegate: ImagePipeline.Delegate, @unchecke
+     var willLoadDataRequest: URLRequest?
+     var urlRequestModifier: ((URLRequest) -> URLRequest)?
+     var willLoadDataError: Error?
++    var willLoadDataEntered: AsyncGate?
++    var willLoadDataProceed: AsyncGate?
+ 
+     func cacheKey(for request: ImageRequest, pipeline: ImagePipeline) -> String? {
+         request.userInfo["imageId"] as? String
+@@ -170,6 +205,8 @@ private final class MockImagePipelineDelegate: ImagePipeline.Delegate, @unchecke
+     ) async throws -> URLRequest {
+         willLoadDataCallCount += 1
+         willLoadDataRequest = urlRequest
++        willLoadDataEntered?.open()
++        await willLoadDataProceed?.wait()
+         if let error = willLoadDataError { throw error }
+         return urlRequestModifier?(urlRequest) ?? urlRequest
+     }

@@ -1,0 +1,25 @@
+warning: 'kingfisher': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/kingfisher/Sources/Info.plist
+Building for debugging...
+[Using on-disk description]
+[1 / 22]
+[3 / 15] ResearchRepro-product
+[4 / 15] ResearchRepro-product
+[7 / 18] ResearchRepro-product
+[12 / 18] ResearchRepro-product
+[14 / 18] ResearchRepro-product
+[15 / 18] ResearchRepro-product
+[16 / 18] ResearchRepro-product
+Build complete! (13,47 sec)
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite ResearchRepro started.
+􀟈  Test cancellationBeforeAttachmentIsRemembered() started.
+􁁛  Test cancellationBeforeAttachmentIsRemembered() passed after 0.001 seconds.
+􀟈  Test cancellationAfterAttachmentControl() started.
+􁁛  Test cancellationAfterAttachmentControl() passed after 0.001 seconds.
+􀟈  Test noCancellationControl() started.
+􁁛  Test noCancellationControl() passed after 0.001 seconds.
+􁁛  Suite ResearchRepro passed after 0.001 seconds.
+􁁛  Test run with 3 tests in 1 suite passed after 0.002 seconds.

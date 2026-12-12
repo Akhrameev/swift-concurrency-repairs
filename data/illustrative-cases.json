@@ -1,0 +1,57 @@
+{
+  "version": "1.1",
+  "sampling_status": "outside targeted sampling procedure",
+  "in_29_family_denominator": false,
+  "cases": [
+    {
+      "id": "I01",
+      "repository": "kean/Nuke",
+      "commit": "08e6441bb1a79393508760b6e683d12688c27132",
+      "parent": "2197bea6147a317c7719be439c194783fa45d822",
+      "source_url": "https://github.com/kean/Nuke/commit/08e6441bb1a79393508760b6e683d12688c27132",
+      "mechanism": "actor reentrancy: check, await delegate, no recheck on parent",
+      "upstream_test": "ImagePipelineDelegateTests.cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:)",
+      "validation": {
+        "executor": "Codex during v1.1 preparation; separate from second-author reruns",
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "parent": "both queue modes fail",
+        "repair": "both queue modes pass",
+        "artifacts": "reproduction/v1.1-validation/results.json",
+        "tsan_enabled": false
+      },
+      "source_verified_on": "2026-12-12"
+    },
+    {
+      "id": "I02",
+      "repository": "embrace-io/embrace-apple-sdk",
+      "source_url": "https://github.com/embrace-io/embrace-apple-sdk/pull/905",
+      "issue_url": "https://github.com/embrace-io/embrace-apple-sdk/issues/904",
+      "mechanism": "GCD/lock check-then-act: snapshot read before lifecycle lock",
+      "scenarios": [
+        "heartbeat vs end",
+        "overlapping ends",
+        "overlapping starts"
+      ],
+      "status": "fix proposed, pending maintainer review",
+      "pr_state": "open",
+      "merged": false,
+      "issue_state": "open",
+      "status_checked_on": "2026-12-12",
+      "head_sha": "db260368339208a0dc57d28d5e24412043f2d2f2",
+      "fix_author": "Akhrameev",
+      "conflict_disclosure": "Proposed fix author is a co-author of this report; no maintainer acceptance or independent reproduction inferred."
+    },
+    {
+      "id": "I03",
+      "repository": "embrace-io/embrace-apple-sdk",
+      "scenarios": [
+        "cancel racing completion",
+        "deadlock fix opening a new gap"
+      ],
+      "source_url": null,
+      "status": "PENDING_EMBRACE_LINKS",
+      "evidence_level": "unverified leads, not established findings"
+    }
+  ]
+}

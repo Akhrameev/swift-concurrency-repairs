@@ -24,7 +24,8 @@ styles={
  'code':ParagraphStyle('code',fontName='Mono',fontSize=8.4,leading=12,spaceAfter=10),
  'table':ParagraphStyle('table',fontName='Body',fontSize=8.1,leading=11.2),
  'tablehead':ParagraphStyle('tablehead',fontName='BodyBold',fontSize=8,leading=11,textColor=colors.white)}
-pages=json.loads((O/'report-content.json').read_text())['pages']
+content=json.loads((O/'report-content.json').read_text())
+pages=content['pages']
 def para(s,sty='body'):return Paragraph(s,styles[sty])
 def diagram(rows):
  d=Drawing(470,136)
@@ -43,7 +44,7 @@ for i,x in enumerate(pages):
    t=Table(cells,colWidths=z['widths'],repeatRows=1,hAlign='LEFT');t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#123653')),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),7),('RIGHTPADDING',(0,0),(-1,-1),7),('TOPPADDING',(0,0),(-1,-1),7),('BOTTOMPADDING',(0,0),(-1,-1),7),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.HexColor('#f0f5f7'),colors.white]),('LINEBELOW',(0,-1),(-1,-1),.5,colors.HexColor('#c4d1d9'))]));story.append(t);story.append(Spacer(1,9))
  if i<len(pages)-1:story.append(PageBreak())
 def furniture(c,doc):
- c.setTitle('What Swift Concurrency Repairs Actually Guarantee');c.setAuthor('Ehsan Azish');c.setSubject('Technical report: bounded regression evidence and targeted source review')
- c.setStrokeColor(colors.HexColor('#b9cbd4'));c.line(62,795,532,795);c.setFont('Body',8);c.setFillColor(colors.HexColor('#536b79'));c.drawString(62,804,'SWIFT CONCURRENCY | PRACTITIONER REPORT');c.drawString(62,32,'v1.0 - technical report - 6 November 2026');c.drawRightString(532,32,str(doc.page))
-doc=SimpleDocTemplate(str(O/'swift-concurrency-repairs-v1.0.pdf'),pagesize=(595.276,841.89),rightMargin=63,leftMargin=62,topMargin=62,bottomMargin=55)
+ c.setTitle('What Swift Concurrency Repairs Actually Guarantee');c.setAuthor(content['author']);c.setSubject('Technical report: bounded regression evidence and targeted source review')
+ c.setStrokeColor(colors.HexColor('#b9cbd4'));c.line(62,795,532,795);c.setFont('Body',8);c.setFillColor(colors.HexColor('#536b79'));c.drawString(62,804,'SWIFT CONCURRENCY | PRACTITIONER REPORT');c.drawString(62,32,f"v{content['version']} - review preparation - {content['date']}");c.drawRightString(532,32,str(doc.page))
+doc=SimpleDocTemplate(str(O/f"swift-concurrency-repairs-v{content['version']}.pdf"),pagesize=(595.276,841.89),rightMargin=63,leftMargin=62,topMargin=62,bottomMargin=55)
 doc.build(story,onFirstPage=furniture,onLaterPages=furniture,canvasmaker=lambda *args,**kwargs: pdfcanvas.Canvas(*args,**{**kwargs,'initialFontName':'Body'}))

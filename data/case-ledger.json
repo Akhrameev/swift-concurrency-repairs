@@ -1,5 +1,5 @@
 {
-  "classification_status": "provisional assistant coding; human reliability absent",
+  "classification_status": "single-author (Ehsan Azish) AI-assisted first-pass coding; no blind second coding",
   "cases": [
     {
       "root_id": "P02",
@@ -341,10 +341,10 @@
       "root_id": "P30",
       "repository": "onevcat/Kingfisher",
       "cohort": "B-Xcode;C-SwiftPM",
-      "primary_repair_obligation": "lifecycle_validity",
-      "required_property": "Cancelled/superseded cache work must be rejected at disk/decode/publication checkpoints.",
-      "recorded_fix_pattern": "thread-safe cancellation token, checkpoint revalidation and stale outcome propagation",
-      "interpretation_and_limit": "Cancellation token propagates staleness beyond a network DownloadTask; does not guarantee immediate physical I/O termination.",
+      "primary_repair_obligation": "resource_efficiency",
+      "required_property": "Reject obsolete queued cache work before expensive decoding; the patch does not guarantee rejection after background decode.",
+      "recorded_fix_pattern": "thread-safe cancellation token and pre-decode staleness checks",
+      "interpretation_and_limit": "No check after background decode: cancellation during decode can waste decoding and create a memory-cache entry. View identity checking prevents a stale image on screen; no stale-screen outcome is established.",
       "faulty_revision": "9dbf90a5f35b58e2a90385f4576ad603a0825208",
       "repair_revision": "d594e13eefe681def6aa02886487ce13962aa90e",
       "source_url": "https://github.com/onevcat/Kingfisher/pull/2497"

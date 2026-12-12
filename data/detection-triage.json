@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-06T08:05:38.749325+00:00",
-  "mode": "source-based triage; not executable baseline evaluation",
+  "updated_utc": "2026-12-12",
+  "mode": "source triage with separately attributed reported reruns; new execution artifacts pending",
   "definitions_frozen_for_this_desk_pass": {
     "legacy_bridge": "Previously frozen legacy-to-native question; labels unchanged.",
     "broad_handoff": "Includes native-to-native handoffs. Not a general label for any callback bug. This sensitivity definition is new and explicitly exploratory.",
@@ -25,7 +25,8 @@
       "unknown": 6
     },
     "tsan": {
-      "not_predicted_for_root": 23,
+      "not_predicted_for_root": 21,
+      "reported_zero_reports_sequential": 2,
       "candidate_not_run": 2,
       "reported_detection": 2,
       "unknown": 2
@@ -55,7 +56,8 @@
         "observed_survival": 1
       },
       "tsan": {
-        "not_predicted_for_root": 10
+        "not_predicted_for_root": 9,
+        "reported_zero_reports_sequential": 1
       },
       "proposal": {
         "not_predicted_to_address_root": 10
@@ -98,7 +100,8 @@
         "observed_survival": 1
       },
       "tsan": {
-        "not_predicted_for_root": 3
+        "not_predicted_for_root": 2,
+        "reported_zero_reports_sequential": 1
       },
       "proposal": {
         "not_predicted_to_address_root": 2,
@@ -277,8 +280,8 @@
       "broad_definition_note": "Includes native Swift actor/continuation/stream handoffs; does not count legacy-only callback/GCD races. P27/P28 causal native handoffs are clear while legacy origin is uncertain.",
       "strict_checking": "observed_survival",
       "strict_scope": "#2526 later internal component; original #2398 survival not demonstrated",
-      "thread_sanitizer": "not_predicted_for_root",
-      "tsan_scope": "No test performed in this audit",
+      "thread_sanitizer": "reported_zero_reports_sequential",
+      "tsan_scope": "Akhrameev reports zero TSan reports on sequential replay; uninformative about concurrent schedules; PENDING_TSAN_ARTIFACTS",
       "split_continuation": "redesign_relevance_only",
       "proposal_scope": "Counterfactual structural analysis of pitch; no implemented adaptation or validation",
       "nothing_can_catch_it": null,
@@ -288,7 +291,15 @@
       "faulty_revision": "32610fcfdedb7a131c8781df958a7ba6799a2ab9",
       "repair_revision": "ebdfe95c0cc188c0215656035a4fe9d9234b382f",
       "repair_obligation": "Competing completions must claim a continuation at most once; setup cancellation also needs handling.",
-      "case_review_time": "Existing source-review timing unchanged; this desk pass not individually timed"
+      "case_review_time": "Existing source-review timing unchanged; this desk pass not individually timed",
+      "thread_sanitizer_prediction": "not_predicted_for_root",
+      "tsan_observation": {
+        "reported_by": "Akhrameev",
+        "report_count": 0,
+        "artifact_verified": false,
+        "artifacts": "PENDING_TSAN_ARTIFACTS",
+        "concurrency_limit": "sequential fixture actions"
+      }
     },
     {
       "root_id": "P08",
@@ -761,8 +772,8 @@
       "broad_definition_note": "Includes native Swift actor/continuation/stream handoffs; does not count legacy-only callback/GCD races. P27/P28 causal native handoffs are clear while legacy origin is uncertain.",
       "strict_checking": "observed_survival",
       "strict_scope": "#916 immediate memory-cache pipeline context",
-      "thread_sanitizer": "not_predicted_for_root",
-      "tsan_scope": "No test performed in this audit",
+      "thread_sanitizer": "reported_zero_reports_sequential",
+      "tsan_scope": "Akhrameev reports zero TSan reports on sequential replay; uninformative about concurrent schedules; PENDING_TSAN_ARTIFACTS",
       "split_continuation": "not_predicted_to_address_root",
       "proposal_scope": "Counterfactual structural analysis of pitch; no implemented adaptation or validation",
       "nothing_can_catch_it": null,
@@ -772,7 +783,15 @@
       "faulty_revision": "be75e5ff30d50ed6b7ce3fff6839d9b490678d20",
       "repair_revision": "47bc90620d18f48e54668c26a34d0d14d554777a",
       "repair_obligation": "An immediate subscription must observe a terminal event even if registration reaches the actor later.",
-      "case_review_time": "Existing source-review timing unchanged; this desk pass not individually timed"
+      "case_review_time": "Existing source-review timing unchanged; this desk pass not individually timed",
+      "thread_sanitizer_prediction": "not_predicted_for_root",
+      "tsan_observation": {
+        "reported_by": "Akhrameev",
+        "report_count": 0,
+        "artifact_verified": false,
+        "artifacts": "PENDING_TSAN_ARTIFACTS",
+        "concurrency_limit": "sequential fixture actions"
+      }
     },
     {
       "root_id": "P30",
@@ -790,13 +809,27 @@
       "nothing_can_catch_it": null,
       "predicted_gap_among_named_approaches": true,
       "gap_limit": "Prediction for the shown property, not proof of tool failure or absence of detection by any tool",
-      "reason": "Thread-safe queued cache work lacks cancellation/staleness checkpoints; split continuation does not propagate lifecycle tokens through disk/decode stages.",
+      "reason": "No check after background decode: cancellation during decode can waste decoding and create a memory-cache entry. View identity checking prevents a stale image on screen; no stale-screen outcome is established.",
       "faulty_revision": "9dbf90a5f35b58e2a90385f4576ad603a0825208",
       "repair_revision": "d594e13eefe681def6aa02886487ce13962aa90e",
-      "repair_obligation": "Cancelled/superseded cache work must be rejected at disk/decode/publication checkpoints.",
+      "repair_obligation": "Reject obsolete queued cache work before expensive decoding; the patch does not guarantee rejection after background decode.",
       "case_review_time": "Existing source-review timing unchanged; this desk pass not individually timed"
     }
   ],
   "decision": "No demonstrated striking detection gap; broad A handoff majority is exploratory and definition-sensitive. Retain technical-report recommendation rather than scale academic claim.",
-  "new_executable_tests": 0
+  "new_executable_tests": 0,
+  "outside_sample_mutation_experiment": {
+    "reported_by": "Akhrameev",
+    "component": "copy of Kingfisher #2526 cancellation component",
+    "lock_removed": "reported_data_race",
+    "latch_removed_lock_retained": "reported_zero_tsan_reports_most_cancellations_lost",
+    "artifact_verified": false,
+    "artifacts": "PENDING_TSAN_ARTIFACTS",
+    "in_29_family_denominator": false
+  },
+  "v1_1_commit_validation": {
+    "artifacts": "reproduction/v1.1-validation/results.json",
+    "scope": "separate agent-executed Kingfisher latch and illustrative Nuke reentrancy checks; no TSan execution or 29-family benchmark",
+    "second_author_rerun_artifacts": "PENDING_INDEPENDENT_REPLAY_ARTIFACTS"
+  }
 }

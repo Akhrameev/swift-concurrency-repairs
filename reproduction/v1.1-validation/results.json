@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-12",
+  "execution_credit": "Codex agent execution during v1.1 preparation on Ehsan’s machine; not Pavel’s independent reruns",
+  "environment": {
+    "os": "macOS 27.2.1 (26B131)",
+    "architecture": "arm64",
+    "swift": "Apple Swift 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+    "xcode": "27.2 (27B52)",
+    "sdk": "macOS 27.2",
+    "hardware_model": "not queried successfully"
+  },
+  "scope": "commit-specific component/upstream regression checks only; no TSan run and no rerun of all three original replays",
+  "runs": [
+    {
+      "log": "nuke-fixed.log",
+      "repository": "nuke",
+      "revision": "08e6441bb1a79393508760b6e683d12688c27132",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nuke",
+        "--scratch-path",
+        "/RESEARCH_ROOT/build-nuke",
+        "--cache-path",
+        "/RESEARCH_ROOT/swift-cache",
+        "--filter",
+        "cancellationDuringWillLoadDataPreventsDataLoading",
+        "--jobs",
+        "4"
+      ],
+      "exit_code": 1,
+      "timed_out": false,
+      "result": "setup compile failure: package-local @retroactive conformance helper; not a runtime result",
+      "tsan_enabled": false,
+      "whole_command_timing": "not captured; build/test durations retained in logs"
+    },
+    {
+      "log": "nuke-fixed-retry.log",
+      "repository": "nuke",
+      "revision": "08e6441bb1a79393508760b6e683d12688c27132",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nuke",
+        "--scratch-path",
+        "/RESEARCH_ROOT/build-nuke",
+        "--cache-path",
+        "/RESEARCH_ROOT/swift-cache",
+        "--filter",
+        "cancellationDuringWillLoadDataPreventsDataLoading",
+        "--jobs",
+        "4"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "result": "upstream test, both queue modes pass",
+      "tsan_enabled": false,
+      "whole_command_timing": "not captured; build/test durations retained in logs"
+    },
+    {
+      "log": "nuke-parent.log",
+      "repository": "nuke",
+      "revision": "2197bea6147a317c7719be439c194783fa45d822",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nuke",
+        "--scratch-path",
+        "/RESEARCH_ROOT/build-nuke",
+        "--cache-path",
+        "/RESEARCH_ROOT/swift-cache",
+        "--filter",
+        "cancellationDuringWillLoadDataPreventsDataLoading",
+        "--jobs",
+        "4"
+      ],
+      "exit_code": 1,
+      "timed_out": false,
+      "result": "upstream test backported unchanged; both queue modes fail; three assertion issues",
+      "tsan_enabled": false,
+      "whole_command_timing": "not captured; build/test durations retained in logs"
+    },
+    {
+      "log": "kingfisher-latch.log",
+      "repository": "kingfisher",
+      "revision": "b9ab44839a00e22366b1a60de42e97d059961cd2",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--scratch-path",
+        "/RESEARCH_ROOT/build-kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/swift-cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4"
+      ],
+      "exit_code": 1,
+      "timed_out": false,
+      "result": "setup compile failure: missing await in actor test adapter; not a runtime result",
+      "tsan_enabled": false,
+      "whole_command_timing": "not captured; build/test durations retained in logs"
+    },
+    {
+      "log": "kingfisher-latch-retry.log",
+      "repository": "kingfisher",
+      "revision": "b9ab44839a00e22366b1a60de42e97d059961cd2",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--scratch-path",
+        "/RESEARCH_ROOT/build-kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/swift-cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "result": "three tests pass: early cancellation and both controls",
+      "tsan_enabled": false,
+      "whole_command_timing": "not captured; build/test durations retained in logs"
+    },
+    {
+      "log": "kingfisher-parent.log",
+      "repository": "kingfisher",
+      "revision": "b9b2f12289da817b1548de921a38ad43a33b8973",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--scratch-path",
+        "/RESEARCH_ROOT/build-kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/swift-cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-Xswiftc",
+        "-DREPRO_FAULTY"
+      ],
+      "exit_code": 1,
+      "timed_out": false,
+      "result": "early cancellation test fails with 100 issues; both controls pass",
+      "tsan_enabled": false,
+      "whole_command_timing": "not captured; build/test durations retained in logs"
+    }
+  ],
+  "redaction_policy": "UTF-8 logs: replace the task scratch root with /RESEARCH_ROOT and home path with /USER_HOME; no other redaction. Raw and sanitized hashes are intentionally distinct.",
+  "provenance": [
+    {
+      "file": "nuke-fixed.log",
+      "raw_sha256": "fcceedb408a9e8f1d76226ab7254f90f07bf24d100043383e4e8cf7a7c103f52",
+      "sanitized_sha256": "01e14e28b365aed500bbd60992d5f277f398dbb248ab29111c38bd09c0429a53"
+    },
+    {
+      "file": "nuke-fixed-retry.log",
+      "raw_sha256": "c3071362a971cac73abe5cd1fdce106d369d7a39d2df97f29bed71b7646b43c5",
+      "sanitized_sha256": "63498b13f2a48e4a3b0fdff1abcb69303b18bc84663ecd89115528389be2a643"
+    },
+    {
+      "file": "nuke-parent.log",
+      "raw_sha256": "db22e63984686a1388849edbbe2a1f749ecefd347d9ac272ef739a31343fa00f",
+      "sanitized_sha256": "4c5fcb1800b04993325a1b19459f2097590012abc1392996d44e5df6a5c61b05"
+    },
+    {
+      "file": "kingfisher-latch.log",
+      "raw_sha256": "28721acdce689c947217a17e19690efbb2bd06a663b21e151fc70f46fd11effa",
+      "sanitized_sha256": "27d0d06ff7a8205ad897d60979f0717c43ef8fb507957e94d6659f8b64747259"
+    },
+    {
+      "file": "kingfisher-latch-retry.log",
+      "raw_sha256": "cc9926151f423e2875a534f59fb0e68ee009071994d2e01c407a3473473ed2c4",
+      "sanitized_sha256": "ec5dedc230d3d4cb5436a02862d346f6e496d3062ea39cd11fb0a0dedb5fd4cb"
+    },
+    {
+      "file": "kingfisher-parent.log",
+      "raw_sha256": "ae7b46e9ba90bb09c1de430480c731e53f21fd2855625e1cbbbbd842acc801d1",
+      "sanitized_sha256": "30493c6f7a345cf571a4ace2d78564948e5b8c6eaa74bdbbdce8178bb02b6af2"
+    },
+    {
+      "file": "nuke-fixed-adapter.patch",
+      "raw_sha256": "96f87456fcc1d720e041cae355077c8ec648ff2d44eff7411da14b367b07ab31",
+      "sanitized_sha256": "96f87456fcc1d720e041cae355077c8ec648ff2d44eff7411da14b367b07ab31"
+    },
+    {
+      "file": "nuke-parent-adapter.patch",
+      "raw_sha256": "08e9021572c4765c944e1bcd0b438259a96985d86c13a64e4a1cefc49d75da74",
+      "sanitized_sha256": "08e9021572c4765c944e1bcd0b438259a96985d86c13a64e4a1cefc49d75da74"
+    },
+    {
+      "file": "kingfisher-fixed-adapter.patch",
+      "raw_sha256": "a25485bdf6044271ad413b02f93239a0497a335df75843584d9522720ffe1c4c",
+      "sanitized_sha256": "a25485bdf6044271ad413b02f93239a0497a335df75843584d9522720ffe1c4c"
+    },
+    {
+      "file": "kingfisher-parent-adapter.patch",
+      "raw_sha256": "a25485bdf6044271ad413b02f93239a0497a335df75843584d9522720ffe1c4c",
+      "sanitized_sha256": "a25485bdf6044271ad413b02f93239a0497a335df75843584d9522720ffe1c4c"
+    }
+  ],
+  "production_source_changes": {
+    "nuke": false,
+    "kingfisher": false
+  },
+  "limits": [
+    "Nuke uses a SwiftPM target/resource bundle adapter and removes @retroactive only in test helpers for Swift 6.4 package compatibility.",
+    "Parent Nuke uses the fixed revision upstream test and AsyncGate helper; test-only diff retained.",
+    "Kingfisher uses the original fixture with awaited actor calls. REPRO_FAULTY selects the old production cancellation action.",
+    "No full upstream suite, historical-runtime qualification, rate estimate or sanitizer comparison."
+  ]
+}

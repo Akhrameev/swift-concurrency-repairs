@@ -1,0 +1,114 @@
+warning: 'nuke': found 71 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/nuke/Tests/Host/AppDelegate.swift
+    /RESEARCH_ROOT/nuke/Tests/Info.plist
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewExtensionsProgressiveDecodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewExtensionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewIntegrationTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewLoadingOptionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/NukeExtensionsTestsHelpers.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/DataCachePeformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/FetchImagePerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageCachePerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImagePipelinePerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageProcessingPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageRequestPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageViewPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/LazyImageViewPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/Measure.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/MiscPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/DataCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/DataLoaderTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/DataPublisherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageCacheKeyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageContainerTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageDecoderRegistryTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageDecoderTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageDecodersEmptyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageEncoderTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageEncodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineErrorTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/DeprecatedTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/DocumentationTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineAsyncAwaitTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineCoalescingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineConfigurationTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineDataCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineDecodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineFormatsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineImageCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineLoadDataTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelinePreviewPolicyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineProcessorTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineProgressiveDecodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelinePublisherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineResumableDataTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineTaskDelegateTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineTaskLifetimeTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePrefetcherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessingOptionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/AnonymousTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/CircleTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/CompositionTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/CoreImageFilterTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/DecompressionTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/GaussianBlurTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/ImageDownsampleTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/ImageProcessorsProtocolExtensionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/ResizeTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/RoundedCornersTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePublisherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageRequestTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageResponseTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/LinkedListTest.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/RateLimiterTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ResumableDataTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/TaskQueueTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/TaskTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeThreadSafetyTests/ThreadSafetyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeUITests/FetchImageTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeUITests/LazyImageViewTests.swift
+Building for debugging...
+[Using on-disk description]
+[2 / 7] Nuke
+[3 / 8] Nuke
+[8 / 12] Nuke
+[9 / 13] Nuke
+[11 / 14] Nuke
+[12 / 14] CommitValidation-product
+[17 / 19] CommitValidation-product
+[22 / 23] CommitValidation-product
+[23 / 24] CommitValidation-product
+[24 / 24] CommitValidation-product
+[25 / 25] Nuke-product
+[26 / 27] NukeVideo
+[29 / 29] NukeVideo-product
+[30 / 31] NukeExtensions
+[33 / 33] NukeExtensions-product
+[34 / 35] NukeUI
+[37 / 37] NukeUI-product
+Build complete! (17,44 sec)
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite ImagePipelineDelegateTests started.
+􀟈  Test cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:) started.
+􀟈  Test case passing 1 argument skipDataLoadingQueue → false to cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:) started.
+􀟈  Test case passing 1 argument skipDataLoadingQueue → true to cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:) started.
+􀢄  Test cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:) recorded an issue with 1 argument skipDataLoadingQueue → true at ImagePipelineDelegateTests.swift:160:9: Expectation failed: dataLoader.createdTaskCount == 0
+􀄵  // THEN the data loading never starts and the queue slot is released
+􀄵  dataLoader.createdTaskCount == 0 → false
+􀄵    dataLoader.createdTaskCount → 1
+􀢄  Test cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:) recorded an issue with 1 argument skipDataLoadingQueue → false at ImagePipelineDelegateTests.swift:160:9: Expectation failed: dataLoader.createdTaskCount == 0
+􀄵  // THEN the data loading never starts and the queue slot is released
+􀄵  dataLoader.createdTaskCount == 0 → false
+􀄵    dataLoader.createdTaskCount → 1
+􀢄  Test cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:) recorded an issue with 1 argument skipDataLoadingQueue → false at ImagePipelineDelegateTests.swift:161:9: Expectation failed: await pipeline.configuration.dataLoadingQueue.operationCount == 0
+􀄵  await pipeline.configuration.dataLoadingQueue.operationCount == 0 → <not evaluated>
+􀢄  Test cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:) with 2 test cases failed after 0.010 seconds with 3 issues.
+􀢄  Suite ImagePipelineDelegateTests failed after 0.010 seconds with 3 issues.
+􀢄  Test run with 1 test in 1 suite failed after 0.010 seconds with 3 issues.
+Note: Some test targets reported failures:
+  - CommitValidation (Swift Testing)
