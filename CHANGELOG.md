@@ -2,6 +2,8 @@
 
 ## 1.1 - review preparation, 12 December 2026
 
+Follow-up preparation fixes: keep the PR description outside the repository; give each author their own affiliation line; record confirmation of Pavel's preferred credit; make default artifact validation block unresolved placeholders (including PDF text) and preparation labels. An explicit draft-only bypass reports blockers. Release metadata controls removal of the version-line/footer preparation qualifier.
+
 Corrections to public v1.0 claims and presentation, credited to Pavel Akhrameev's review:
 
 - Correct the absence-of-TSan statement: Akhrameev reports zero reports on sequential replay reruns; this is uninformative about concurrent schedules. Add an early lifecycle/TSan section and separately attributed concurrent component-copy mutations (lock removed: race reported; latch removed: silent cancellation loss). Exact artifacts remain pending; triage separates observations from predictions.

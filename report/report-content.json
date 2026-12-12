@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ehsan Azish and Pavel Akhrameev<br/>Independent developer; PENDING_AKHRAMEEV_AFFILIATION<br/>Technical report, version 1.1 (review preparation) | 12 December 2026",
+          "text": "Ehsan Azish | Independent developer<br/>Pavel Akhrameev | PENDING_AKHRAMEEV_AFFILIATION<br/>{version_line}",
           "style": "body"
         },
         {
@@ -1275,5 +1275,6 @@
         }
       ]
     }
-  ]
+  ],
+  "release_stage": "preparation"
 }

@@ -3,13 +3,25 @@ from pathlib import Path
 import html
 import json
 import re
+from datetime import date
 
 ROOT = Path(__file__).resolve().parent
+
+def version_line(content):
+    stage = content['release_stage']
+    if stage not in {'preparation', 'released'}:
+        raise ValueError(f'Unknown release stage: {stage}')
+    qualifier = ' (review preparation)' if stage == 'preparation' else ''
+    display_date = date.fromisoformat(content['date']).strftime('%-d %B %Y')
+    return f"Technical report, version {content['version']}{qualifier} | {display_date}"
+
+def report_text(text, content):
+    return text.replace('{version_line}', version_line(content))
 
 def markdown(text):
     text = re.sub(r'<link href="([^"]+)"[^>]*>(.*?)</link>', r'[\2](\1)', text)
     text = re.sub(r'<b>(.*?)</b>', r'**\1**', text)
-    return html.unescape(text.replace('<br/>', '\n'))
+    return html.unescape(text.replace('<br/>', '\n\n'))
 
 def export(content):
     sections = []
@@ -18,7 +30,7 @@ def export(content):
         for block in page['blocks']:
             kind = block['type']
             if kind == 'paragraph':
-                blocks.append(('## ' if block['style'] == 'h2' else '') + markdown(block['text']))
+                blocks.append(('## ' if block['style'] == 'h2' else '') + markdown(report_text(block['text'], content)))
             elif kind == 'code':
                 blocks.append('```text\n' + block['text'] + '\n```')
             elif kind == 'timeline':

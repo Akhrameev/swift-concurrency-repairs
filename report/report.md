@@ -2,8 +2,10 @@
 
 ## Two local regression studies and a targeted review of 29 production defect families
 
-Ehsan Azish and Pavel Akhrameev
-Independent developer; PENDING_AKHRAMEEV_AFFILIATION
+Ehsan Azish | Independent developer
+
+Pavel Akhrameev | PENDING_AKHRAMEEV_AFFILIATION
+
 Technical report, version 1.1 (review preparation) | 12 December 2026
 
 TECHNICAL REPORT - NOT PEER REVIEWED
@@ -85,6 +87,7 @@ The table applies to each of the two saved configurations: the selected SwiftPM 
 Production compile commands record Swift 5 language mode and the explicit complete-checking flag in the added context. That is a cohort-B validation context. It is not Swift 6 language mode, proof of the original reporter configuration, or an original PR #2398 reproduction. Build warnings exist in some logs; this report does not claim a warning-free project. The relevant observation is that compilation succeeded while the selected faulty component behavior remained observable.
 
 Faulty: fcf02a9ab324e2a346aa5f82480d60e1c6a04448
+
 Repair: 77173fa007500c701392d8376a5fa43a4aee9990
 
 # 4. Kingfisher: what the repair changes
@@ -130,6 +133,7 @@ Both production-module builds used Swift 6. The late-subscriber row checks the n
 The repaired revision passed the same selected fixtures. This validates those paths on the installed compiler/runtime. It does not cover all cancellation orders, multiple subscribers, every cache layer, URLSession behavior, platform variants or a full application. The tests are newly written research fixtures against unmodified production source, not an execution of the entire upstream test suite. The unchecked Sendable boundary remains part of the source context; a Swift 6 flag is not a proof that every participating component is checked.
 
 Faulty: be75e5ff30d50ed6b7ce3fff6839d9b490678d20
+
 Repair: 47bc90620d18f48e54668c26a34d0d14d554777a
 
 # 6. Three handoff patterns in the source evidence
@@ -325,16 +329,19 @@ The original completed observations were recorded on a Mac Studio (Mac13,1), App
 ## Kingfisher #2526
 
 Compared parent: fcf02a9ab324e2a346aa5f82480d60e1c6a04448
+
 Repair: 77173fa007500c701392d8376a5fa43a4aee9990
 
 ## Nuke #916
 
 Compared parent: be75e5ff30d50ed6b7ce3fff6839d9b490678d20
+
 Repair: 47bc90620d18f48e54668c26a34d0d14d554777a
 
 ## NIO #3453 (disputed)
 
 Compared parent: 5bf841dde54db41048f17a394061753d91fc889a
+
 Repair: d2feeaa3631561117aa5276a5166505fe5dcfab7
 
 ## Research changes and execution scope

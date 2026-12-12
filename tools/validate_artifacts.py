@@ -5,6 +5,11 @@ import hashlib
 import importlib.util
 import json
 import subprocess
+import argparse
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--allow-pending", action="store_true", help="Check draft integrity while reporting release blockers; never a release approval")
+args = parser.parse_args()
 
 ROOT = Path(__file__).resolve().parents[1]
 def read(name):
@@ -41,3 +46,16 @@ assert hashlib.sha256(original).hexdigest() == 'a302822eb3fcf2144022b6a03c299b52
 manifest = load('update_manifest', 'tools/update_manifest.py')
 assert read('MANIFEST.json') == manifest.entries(), 'Refresh MANIFEST.json after changes'
 print('PASS: JSON, 29-family boundary, triage counts, author/version metadata, Markdown export, v1.0 PDF preservation and manifest integrity')
+try:
+    checks = load('release_checks', 'tools/release_checks.py')
+except ImportError as exc:
+    raise SystemExit(f'Release inspection dependency missing: {exc}. Install pypdf; PDF scanning cannot be skipped.')
+blockers = checks.release_blockers(ROOT, content, read('publication.json'))
+if blockers:
+    message = 'RELEASE BLOCKED:\n' + '\n'.join(f'- {item}' for item in blockers)
+    if not args.allow_pending:
+        raise SystemExit(message)
+    print(message)
+    print('DRAFT INTEGRITY ONLY: --allow-pending does not approve a release')
+else:
+    print('PASS: release placeholders and preparation labels absent')

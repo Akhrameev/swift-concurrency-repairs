@@ -1,5 +1,10 @@
 [
   {
+    "file": ".gitattributes",
+    "sha256": "547f59603028195ff9f8a87d04c4651551e8bd0d68f075257dfd549cd846b25b",
+    "bytes": 13
+  },
+  {
     "file": ".github/CODEOWNERS",
     "sha256": "7db0c4b673371c5b627700d0a8101e59fca49655f45d55cf1e39eed35d76139f",
     "bytes": 27
@@ -11,8 +16,8 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "27d90c33883c612d2d260cd2b157eecf930e61184bf80fd3e9aac6eeb6ffcd31",
-    "bytes": 2797
+    "sha256": "265b92b174fd77e7d2ad528287c214ab31bd254c20f52035b2a00fbe72c79ba0",
+    "bytes": 3209
   },
   {
     "file": "CITATION.cff",
@@ -21,8 +26,8 @@
   },
   {
     "file": "CONTRIBUTING.md",
-    "sha256": "d9724595cc47789e1a425feb62146080275cf5270e31cbe0665809617fdb8340",
-    "bytes": 1854
+    "sha256": "598beca08ab8be8c0ff6601f5604a4c9b97be880c96c8e346f0d1bce14ea5198",
+    "bytes": 3046
   },
   {
     "file": "LICENSE",
@@ -41,13 +46,8 @@
   },
   {
     "file": "MAINTAINERS.md",
-    "sha256": "af7ccbd092aae9c4cb0350d1f473116125e36586354d1768291208b1fccdb170",
-    "bytes": 486
-  },
-  {
-    "file": "PR_DESCRIPTION.md",
-    "sha256": "047c637cd61a89b4d23d7a435de33963471c225bca9f425cf5c236e1c1e7a99a",
-    "bytes": 7085
+    "sha256": "844f305d36af225c5f444ed582b053c09c93c0b7696d1a32ef4cf2adccbef2d3",
+    "bytes": 700
   },
   {
     "file": "README.md",
@@ -116,23 +116,23 @@
   },
   {
     "file": "report/export_markdown.py",
-    "sha256": "5b7b1c86b9b15f3c26c4025fcba6fb63c5637a622cc2e65f4f3d9cdccf5b12c4",
-    "bytes": 1479
+    "sha256": "3e4bb219ca6d739daecdefdf528f0fd3cdeab1ebac070d081a5f3861c0aa6918",
+    "bytes": 2041
   },
   {
     "file": "report/render_report.py",
-    "sha256": "71592866771d19cd3a088f3dade9eb69cfc29a419e9eb7502ff92564eb4348e5",
-    "bytes": 4400
+    "sha256": "ac83b0f658e886795827332832e7d3609d62d3c57e644b5a03b01d78237317f9",
+    "bytes": 4534
   },
   {
     "file": "report/report-content.json",
-    "sha256": "7ac15f3818a3f66aafdca17fbcec95202db6cf112375019b25363f9f7d728898",
-    "bytes": 68115
+    "sha256": "2c0528ece716ad0fd780a89ee40e28de64e4e20ca6c7710a20ba5f5d1087548a",
+    "bytes": 68093
   },
   {
     "file": "report/report.md",
-    "sha256": "85d7b4a2f6d327bcde82b08e2352d354380d4e9ca2439192b14f786d47f8bb05",
-    "bytes": 44939
+    "sha256": "56acf1a0711870612d826995f48fb39d669603d082bc3d7349056727183aa8bb",
+    "bytes": 44945
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -141,8 +141,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.1.pdf",
-    "sha256": "8cde3042a1b50a0899407cc675d9010d4d0a13a11fc4502b7a6cea26a2e4a529",
-    "bytes": 133297
+    "sha256": "26e776096374878881e2130bd839f5804376669662a44cf734cd943e5de02c96",
+    "bytes": 133296
   },
   {
     "file": "reproduction/fixtures/kingfisher-original-Package.swift",
@@ -325,13 +325,23 @@
     "bytes": 8317
   },
   {
+    "file": "tools/release_checks.py",
+    "sha256": "dd73cf6a22ceaeee2b6ec9f674f37dbeccd906c76db960d3384ceeb00624f7da",
+    "bytes": 2259
+  },
+  {
+    "file": "tools/test_release_checks.py",
+    "sha256": "af293198d82465d50e1778e314b9c2d7754df1bd99ea9ec43c9683c8cd0ad579",
+    "bytes": 2490
+  },
+  {
     "file": "tools/update_manifest.py",
     "sha256": "795d4dd99971d90bafe197753d4969912f08ce53b1f4816a78e88a4d2b0237f8",
     "bytes": 796
   },
   {
     "file": "tools/validate_artifacts.py",
-    "sha256": "c7b222e79d796a998fcba8ae70e4fe178f1fd6bcf3ad1b7d80bd251b8505119b",
-    "bytes": 2276
+    "sha256": "17aa4f607e485cd383794191c69ee1f1411cb3fe85cd1625f461780fe21b9d1d",
+    "bytes": 3144
   }
 ]

@@ -9,6 +9,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.graphics.shapes import Drawing,Rect,String
 import reportlab
+from export_markdown import report_text
 O=Path(__file__).resolve().parent
 F=Path(reportlab.__file__).parent/'fonts'
 for n,f in [('Body','Vera.ttf'),('BodyBold','VeraBd.ttf'),('BodyItalic','VeraIt.ttf'),('Mono','/System/Library/Fonts/Supplemental/Courier New.ttf')]:pdfmetrics.registerFont(TTFont(n,str((F/f) if (F/f).exists() else F/'Vera.ttf')))
@@ -36,7 +37,7 @@ story=[]
 for i,x in enumerate(pages):
  story.append(para(x['title'],'title' if i==0 else 'h1'))
  for z in x['blocks']:
-  if z['type']=='paragraph':story.append(para(z['text'],z['style']))
+  if z['type']=='paragraph':story.append(para(report_text(z['text'],content),z['style']))
   elif z['type']=='code':story.append(Preformatted(z['text'],styles['code']))
   elif z['type']=='timeline':story.append(diagram(z['rows']));story.append(Spacer(1,8))
   else:
@@ -45,6 +46,6 @@ for i,x in enumerate(pages):
  if i<len(pages)-1:story.append(PageBreak())
 def furniture(c,doc):
  c.setTitle('What Swift Concurrency Repairs Actually Guarantee');c.setAuthor(content['author']);c.setSubject('Technical report: bounded regression evidence and targeted source review')
- c.setStrokeColor(colors.HexColor('#b9cbd4'));c.line(62,795,532,795);c.setFont('Body',8);c.setFillColor(colors.HexColor('#536b79'));c.drawString(62,804,'SWIFT CONCURRENCY | PRACTITIONER REPORT');c.drawString(62,32,f"v{content['version']} - review preparation - {content['date']}");c.drawRightString(532,32,str(doc.page))
+ c.setStrokeColor(colors.HexColor('#b9cbd4'));c.line(62,795,532,795);c.setFont('Body',8);c.setFillColor(colors.HexColor('#536b79'));c.drawString(62,804,'SWIFT CONCURRENCY | PRACTITIONER REPORT');c.drawString(62,32,f"v{content['version']} - {'review preparation' if content['release_stage'] == 'preparation' else 'technical report'} - {content['date']}");c.drawRightString(532,32,str(doc.page))
 doc=SimpleDocTemplate(str(O/f"swift-concurrency-repairs-v{content['version']}.pdf"),pagesize=(595.276,841.89),rightMargin=63,leftMargin=62,topMargin=62,bottomMargin=55)
 doc.build(story,onFirstPage=furniture,onLaterPages=furniture,canvasmaker=lambda *args,**kwargs: pdfcanvas.Canvas(*args,**{**kwargs,'initialFontName':'Body'}))
