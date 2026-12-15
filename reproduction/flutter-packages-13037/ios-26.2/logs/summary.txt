@@ -1,0 +1,15 @@
+faulty 1: exit=65 failed 7.538s wall=416s
+faulty 2: exit=65 failed 7.812s wall=311s
+faulty 3: exit=65 failed 5.575s wall=81s
+faulty 4: exit=65 failed 5.789s wall=69s
+faulty 5: exit=65 failed 5.645s wall=76s
+fixed 1: exit=0 passed 0.570s wall=71s
+fixed 2: exit=0 passed 0.664s wall=78s
+fixed 3: exit=0 passed 0.498s wall=48s
+fixed 4: exit=0 passed 0.494s wall=62s
+fixed 5: exit=0 passed 0.613s wall=237s
+main 1: exit=0 passed 0.418s wall=98s
+main 2: exit=0 passed 0.531s wall=28s
+main 3: exit=0 passed 0.264s wall=28s
+main 4: exit=0 passed 0.263s wall=22s
+main 5: exit=0 passed 0.262s wall=21s

@@ -1,0 +1,134 @@
+{
+ "executed_by": "human: Pavel Akhrameev, in his own terminal (script written by Claude Code; no AI process was running the command)",
+ "status": "reviewer rerun of reproduction/flutter-packages-13037/run.sh on the iOS 26.2 runtime; 5 runs per revision, 15 December 2026 (UTC); the AI-executed run is kept in ../../results.json",
+ "command": "reproduction/flutter-packages-13037/run.sh <flutter/packages clone> <new scratch dir> 8830DCCA-3D67-4256-B17C-3208F12172DC 7ba5c71046cd919fa9027dbb8252a8bb92b18de9",
+ "revisions": {
+  "faulty_parent": "5d34573522585a8024acbe49835bacfeca19eea1",
+  "repair": "d0bf9548f414f10cbbad4a931840bcff9f749e88",
+  "later_upstream_main": "7ba5c71046cd919fa9027dbb8252a8bb92b18de9"
+ },
+ "simulator": "iPhone 17 created for this run on the iOS 26.2 runtime (23C54), the runtime upstream CI uses; built with the Xcode 27.2 iOS simulator SDK (iphonesimulator27.2)",
+ "environment": "logs/environment.txt (identical to the AI-executed run's except the date)",
+ "redaction": "scratch root -> /RESEARCH_ROOT, home -> /HOME, /var/folders -> /VAR_FOLDERS; build-environment dump lines removed (counts in logs/hashes.json); raw and sanitized SHA-256 recorded",
+ "failure_signature": "Asynchronous wait failed: Exceeded timeout of 5 seconds, with unfulfilled expectations: \"Finishing an already finished purchase should succeed\" (the second finish never calls its completion)",
+ "results": {
+  "faulty_parent": [
+   {
+    "run": 1,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 6.197,
+    "wall_seconds": 100
+   },
+   {
+    "run": 2,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 6.441,
+    "wall_seconds": 68
+   },
+   {
+    "run": 3,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.487,
+    "wall_seconds": 80
+   },
+   {
+    "run": 4,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.756,
+    "wall_seconds": 66
+   },
+   {
+    "run": 5,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.932,
+    "wall_seconds": 76
+   }
+  ],
+  "repair": [
+   {
+    "run": 1,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.717,
+    "wall_seconds": 67
+   },
+   {
+    "run": 2,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 1.13,
+    "wall_seconds": 35
+   },
+   {
+    "run": 3,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 1.285,
+    "wall_seconds": 58
+   },
+   {
+    "run": 4,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 1.003,
+    "wall_seconds": 35
+   },
+   {
+    "run": 5,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.936,
+    "wall_seconds": 120
+   }
+  ],
+  "later_upstream_main": [
+   {
+    "run": 1,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.468,
+    "wall_seconds": 81
+   },
+   {
+    "run": 2,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.206,
+    "wall_seconds": 36
+   },
+   {
+    "run": 3,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.213,
+    "wall_seconds": 67
+   },
+   {
+    "run": 4,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.215,
+    "wall_seconds": 61
+   },
+   {
+    "run": 5,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 0.309,
+    "wall_seconds": 92,
+    "note": "failed at the test's own first purchase call (\"Purchase should NOT fail. Failed with unknown\"; StoreKit log: \"Missing transaction data for purchase\"); the second finish was never reached, so this is not the defect's timeout"
+   }
+  ]
+ },
+ "summary": {
+  "faulty_parent": "failed 5/5 (second finish timeout)",
+  "repair": "passed 5/5",
+  "later_upstream_main": "passed 4/5; run 5 failed at the purchase step, before the second finish"
+ },
+ "log_hashes": "logs/hashes.json"
+}

@@ -121,8 +121,8 @@
   },
   {
     "file": "data/illustrative-cases.json",
-    "sha256": "be1310a2f612e48905e6aed66658a96838150035ae0ed9713a7a18affc7378fd",
-    "bytes": 4835
+    "sha256": "c09a02c54ca8e34268fa943ab2d0edc84dbc53828a125ed88d274e806074606b",
+    "bytes": 7043
   },
   {
     "file": "data/reproduction-summary.json",
@@ -448,6 +448,481 @@
     "file": "reproduction/fixtures/nuke.swift",
     "sha256": "b704243dc45f5045c01a49d8342c93dfa4ec710deb6659a6541d4c22bc137950",
     "bytes": 1562
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/README.md",
+    "sha256": "3a62302ea220c634b1bd434a70bf70218fd38d6f7c0cac541ab6f562fbf61983",
+    "bytes": 3995
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/README.md",
+    "sha256": "02298d448c85168e7aecfdd4684e4459acfc8565178139d52f57acdfaaec3250",
+    "bytes": 1481
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/environment.txt",
+    "sha256": "3691b00dcfe1b90b493a9f037277acd9b35e85a86f3030e496c18f88335a2d83",
+    "bytes": 1305
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/hashes.json",
+    "sha256": "dc7ca3da101458a22bf8eb9cce209c26623b6a0ab318dd42b550ab3a6a0a4f54",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-1.log",
+    "sha256": "cf650a3e4fbae265ff0e5b2431fbaf80ea6f87efddb62e19c7a64eeb928a3e33",
+    "bytes": 820525
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-2.log",
+    "sha256": "5e0e1c9c2947ab52c071a887585de5348d4da58d3fd33cb2b7034744fc3fdd49",
+    "bytes": 18663
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-3.log",
+    "sha256": "dfa51edb9ffd49d964a1466f44080cdacbf44d94b3e18acf1992b6bfe530270e",
+    "bytes": 14604
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-4.log",
+    "sha256": "13d22dda0d63bbb7657e30ebb0d7e4ec61119e2d90ebeea6b2f935a6d60f978d",
+    "bytes": 14604
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-faulty-5.log",
+    "sha256": "55e13d4646c7163bf567024299c977ec35e6189a1960054eb014831182e9a5d1",
+    "bytes": 15021
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-1.log",
+    "sha256": "e7a1103ea6c8d867222e635740ea16b3524ecd33b44736bd1cc68b49edcae620",
+    "bytes": 815764
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-2.log",
+    "sha256": "2811fd2ad7703786bcc52245815d32ad2b10f7c83262a507205b8e8180d635e1",
+    "bytes": 18683
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-3.log",
+    "sha256": "e8b74f4ed22b3516c3a4873dac18baed83d0de1bda8304657cf3a9e75cac422c",
+    "bytes": 14652
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-4.log",
+    "sha256": "62274489b3091ffaccc85717906721bd83d6f178909adbcaf8789d8fb369fb97",
+    "bytes": 14233
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-fixed-5.log",
+    "sha256": "a59108ae1d61c72c5f92590956479de593a9d8ee48289011a7076c720a8e57c6",
+    "bytes": 14655
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-1.log",
+    "sha256": "759cf897021cfc99c3b1269acf9f44edfab8cfd0aef99cf5ed5237f2f424c57e",
+    "bytes": 485098
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-2.log",
+    "sha256": "6a9278807bd3ea942e82eec6e0ea0f180059502864d0ecc998b6cfe12d9597b5",
+    "bytes": 21264
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-3.log",
+    "sha256": "bea92b28ffc743c8b1f3ba4c3ff4a0b56eb5a96d8ecd342674a3d17e8fde6701",
+    "bytes": 17260
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-4.log",
+    "sha256": "a07aac164a133fabdcda9658782360f39e391393095350dae47cd0924e7fbb62",
+    "bytes": 17260
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/run-main-5.log",
+    "sha256": "eeaba61bc8ee3bc70052cf86e62e43cf2cda67d6814a3a61ebf126d7840785b2",
+    "bytes": 17260
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/logs/summary.txt",
+    "sha256": "885838cf99250e50fdb24ce56a4df092fd715dc63d10ffd27d7941baba30432f",
+    "bytes": 593
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/README.md",
+    "sha256": "af975cd920989ee61877d5fb95123d4b09dce3fd4f75a14b3f3890214b291d0e",
+    "bytes": 1794
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/environment.txt",
+    "sha256": "aaa44279de2ab0db061b912cb1cf6affd834836a6457674a351a17631f419f60",
+    "bytes": 1305
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/hashes.json",
+    "sha256": "5a2f16c0ab7f72b4359a099f8ecbe5504b875dc4af42f0820c7d814fc6fd1f17",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-1.log",
+    "sha256": "67556ac56259610a14862c9ffc09072bb86242103f7e9e3034e9ec14897c712a",
+    "bytes": 820166
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-2.log",
+    "sha256": "bda664e46343d3524b727b51c075a0c9d585e516312fd9fd6ef4147e027b5f6e",
+    "bytes": 19089
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-3.log",
+    "sha256": "c87db721ef95c70d0969117ba55a04228207c6f70c682453b71dce89f8212911",
+    "bytes": 15031
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-4.log",
+    "sha256": "d6864ea1b16952b1c5950d20f65b10764bf92e736948af456a8f1f0be706f4b4",
+    "bytes": 14612
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-faulty-5.log",
+    "sha256": "cd5637a4791d2ede685aa908148a1f36b543d61160fc33751734af334ac3cbf4",
+    "bytes": 14612
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-1.log",
+    "sha256": "91ce2da56615f8a79ac6652548ec68a609b3545fdf6aa48ef00990c6055e0488",
+    "bytes": 816193
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-2.log",
+    "sha256": "d6c7946d5fa274f3a86220a84d8c96e71b5f9c4612197e4a5ba6ca6214d8145b",
+    "bytes": 18264
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-3.log",
+    "sha256": "c22915dc189c30b79ea3b303a12f82078683e2eb8a895d213d251a76766fe95a",
+    "bytes": 14233
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-4.log",
+    "sha256": "344287c4b1cecd4c5b86be8b23bb4a81b87c60f767f5cfa55716f0b41dfaf743",
+    "bytes": 14652
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-fixed-5.log",
+    "sha256": "927396de4a5e624e856ee4ff434e4380e93edc0971f4f2201c44e2320f1fde20",
+    "bytes": 14223
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-1.log",
+    "sha256": "7e86fa713c68aea96be7eb432d8f24f83557a766af7247a17f29d5abef02030f",
+    "bytes": 485076
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-2.log",
+    "sha256": "128d84a402508f7663ee5314122f70220c8de004a08b814930df39e1a8ddb0b7",
+    "bytes": 21251
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-3.log",
+    "sha256": "0f41c8c1c7c4e3efbcca2d4116a5db94fcbcae6cae6358fdaf1195f7b9634fc5",
+    "bytes": 17247
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-4.log",
+    "sha256": "d3af5b86bc90279da3b1dff543495887abd17633ff1ad52f631bb83db3b54272",
+    "bytes": 17664
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/run-main-5.log",
+    "sha256": "18694330d1dbd1404d639087b5abe195985b6cbc84466d961e29413a93f1b238",
+    "bytes": 17861
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/logs/summary.txt",
+    "sha256": "ca1a057d7a62f7ce21cca154ceb8a93698b94dc34e8983e459bade42ab761f93",
+    "bytes": 593
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/results.json",
+    "sha256": "82134f9ba41c080f610c41c66012dba52189ad57e1cd26a38c31c3f3cf1c702c",
+    "bytes": 3688
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/results.json",
+    "sha256": "c694619dd5c127dde87fc795759b4222e51dbe64e09c9dee18e27c52ac814834",
+    "bytes": 3252
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/ios-26.2/supplementary-main-runs.md",
+    "sha256": "581333a57aaf582f29a0b118224c372216ca64216c2f8c504509b7d0b5715f22",
+    "bytes": 3543
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/environment.txt",
+    "sha256": "4c1c6f192434e78bbe01607d26708e887f3a3d969fd53ff4bd343f82c284bf08",
+    "bytes": 929
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/hashes.json",
+    "sha256": "360e4c5e7a7fd2e3425e9c1ad2a2e7de0c6f040d73267d2b855f672c231ad859",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-1.log",
+    "sha256": "05f9cd5fcdf39907344576f761a33f2405a9783f61201ab96004811b188aa0c5",
+    "bytes": 820892
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-2.log",
+    "sha256": "819be55e840ff39e910d44299a2056fc8f112bbb6a24dbba72a1fa840f7bf416",
+    "bytes": 18974
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-3.log",
+    "sha256": "5b0ea64c973b727beb4872b62dc872ff8cf239cbe4045f3b2b95bf3f701f333f",
+    "bytes": 14919
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-4.log",
+    "sha256": "90a5c0a4b2690d04335d2eb1537bdd4289ba076b9e36b0a05f3fe9c629c63f9d",
+    "bytes": 15341
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-faulty-5.log",
+    "sha256": "e6c4faecff7412d2ef268a816d1782e2f43c8be2ca9e60ec0426b2c76811f18e",
+    "bytes": 15338
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-1.log",
+    "sha256": "353d845778793a18b5ab9cf24292bb48c9f2fa98610f787c0c363bef9d2867ff",
+    "bytes": 816361
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-2.log",
+    "sha256": "7d0deb2ee1ba38c7c1401cb8becfd5bb5ec68ee94e942c52cd0e3d34f2a6deda",
+    "bytes": 18653
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-3.log",
+    "sha256": "2c56fc1c38f5a8ee81a6818a1772e8e63134f429c5df438d481ec64e949481e0",
+    "bytes": 14409
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-4.log",
+    "sha256": "60cd3f5cb0dd1f1e8779e9109871d243eece989fc1bf9a260625d4106118d5c1",
+    "bytes": 14409
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-fixed-5.log",
+    "sha256": "513cf8901d4e5fcfbc22c617fc5e1e36746a5a237c902fd71bf375cc84fe63ed",
+    "bytes": 14622
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-1.log",
+    "sha256": "63547efcf6bd061b390b7944831bcb26747dc91e575f7b0c3bfcf43dc11d631e",
+    "bytes": 484864
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-2.log",
+    "sha256": "fee8b1c9a9e8143922427fedaec49bbe7cc240eacecca5fe3ad474cff097646d",
+    "bytes": 21440
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-3.log",
+    "sha256": "15a18ac359c556c5121f40439f706190c66a935a01ed1d0f8f6863a1da1d1fc6",
+    "bytes": 17439
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-4.log",
+    "sha256": "bf535e68d6840603e28ead3ac07caeb3738b82e7157d9e5f2f37fa8a1b2c87f4",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/run-main-5.log",
+    "sha256": "7c0fca00452770b526776635eaea9b00751dcf026ed6cb4c591149632b32d688",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/logs/summary.txt",
+    "sha256": "951071948004a800e866c592691f8dbaac07caa0abbbac369bb38c12789f9b6f",
+    "bytes": 594
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/README.md",
+    "sha256": "cc265a7eda85926db4272a7df6719ab990ba29f85ff09cc5e6a2ac34a2baeab8",
+    "bytes": 1032
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/environment.txt",
+    "sha256": "33adcd0e31b726eb5d3e0433bfd4049872c794ced3389248ad1e5201ed8696c0",
+    "bytes": 927
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/hashes.json",
+    "sha256": "d6d4eebafd29daa91da027007fdced76105eae0037d86fbf752db4a6efb027c5",
+    "bytes": 4322
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-1.log",
+    "sha256": "6bfd3948a040d2c92c77a6dc278ddb0c5f10f11bb4a6e32ff83b9fc89b7761c1",
+    "bytes": 820466
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-2.log",
+    "sha256": "2d8db046d6963f725e7a45cc9bca3eba0e3f26c36f2a1fa6f1d8660479973d1d",
+    "bytes": 18968
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-3.log",
+    "sha256": "4bffdf23b4257813682f3c0a106213dd946fb0719ebae75f9bc8904a2a5a9d1a",
+    "bytes": 14910
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-4.log",
+    "sha256": "87ed1bbafdc5e9e8ee43b00959ba1b6d51d25b3eb7a4fdefe42719c53da8d5b4",
+    "bytes": 14910
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-faulty-5.log",
+    "sha256": "71e3c7cc591e922fb568c56426ef955c0469835532960efb27952fdb15aca70e",
+    "bytes": 14910
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-1.log",
+    "sha256": "043c540f3b85ed303ebb4ded6fff9339b9e836a54743072aff79a60fcab57406",
+    "bytes": 815955
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-2.log",
+    "sha256": "b9e7791052f5c39539af27dae3e22e5ec86d60c05704e2e0afcd384e7a075112",
+    "bytes": 18437
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-3.log",
+    "sha256": "54a98b876c28bdbf77aeec33aef29a2b4e3c619b26eae97047194a10e3dec43a",
+    "bytes": 14406
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-4.log",
+    "sha256": "7446eea758a4fa4b16d81b9d5ca76a0122c02b7bc0c46290e30347796ea3444d",
+    "bytes": 14406
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-fixed-5.log",
+    "sha256": "2c70d18d59fa2a98e74f5240d0d039632e6a500033cd5d672ee36f4490c4c6ab",
+    "bytes": 14406
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-1.log",
+    "sha256": "cb6af0956b4c83aae9e94a63f42e539ece927cc293a00ea2ed7222c1368e5b5a",
+    "bytes": 484861
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-2.log",
+    "sha256": "0df5f028d2a86134af2192449df91d8d3426a3da70970261b3d7e20a0bc9fbf6",
+    "bytes": 21440
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-3.log",
+    "sha256": "b01dcb8e25a134c26b6255c56a80e229d69e66d65f8dda2ad5643ff2efe3e6f1",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-4.log",
+    "sha256": "6bcc267154b0ae04ec46526d2e2936549e8badbd0948fe1e40e44aa7277b8b0d",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/run-main-5.log",
+    "sha256": "2cd3d8498a2b0fbfe141005d711189d4c08d7aa039ca8a430fe24b3cb795206f",
+    "bytes": 17436
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/setup-faulty.log",
+    "sha256": "45d195e93136e5589fb7f27b8c6b2bcb37eb61a0c018a492f8c0977149a5c345",
+    "bytes": 2809
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/setup-fixed.log",
+    "sha256": "f5657d9521387cf16a61ba4a4f387e0a31b402ac87791ce6ea42909a030bc2a0",
+    "bytes": 2811
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/setup-main.log",
+    "sha256": "1916619feb9a9d2cc0987acabc451a36b53b2d8f34e0d2aa7aaddc4c1685c5c4",
+    "bytes": 2702
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/logs/summary.txt",
+    "sha256": "cd1334950bdb1b9e72630f25eef2d0cd0117ad0317ba58992f3d4e1bad4c236e",
+    "bytes": 591
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/reruns/human-pavel/results.json",
+    "sha256": "b30af667ce6eca78aa087da7b81568e88570cba0c7dbc68b82bd4b44b1efbde9",
+    "bytes": 3097
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/results.json",
+    "sha256": "4671bb9977ff75befc60714e299792de01d3b4b78ef877bbec1a4e883c0b5220",
+    "bytes": 3303
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/run.sh",
+    "sha256": "a8ff4a1ad9ae754df3d35803d23b3adb293913db66b772f08f83ccd96e431b0a",
+    "bytes": 2310
+  },
+  {
+    "file": "reproduction/flutter-packages-13037/sanitize_logs.py",
+    "sha256": "b14a2d8de0d8d0942844d35acd2791269303fe468354b8f57f1849b8f14418a0",
+    "bytes": 1645
   },
   {
     "file": "reproduction/install_fixtures.py",

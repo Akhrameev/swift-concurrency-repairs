@@ -1,0 +1,134 @@
+{
+ "status": "executed by Claude Code at Pavel Akhrameev's direction; 5 runs per revision; verified by a hand rerun of the same script by the reviewer in his own terminal (reruns/human-pavel/), which matched on every revision",
+ "case": "flutter/packages #13037, StoreKit 2 finish never completes for an already-finished consumable",
+ "upstream_test": "RunnerTests/InAppPurchase2PluginTests/testFinishTransactionSucceedsWhenAlreadyFinished",
+ "revisions": {
+  "faulty_parent": "5d34573522585a8024acbe49835bacfeca19eea1",
+  "repair": "d0bf9548f414f10cbbad4a931840bcff9f749e88",
+  "later_upstream_main": "7ba5c71046cd919fa9027dbb8252a8bb92b18de9"
+ },
+ "faulty_tree_note": "The faulty tree uses the repair's test with one 'try await' kept so it compiles against the throwing fetchTransaction; no production source was changed.",
+ "environment": "logs/environment.txt",
+ "simulator": "iPhone 17, iOS 27.2 (24B8117) as selected by id; upstream CI uses iOS 26.2",
+ "redaction": "scratch root -> /RESEARCH_ROOT, home -> /HOME, /var/folders -> /VAR_FOLDERS; build-environment dump lines removed (counts in logs/hashes.json); raw and sanitized SHA-256 recorded",
+ "failure_signature": "Asynchronous wait failed: Exceeded timeout of 5 seconds, with unfulfilled expectations: \"Finishing an already finished purchase should succeed\" (the second finish never calls its completion)",
+ "results": {
+  "faulty": [
+   {
+    "run": 1,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.732,
+    "wall_seconds": 190
+   },
+   {
+    "run": 2,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.531,
+    "wall_seconds": 116
+   },
+   {
+    "run": 3,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.626,
+    "wall_seconds": 92
+   },
+   {
+    "run": 4,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.692,
+    "wall_seconds": 115
+   },
+   {
+    "run": 5,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.446,
+    "wall_seconds": 87
+   }
+  ],
+  "fixed": [
+   {
+    "run": 1,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.454,
+    "wall_seconds": 92
+   },
+   {
+    "run": 2,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.325,
+    "wall_seconds": 86
+   },
+   {
+    "run": 3,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.369,
+    "wall_seconds": 66
+   },
+   {
+    "run": 4,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.276,
+    "wall_seconds": 70
+   },
+   {
+    "run": 5,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.216,
+    "wall_seconds": 70
+   }
+  ],
+  "main": [
+   {
+    "run": 1,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.115,
+    "wall_seconds": 120
+   },
+   {
+    "run": 2,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.151,
+    "wall_seconds": 48
+   },
+   {
+    "run": 3,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.137,
+    "wall_seconds": 31
+   },
+   {
+    "run": 4,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.077,
+    "wall_seconds": 31
+   },
+   {
+    "run": 5,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.102,
+    "wall_seconds": 27
+   }
+  ]
+ },
+ "summary": {
+  "faulty": "failed 5/5",
+  "repair": "passed 5/5",
+  "later_upstream_main": "passed 5/5"
+ },
+ "log_hashes": "logs/hashes.json"
+}

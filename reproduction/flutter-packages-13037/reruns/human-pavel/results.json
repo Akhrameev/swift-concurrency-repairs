@@ -1,0 +1,132 @@
+{
+ "executed_by": "human: Pavel Akhrameev, in his own terminal (script written by Claude Code; no AI process was running the command)",
+ "status": "reviewer rerun of reproduction/flutter-packages-13037/run.sh; 5 runs per revision, 15 December 2026 (UTC); the AI-executed run is kept in ../../results.json",
+ "command": "reproduction/flutter-packages-13037/run.sh <flutter/packages clone> <new scratch dir> 6F7D0422-99B5-4714-AD29-86D627A7B4DC 7ba5c71046cd919fa9027dbb8252a8bb92b18de9",
+ "revisions": {
+  "faulty_parent": "5d34573522585a8024acbe49835bacfeca19eea1",
+  "repair": "d0bf9548f414f10cbbad4a931840bcff9f749e88",
+  "later_upstream_main": "7ba5c71046cd919fa9027dbb8252a8bb92b18de9"
+ },
+ "environment": "logs/environment.txt",
+ "redaction": "scratch root -> /RESEARCH_ROOT, home -> /HOME, /var/folders -> /VAR_FOLDERS; build-environment dump lines removed (counts in logs/hashes.json); raw and sanitized SHA-256 recorded",
+ "failure_signature": "Asynchronous wait failed: Exceeded timeout of 5 seconds, with unfulfilled expectations: \"Finishing an already finished purchase should succeed\" (the second finish never calls its completion)",
+ "results": {
+  "repair": [
+   {
+    "run": 1,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.317,
+    "wall_seconds": 40
+   },
+   {
+    "run": 2,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.282,
+    "wall_seconds": 14
+   },
+   {
+    "run": 3,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.272,
+    "wall_seconds": 15
+   },
+   {
+    "run": 4,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.245,
+    "wall_seconds": 21
+   },
+   {
+    "run": 5,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.253,
+    "wall_seconds": 14
+   }
+  ],
+  "later_upstream_main": [
+   {
+    "run": 1,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.175,
+    "wall_seconds": 106
+   },
+   {
+    "run": 2,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.206,
+    "wall_seconds": 43
+   },
+   {
+    "run": 3,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.225,
+    "wall_seconds": 37
+   },
+   {
+    "run": 4,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.13,
+    "wall_seconds": 28
+   },
+   {
+    "run": 5,
+    "result": "passed",
+    "exit": 0,
+    "test_seconds": 0.114,
+    "wall_seconds": 25
+   }
+  ],
+  "faulty_parent": [
+   {
+    "run": 1,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.779,
+    "wall_seconds": 77
+   },
+   {
+    "run": 2,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.396,
+    "wall_seconds": 50
+   },
+   {
+    "run": 3,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.362,
+    "wall_seconds": 46
+   },
+   {
+    "run": 4,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.324,
+    "wall_seconds": 67
+   },
+   {
+    "run": 5,
+    "result": "failed",
+    "exit": 65,
+    "test_seconds": 5.352,
+    "wall_seconds": 42
+   }
+  ]
+ },
+ "summary": {
+  "faulty": "failed 5/5",
+  "repair": "passed 5/5",
+  "later_upstream_main": "passed 5/5"
+ },
+ "log_hashes": "logs/hashes.json"
+}

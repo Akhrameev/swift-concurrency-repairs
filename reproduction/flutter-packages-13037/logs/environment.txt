@@ -1,0 +1,17 @@
+date: 2026-12-15T07:25:44Z
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+Xcode 27.2
+Build version 27B52
+Flutter 3.50.3 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision 493b58a7f9 (5 days ago) • 2026-12-10 11:52:49 -0800
+Engine • hash c2f14115add05f48beb96e5b5fbd13086b6e8dd7 (revision 9512202666) (5 days ago) • 2026-12-10 00:27:21.000Z
+swift-driver version: 1.168.6 Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+    iPhone 17 (6F7D0422-99B5-4714-AD29-86D627A7B4DC) (Shutdown) 
+iOS 27.0 (27.0 - 24A5355p) - com.apple.CoreSimulator.SimRuntime.iOS-27-0
+iOS 27.2 (27.2 - 24B8117) - com.apple.CoreSimulator.SimRuntime.iOS-27-2
+iOS 27.2 (27.2 - 24B91016s) - com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4
+faulty=5d34573522585a8024acbe49835bacfeca19eea1
+fixed=d0bf9548f414f10cbbad4a931840bcff9f749e88
+main=7ba5c71046cd919fa9027dbb8252a8bb92b18de9
