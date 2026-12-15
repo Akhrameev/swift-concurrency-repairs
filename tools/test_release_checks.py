@@ -2,6 +2,8 @@
 from pathlib import Path
 import tempfile
 import unittest
+import hashlib
+import json
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "report"))
 from export_markdown import version_line
@@ -47,6 +49,21 @@ class ReleaseChecksTests(unittest.TestCase):
         self.assertIn('(review preparation)', version_line(content))
         content['release_stage'] = 'released'
         self.assertEqual(version_line(content), 'Technical report, version 1.1 | 12 December 2026')
+
+    def test_unmerged_or_changed_contributor_evidence_blocks(self):
+        (self.root / 'data').mkdir()
+        data = b'reviewed contributor evidence'
+        relative = 'reproduction/supplied.log'
+        entry = {'file': relative, 'sha256': hashlib.sha256(data).hexdigest()}
+        audit = {'errors': [], 'dependency': {'must_be_integrated_before_release': True, 'required_files': [entry]}}
+        (self.root / 'data/contributor-artifact-audit.json').write_text(json.dumps(audit))
+        self.assertIn('1 missing', release_blockers(self.root, self.content, self.publication)[0])
+        evidence = self.root / relative
+        evidence.parent.mkdir()
+        evidence.write_bytes(data)
+        self.assertEqual(release_blockers(self.root, self.content, self.publication), [])
+        evidence.write_bytes(b'unreviewed changes')
+        self.assertIn('1 changed', release_blockers(self.root, self.content, self.publication)[0])
 
     def test_clean_release_passes(self):
         self.assertEqual(release_blockers(self.root, self.content, self.publication), [])

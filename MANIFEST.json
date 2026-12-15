@@ -16,8 +16,8 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "27d90c33883c612d2d260cd2b157eecf930e61184bf80fd3e9aac6eeb6ffcd31",
-    "bytes": 2797
+    "sha256": "f820700d9614ebe2ce7e94b7013072b1cc28c131c387378f406cfe9b0188cf96",
+    "bytes": 3036
   },
   {
     "file": "CITATION.cff",
@@ -26,13 +26,18 @@
   },
   {
     "file": "CONTRIBUTING.md",
-    "sha256": "598beca08ab8be8c0ff6601f5604a4c9b97be880c96c8e346f0d1bce14ea5198",
-    "bytes": 3046
+    "sha256": "1d5fe38ed7e751fa79d094488bac1ea8edb3145a7ed0ae041edc7475e7d8367b",
+    "bytes": 3479
+  },
+  {
+    "file": "Docs/v1.1-artifact-integration.md",
+    "sha256": "d9576fd0951da42d63dfddb9ed963e393790345873a5c60f7be8ccb9a825c590",
+    "bytes": 6883
   },
   {
     "file": "LICENSE",
-    "sha256": "f02f9944962ba7fc9ea68f65ce0bf6e8f749ee755981eeede4c7015f284c5311",
-    "bytes": 1384
+    "sha256": "b2e625912e4928882bcc07111489008812ad2b60eff9ececd2767604da9390bf",
+    "bytes": 1657
   },
   {
     "file": "LICENSES/CC-BY-4.0.txt",
@@ -46,13 +51,28 @@
   },
   {
     "file": "MAINTAINERS.md",
-    "sha256": "844f305d36af225c5f444ed582b053c09c93c0b7696d1a32ef4cf2adccbef2d3",
-    "bytes": 700
+    "sha256": "d4a83f91f52dc40dbcfeaf0702340a1e23474830e0aac083e18467c95ab1af7b",
+    "bytes": 711
   },
   {
     "file": "README.md",
-    "sha256": "56744037e327583027d3406afe75c2f714e3045ea7f97816910b6ec07e7f9016",
-    "bytes": 6707
+    "sha256": "40e527ca6286d9224c7536d1ee41b22e9ae2489f5b3bc64fa032c0ce3f06dfb5",
+    "bytes": 8063
+  },
+  {
+    "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
+    "sha256": "e90d9f201407832766939c5cea3d9e4daf0dc57632880273752f651d10b41a67",
+    "bytes": 11348
+  },
+  {
+    "file": "THIRD_PARTY_LICENSES/embrace-NOTICE.md",
+    "sha256": "820bd5fa043aa14e6d843052a96c7e8bc527d915f09bba1dae655d56c4111cac",
+    "bytes": 36128
+  },
+  {
+    "file": "THIRD_PARTY_LICENSES/embrace-attribution.md",
+    "sha256": "3ac8617a453bb754ea138ae8c1376db3e1b88fe38f6a453fd1945be37487c4ec",
+    "bytes": 2083
   },
   {
     "file": "THIRD_PARTY_LICENSES/kingfisher-LICENSE",
@@ -80,9 +100,19 @@
     "bytes": 20733
   },
   {
+    "file": "data/contributor-artifact-audit.json",
+    "sha256": "e2dd61912f2aa6762daf41eee54439a8fb40bd19ddbbd4c6b62c588a69e4e169",
+    "bytes": 48219
+  },
+  {
+    "file": "data/contributor-source-verification.json",
+    "sha256": "b010510c619fc3fe940f767008a02956dfd0209ea3eae85babd7fab73ae56786",
+    "bytes": 1905
+  },
+  {
     "file": "data/detection-triage.json",
-    "sha256": "748764c6edfb5aa38171fb8a2932ff731639d7f2e88f69226eed4134a7033e6a",
-    "bytes": 50766
+    "sha256": "8bac6555367cac3754aa79cb1d20dcca3b041e8584d4fdc053d6a45318abd2e1",
+    "bytes": 52049
   },
   {
     "file": "data/external-link-verification.json",
@@ -91,8 +121,8 @@
   },
   {
     "file": "data/illustrative-cases.json",
-    "sha256": "6cf77f9ac428e62a6d6f508a9070ff9d8012c05e82944a30edc3d3233b35b00a",
-    "bytes": 2245
+    "sha256": "be1310a2f612e48905e6aed66658a96838150035ae0ed9713a7a18affc7378fd",
+    "bytes": 4835
   },
   {
     "file": "data/reproduction-summary.json",
@@ -111,8 +141,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "d9b4917dd307530433e67e3daf3cabfb665a16b08e1e3f38d3b27c43a3ff5271",
-    "bytes": 1163
+    "sha256": "4c271d0bf4844f40bd07001c392ac8d57f9e5034e1eae319fdb25d2ea5ae3e2f",
+    "bytes": 1712
   },
   {
     "file": "report/export_markdown.py",
@@ -126,13 +156,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "2c0528ece716ad0fd780a89ee40e28de64e4e20ca6c7710a20ba5f5d1087548a",
-    "bytes": 68093
+    "sha256": "500857e32ff2bc94924e02d4f3d6475c9ae901b131b88cd55f5d5f441fc6efcc",
+    "bytes": 79678
   },
   {
     "file": "report/report.md",
-    "sha256": "56acf1a0711870612d826995f48fb39d669603d082bc3d7349056727183aa8bb",
-    "bytes": 44945
+    "sha256": "b23283ade0b4a555b39526004825f881370fbae9716894f7b33ebe5b39c9f1d6",
+    "bytes": 51706
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -141,8 +171,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.1.pdf",
-    "sha256": "26e776096374878881e2130bd839f5804376669662a44cf734cd943e5de02c96",
-    "bytes": 133296
+    "sha256": "cb32f9ba02348cb3433e47e566510d28ed65112ec6029fdcf3224af030748a3d",
+    "bytes": 142082
   },
   {
     "file": "reproduction/fixtures/kingfisher-original-Package.swift",
@@ -325,14 +355,19 @@
     "bytes": 8317
   },
   {
+    "file": "tools/audit_contributor_artifacts.py",
+    "sha256": "99e52a645a5b3ae3537b04c23bd040ee478f5d04083cc40ca4264ca3563d72f1",
+    "bytes": 9142
+  },
+  {
     "file": "tools/release_checks.py",
-    "sha256": "dd73cf6a22ceaeee2b6ec9f674f37dbeccd906c76db960d3384ceeb00624f7da",
-    "bytes": 2259
+    "sha256": "044bee2b330384e728ca5f676ac491e16e8de014e44da42c54d531a7cbbc9661",
+    "bytes": 3425
   },
   {
     "file": "tools/test_release_checks.py",
-    "sha256": "af293198d82465d50e1778e314b9c2d7754df1bd99ea9ec43c9683c8cd0ad579",
-    "bytes": 2490
+    "sha256": "5ef231dd397e98eb81bab8614a9b618e2865ccda5d755efd0fb58e8dc61468e1",
+    "bytes": 3452
   },
   {
     "file": "tools/update_manifest.py",

@@ -37,21 +37,72 @@
       "pr_state": "open",
       "merged": false,
       "issue_state": "open",
-      "status_checked_on": "2026-12-12",
+      "status_checked_on": "2026-12-15",
       "head_sha": "db260368339208a0dc57d28d5e24412043f2d2f2",
       "fix_author": "Akhrameev",
-      "conflict_disclosure": "Proposed fix author is a co-author of this report; no maintainer acceptance or independent reproduction inferred."
+      "conflict_disclosure": "Proposed fix author is a co-author of this report; no maintainer acceptance or independent reproduction inferred.",
+      "artifact_evidence": {
+        "source": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/embrace-lifecycle",
+        "audit": "data/contributor-artifact-audit.json",
+        "integration": "requires PR #2",
+        "manual_run": {
+          "overlapping_ends_duplicate_uploads": 39,
+          "heartbeat_restored_sessions": 196,
+          "overlapping_starts_duplicate_uploads": 222,
+          "open_part_iterations": 287,
+          "iterations": 300,
+          "proposed_head_all_measurements": 0
+        },
+        "limits": "Printed measurements, not invariant assertions; forced overlap, not production rates; fix author is report co-author."
+      }
     },
     {
       "id": "I03",
       "repository": "embrace-io/embrace-apple-sdk",
-      "scenarios": [
-        "cancel racing completion",
-        "deadlock fix opening a new gap"
+      "status": "source references verified and contributor logs audited; PR #2 integration required",
+      "source_checked_on": "2026-12-15",
+      "in_29_family_denominator": false,
+      "subcases": [
+        {
+          "id": "I03a",
+          "source_url": "https://github.com/embrace-io/embrace-apple-sdk/pull/632",
+          "status": "merged upstream",
+          "faulty_revision": "84b846298a2c949bdc105e71a856a8c3cfdafef6",
+          "repair_revision": "3cb9067d141156d2fec61881715950f1c64323c5",
+          "mechanism": "cancel racing completion; shared state and once-only gate repaired together",
+          "manual_double_completions": {
+            "plain_faulty": 2412,
+            "plain_repaired": 0,
+            "tsan_faulty": 2385,
+            "tsan_repaired": 0,
+            "iterations": 3000,
+            "tsan_reports_each": 0
+          },
+          "limits": "Probe with gated HTTP response and fixed settle window; not the separate upstream task race trace."
+        },
+        {
+          "id": "I03b",
+          "source_url": "https://github.com/embrace-io/embrace-apple-sdk/pull/450",
+          "status": "merged upstream",
+          "faulty_parent": "8774f64dcf7340b1aa83bc7d512c210bc0430f22",
+          "deadlock_repair_revision": "c46178f882b145f1f9075237473215f06adecba4",
+          "mechanism": "deadlock-oriented refactor moves snapshot read before lifecycle lock and publication after it",
+          "manual_parent_measurements": [
+            0,
+            0,
+            0
+          ],
+          "manual_after_measurements": [
+            212,
+            125,
+            172
+          ],
+          "iterations": 300,
+          "limits": "Snapshot counters, not assertion failures; open-part probe unavailable on these older revisions; counts vary."
+        }
       ],
-      "source_url": null,
-      "status": "PENDING_EMBRACE_LINKS",
-      "evidence_level": "unverified leads, not established findings"
+      "artifacts": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/embrace-lifecycle",
+      "excluded_one_offs": "Next-launch in-process recovery simulations have no retained run set; no real restart/upload/span-closure claim."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "title": "What Swift Concurrency Repairs Actually Guarantee",
   "version": "1.1",
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "authors": [
     "Ehsan Azish",
     "Pavel Akhrameev"
@@ -24,5 +24,24 @@
     "zenodo": "https://doi.org/10.5281/zenodo.24005436",
     "pdf": "report/swift-concurrency-repairs-v1.0.pdf"
   },
-  "release_tasks": "After merge: tag v1.1.0; Zenodo new version under existing concept DOI, adding both creators; Swift Forums update. No publication authorized in this PR."
+  "release_tasks": "After merge: tag v1.1.0; Zenodo new version under existing concept DOI, adding both creators; Swift Forums update. No publication authorized in this PR.",
+  "author_contributions": {
+    "Ehsan Azish": [
+      "Conceptualization",
+      "Data curation",
+      "Source review",
+      "Original reproductions",
+      "Writing - original draft"
+    ],
+    "Pavel Akhrameev": [
+      "Investigation",
+      "Validation"
+    ]
+  },
+  "contributor_evidence": {
+    "pr": "https://github.com/EhsanAzish80/swift-concurrency-repairs/pull/2",
+    "reviewed_head": "d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7",
+    "integration_required_before_release": true,
+    "audit": "data/contributor-artifact-audit.json"
+  }
 }

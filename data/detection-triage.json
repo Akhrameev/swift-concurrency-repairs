@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-12",
-  "mode": "source triage with separately attributed reported reruns; new execution artifacts pending",
+  "updated_utc": "2026-12-15",
+  "mode": "source triage plus audited contributor execution artifacts; contributor files await PR #2 integration; not an executed 29-family benchmark",
   "definitions_frozen_for_this_desk_pass": {
     "legacy_bridge": "Previously frozen legacy-to-native question; labels unchanged.",
     "broad_handoff": "Includes native-to-native handoffs. Not a general label for any callback bug. This sensitivity definition is new and explicitly exploratory.",
@@ -26,7 +26,7 @@
     },
     "tsan": {
       "not_predicted_for_root": 21,
-      "reported_zero_reports_sequential": 2,
+      "artifact_supported_zero_reports_sequential": 2,
       "candidate_not_run": 2,
       "reported_detection": 2,
       "unknown": 2
@@ -57,7 +57,7 @@
       },
       "tsan": {
         "not_predicted_for_root": 9,
-        "reported_zero_reports_sequential": 1
+        "artifact_supported_zero_reports_sequential": 1
       },
       "proposal": {
         "not_predicted_to_address_root": 10
@@ -101,7 +101,7 @@
       },
       "tsan": {
         "not_predicted_for_root": 2,
-        "reported_zero_reports_sequential": 1
+        "artifact_supported_zero_reports_sequential": 1
       },
       "proposal": {
         "not_predicted_to_address_root": 2,
@@ -280,8 +280,8 @@
       "broad_definition_note": "Includes native Swift actor/continuation/stream handoffs; does not count legacy-only callback/GCD races. P27/P28 causal native handoffs are clear while legacy origin is uncertain.",
       "strict_checking": "observed_survival",
       "strict_scope": "#2526 later internal component; original #2398 survival not demonstrated",
-      "thread_sanitizer": "reported_zero_reports_sequential",
-      "tsan_scope": "Akhrameev reports zero TSan reports on sequential replay; uninformative about concurrent schedules; PENDING_TSAN_ARTIFACTS",
+      "thread_sanitizer": "artifact_supported_zero_reports_sequential",
+      "tsan_scope": "Contributor-supplied host and manual sequential TSan logs audited at PR #2 head d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; zero reports is uninformative about concurrent schedules; integration required.",
       "split_continuation": "redesign_relevance_only",
       "proposal_scope": "Counterfactual structural analysis of pitch; no implemented adaptation or validation",
       "nothing_can_catch_it": null,
@@ -296,9 +296,11 @@
       "tsan_observation": {
         "reported_by": "Akhrameev",
         "report_count": 0,
-        "artifact_verified": false,
-        "artifacts": "PENDING_TSAN_ARTIFACTS",
-        "concurrency_limit": "sequential fixture actions"
+        "artifact_verified": true,
+        "artifacts": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/second-author-rerun",
+        "concurrency_limit": "sequential fixture actions",
+        "verification_scope": "sanitized hashes, commands, metadata and counters audited; no new execution by audit agent; raw bytes/binaries absent",
+        "integration_required": "PR #2"
       }
     },
     {
@@ -772,8 +774,8 @@
       "broad_definition_note": "Includes native Swift actor/continuation/stream handoffs; does not count legacy-only callback/GCD races. P27/P28 causal native handoffs are clear while legacy origin is uncertain.",
       "strict_checking": "observed_survival",
       "strict_scope": "#916 immediate memory-cache pipeline context",
-      "thread_sanitizer": "reported_zero_reports_sequential",
-      "tsan_scope": "Akhrameev reports zero TSan reports on sequential replay; uninformative about concurrent schedules; PENDING_TSAN_ARTIFACTS",
+      "thread_sanitizer": "artifact_supported_zero_reports_sequential",
+      "tsan_scope": "Contributor-supplied host and manual sequential TSan logs audited at PR #2 head d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; zero reports is uninformative about concurrent schedules; integration required.",
       "split_continuation": "not_predicted_to_address_root",
       "proposal_scope": "Counterfactual structural analysis of pitch; no implemented adaptation or validation",
       "nothing_can_catch_it": null,
@@ -788,9 +790,11 @@
       "tsan_observation": {
         "reported_by": "Akhrameev",
         "report_count": 0,
-        "artifact_verified": false,
-        "artifacts": "PENDING_TSAN_ARTIFACTS",
-        "concurrency_limit": "sequential fixture actions"
+        "artifact_verified": true,
+        "artifacts": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/second-author-rerun",
+        "concurrency_limit": "sequential fixture actions",
+        "verification_scope": "sanitized hashes, commands, metadata and counters audited; no new execution by audit agent; raw bytes/binaries absent",
+        "integration_required": "PR #2"
       }
     },
     {
@@ -821,15 +825,17 @@
   "outside_sample_mutation_experiment": {
     "reported_by": "Akhrameev",
     "component": "copy of Kingfisher #2526 cancellation component",
-    "lock_removed": "reported_data_race",
-    "latch_removed_lock_retained": "reported_zero_tsan_reports_most_cancellations_lost",
-    "artifact_verified": false,
-    "artifacts": "PENDING_TSAN_ARTIFACTS",
-    "in_29_family_denominator": false
+    "lock_removed": "TSan warnings recorded in agent and human runs",
+    "latch_removed_lock_retained": "zero TSan warnings with cancellation loss in agent and human runs",
+    "artifact_verified": true,
+    "artifacts": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/tsan-mutation",
+    "in_29_family_denominator": false,
+    "verification_scope": "sanitized-log counts/hashes and reconstructed variant source-copy hashes; contributor execution; no local rerun",
+    "integration_required": "PR #2"
   },
   "v1_1_commit_validation": {
     "artifacts": "reproduction/v1.1-validation/results.json",
     "scope": "separate agent-executed Kingfisher latch and illustrative Nuke reentrancy checks; no TSan execution or 29-family benchmark",
-    "second_author_rerun_artifacts": "PENDING_INDEPENDENT_REPLAY_ARTIFACTS"
+    "second_author_rerun_artifacts": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/second-author-rerun"
   }
 }

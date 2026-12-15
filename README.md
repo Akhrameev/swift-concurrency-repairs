@@ -16,11 +16,17 @@ v1.1 is a review preparation, with unresolved evidence and affiliation placehold
 - Kingfisher's operative change is remembered cancellation. Intermediate `b9ab4483` retains the actor and adds the latch; its fixture passes while its parent fails in the new [paired validation](reproduction/v1.1-validation/README.md), distinct from the original lock-based comparison.
 - Nuke #916 validates the immediate-subscription/memory-cache path under Swift 6; late-subscriber replay is a separate contract check.
 - NIO #3453 remains disputed and excluded from the 29-family denominator.
-- Akhrameev reports independent replay reruns with the same outcomes and zero TSan reports on sequential replays. The latter is uninformative about concurrent schedules. His concurrent component-copy mutation experiment reportedly contrasts a lock-removal race with silent cancellation loss after latch removal. Commands, exact numbers and logs remain `PENDING_TSAN_ARTIFACTS` and `PENDING_INDEPENDENT_REPLAY_ARTIFACTS`.
+- Pavel supplied replay, sequential TSan, concurrent component-copy mutation and Embrace probe artifacts in [PR #2](https://github.com/EhsanAzish80/swift-concurrency-repairs/pull/2). Claude Code wrote/executed the initial scripts at his direction; he reviewed and reran them in his own terminal. An [artifact audit](data/contributor-artifact-audit.json) checks sanitized hashes, metadata and counters; it is not a fresh execution. The host and clean VM record macOS 26.6.2, rather than the original macOS 27.2 record. Sequential TSan silence remains uninformative about concurrent schedules.
 - P30 concerns wasted decode/cache entries, with no post-background-decode check; it does not establish stale image display.
 - Nuke reentrancy and Embrace lifecycle examples are [illustrative cases](data/illustrative-cases.json) outside the targeted sample and the 29-family denominator.
 
 The fixes passed bounded fixtures; no claim covers every schedule. The targeted corpus is not prevalence data. No implemented split-continuation comparison or executed 29-family tool benchmark is claimed. `data/detection-triage.json` separates attributed observations, reporter evidence, predictions and unknowns.
+
+## Contributor evidence dependency
+
+This v1.1 preparation incorporates findings from the immutable [PR #2 snapshot](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction). PR #2 targets `v1.1`; PR #1 targets `main`. **PR #2 has not been merged by this preparation.** Its evidence must be reviewed and integrated before PR #1 can be released. The release gate checks all 205 required artifact paths and their reviewed hashes. The existing local mutation-placeholder README is replaced by PR #2, so its old placeholders remain a blocker until integration.
+
+Pavel's affiliation and optional ORCID are still needed. After integrating the contribution, regenerate the combined manifest rather than accepting either branch's old manifest unchanged. See [the integration plan](Docs/v1.1-artifact-integration.md) and [Embrace attribution](THIRD_PARTY_LICENSES/embrace-attribution.md). A contributor's `tools/validate_artifacts.py passes` statement refers to draft integrity: the default release command must still fail until dependencies, placeholders and preparation status are resolved.
 
 ## Files
 
@@ -31,7 +37,7 @@ The fixes passed bounded fixtures; no claim covers every schedule. The targeted 
 - `reproduction/log-provenance.json`: raw-log and sanitized-log hashes plus the exact redaction policy. Published log bytes have different hashes from raw local logs by design.
 - `THIRD_PARTY_LICENSES/`: notices for the upstream source/manifests. Upstream projects retain their respective licenses; no ownership of upstream code is claimed.
 
-Human roles are detailed in the report: Ehsan owns the method, ledger, source review and original reproductions; Pavel is credited with independent reproduction, TSan experiments and review, pending confirmation. AI assisted retrieval, first-pass coding, fixture construction and drafting. The 29-family labels remain single-author AI-assisted first-pass coding unless a blind second coding is completed; replay validation is not independent classification. No upstream maintainer endorsement is implied.
+Human roles are detailed in the report: Ehsan owns the method, ledger, source review and original reproductions; Pavel explicitly confirmed CRediT roles Investigation and Validation in PR #2; the earlier proposed broader roles are not treated as confirmed. AI assisted retrieval, first-pass coding, fixture construction and drafting. The 29-family labels remain single-author AI-assisted first-pass coding unless a blind second coding is completed; replay validation is not independent classification. No upstream maintainer endorsement is implied.
 
 ## Reproduction instructions (not run during publication)
 
@@ -41,7 +47,7 @@ Read `reproduction/install_fixtures.py` before using it; it edits research manif
 
 The runner's 300-second limit is a timeout, not success. Its process exit status is not a reliable summary of test outcome: inspect each generated metadata JSON `exit_code`, `timed_out`, and the test log. Do not infer that a passing shell wrapper means the test passed. Existing historical behavior of the runner is preserved for provenance.
 
-No current Swift test is launched by the report renderer. Original v1.0 logs remain historical evidence. Separate v1.1 commit-specific validation, when completed, is recorded under `reproduction/v1.1-validation/`; pending second-author artifacts must not be inferred from our local runs.
+No current Swift test is launched by the report renderer. Original v1.0 logs remain historical evidence. Separate v1.1 commit-specific validation, when completed, is recorded under `reproduction/v1.1-validation/`; second-author artifact execution remains distinct from our local checks.
 
 ## Citation and related copies
 

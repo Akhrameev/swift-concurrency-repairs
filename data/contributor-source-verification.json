@@ -1,0 +1,50 @@
+{
+  "method": "GitHub connector reads of upstream PR, commit and pinned contribution resources; existence/status/source review, not fresh runtime execution",
+  "records": [
+    {
+      "url": "https://github.com/embrace-io/embrace-apple-sdk/pull/632",
+      "title": "[EMBR-12070] Fix: Fix: Guard EmbraceUploadOperation against cancel/completion race",
+      "state": "closed",
+      "merged": true,
+      "repair_or_head": "3cb9067d141156d2fec61881715950f1c64323c5",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/embrace-io/embrace-apple-sdk/pull/450",
+      "title": "[EMBR-9619] possible-deadlock-in-session-controller",
+      "state": "closed",
+      "merged": true,
+      "repair_or_head": "c46178f882b145f1f9075237473215f06adecba4",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/embrace-io/embrace-apple-sdk/pull/905",
+      "title": "Serialize session controller lifecycle snapshots",
+      "state": "open",
+      "merged": false,
+      "repair_or_head": "db260368339208a0dc57d28d5e24412043f2d2f2",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/embrace-io/embrace-apple-sdk/commit/c46178f882b145f1f9075237473215f06adecba4",
+      "sha": "c46178f882b145f1f9075237473215f06adecba4",
+      "parents": [
+        "8774f64dcf7340b1aa83bc7d512c210bc0430f22"
+      ],
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/embrace-io/embrace-apple-sdk/commit/3cb9067d141156d2fec61881715950f1c64323c5",
+      "sha": "3cb9067d141156d2fec61881715950f1c64323c5",
+      "parents": [
+        "84b846298a2c949bdc105e71a856a8c3cfdafef6"
+      ],
+      "checked_on": "2026-12-15"
+    },
+    {
+      "url": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction",
+      "verified": true,
+      "checked_on": "2026-12-15"
+    }
+  ]
+}

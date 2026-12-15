@@ -6,7 +6,7 @@ Ehsan Azish | Independent developer
 
 Pavel Akhrameev | PENDING_AKHRAMEEV_AFFILIATION
 
-Technical report, version 1.1 (review preparation) | 12 December 2026
+Technical report, version 1.1 (review preparation) | 15 December 2026
 
 TECHNICAL REPORT - NOT PEER REVIEWED
 
@@ -53,20 +53,27 @@ The broader A majority is exploratory and definition-sensitive. Two Nuke and two
 
 # 2. Thread Sanitizer and lifecycle obligations
 
-Akhrameev reports re-running the replays with Thread Sanitizer (TSan), producing zero reports. The fixtures impose sequential state-machine actions, so silence is uninformative about behavior under real concurrency and does not demonstrate sanitizer blindness. Exact commands, compiler flags, environment and logs: PENDING_TSAN_ARTIFACTS.
+Pavel Akhrameev supplied replay and mutation artifacts in repository PR #2. Sanitized logs, metadata and hashes were audited at the immutable snapshot [A1]; no new execution by the preparation agent is claimed. Integration of PR #2 is required before release.
 
-## Mutation experiment on a component copy
+## Sequential replays under TSan
 
-Akhrameev reports testing a copy of the Kingfisher #2526 cancellation component with genuinely concurrent actions. Removing its lock caused TSan to report a data race. Removing only its remembered-cancellation latch left TSan silent while most cancellations were lost. These are reported contrasting outcomes: mutual exclusion protects memory access, while the latch preserves a lifecycle obligation. They are not measurements of the unmodified application or of all 29 families.
+Both faulty and repaired replay revisions were run with Thread Sanitizer. The recorded faulty behavior and repaired/control outcomes matched the original record, with zero TSan reports. The imposed sequential state-machine actions make that silence uninformative about concurrent schedules. NIO remains unreproduced and disputed. Commands record --sanitize=thread; result files record sanitizer symbols in the test binaries, which are not redistributed.
 
-| Component-copy condition | Reported TSan outcome | Reported lifecycle outcome |
-| --- | --- | --- |
-| Lock removed | Data race reported | Not a cancellation-rate estimate |
-| Latch removed; lock retained | No report | Most cancellations lost |
+## Concurrent mutation experiment on a component copy
 
-## Reproduction status and credit
+The component copy is based on Kingfisher 77173fa007500c701392d8376a5fa43a4aee9990. Each iteration calls cancel() and setTask() through DispatchQueue.concurrentPerform, then measures target cancellation. The schedule is concurrent, not forced to a single order. Reconstructed variant hashes match the supplied source patches and both result sets.
 
-Experiment design and execution are credited to Akhrameev, pending confirmation. Exact numbers, schedules, copy provenance, mutation diffs, commands and raw/sanitized logs are PENDING_TSAN_ARTIFACTS. reproduction/tsan-mutation/README.md specifies the evidence required before these claims can be treated as artifact-verified. No counts or logs have been inferred or fabricated.
+| Variant | AI TSan warnings | AI losses / 2000 | Pavel TSan warnings | Pavel losses / 2000 |
+| --- | --- | --- | --- | --- |
+| Baseline (lock + latch) | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 | 0, 0, 0 |
+| Lock removed | 2, 2, 2 | 0, 0, 0 | 4, 4, 2 | 0, 0, 0 |
+| Latch removed; lock kept | 0, 0, 0 | 2000, 1999, 1999 | 0, 0, 0 | 1997, 1998, 1999 |
+
+Cells list separate runs, not unique races or production failure rates. Lock removal yields TSan warnings; latch removal loses cancellation with synchronized memory access. The fixture prints loss counters rather than asserting the invariant, so exit 0 alone is not a lifecycle result. These component-copy mutations are outside the 29-family denominator.
+
+## Provenance and execution limits
+
+Claude Code wrote scripts and executed initial runs at Pavel's direction; Pavel reviewed and reran them in his terminal. His confirmed roles are Investigation and Validation. Host and VM record macOS 26.6.2, unlike the original macOS 27.2 record. Raw logs and binaries are absent; this audit verifies sanitized evidence. Appendix D states the same-OS VM and instrumentation limits.
 
 # 3. Kingfisher: cancellation before attachment
 
@@ -182,16 +189,16 @@ This report offers cases and limits for discussion. It does not claim that the p
 
 Complete concurrency checking diagnoses potential data-race hazards within its language model and available annotations. Unsafe opt-outs and foreign or manually synchronized components require separate reasoning. Even correctly synchronized access can preserve the wrong protocol, forget an outcome or select the wrong owner. This report's source-declared A/B/C tags are therefore context labels, not proof that all defective paths lie inside a fully checked boundary. [S2]
 
-The completed Kingfisher component comparison supplies one Swift 5 complete-checking survival context. Nuke supplies one Swift 6 production-pipeline context. These establish bounded existence, not a compiler false-negative rate. Akhrameev reports that the replays were re-run with TSan and produced zero reports. Their sequential fixture actions make that result uninformative about real concurrent schedules; commands and logs remain PENDING_TSAN_ARTIFACTS. IINA P17 and P19 detections remain reporter traces, not executions by this project. See section 2. [S3]
+The original Kingfisher comparison supplies one Swift 5 complete-checking survival context; Nuke supplies one Swift 6 production-pipeline context. These establish bounded existence, not a compiler false-negative rate. Supplied second-author logs now support zero TSan reports on sequential replays, with unchanged fixture outcomes. That silence is uninformative about concurrent schedules. The separate concurrent component-copy mutations contrast memory protection with lifecycle state retention (section 2). IINA P17 and P19 remain reporter traces, not executions by this project. [S3, A1]
 
 | Audit column | Recorded evidence across 29 families |
 | --- | --- |
 | Strict checking | 2 saved survival contexts; 21 source-predicted scope mismatches; 6 unknown |
-| Thread Sanitizer | 2 reporter detections; 2 reported sequential replays with zero reports (artifacts pending); 2 candidates not run; 21 other source predictions; 2 unknown |
+| Thread Sanitizer | 2 reporter detections; 2 artifact-supported sequential replay contexts with zero reports; 2 candidates not run; 21 other source predictions; 2 unknown |
 | Split-continuation pitch | 2 redesign-relevant families, unvalidated; 27 roots not addressed by registration ordering alone |
 | Nothing catches it | Unknown for every family; no exhaustive negative result |
 
-The columns are not interchangeable outcomes. A scope prediction means that the established root does not require the property the approach normally checks. It is not a demonstrated tool miss. A proposed API is also not a detector: applying it changes code and requires a separate equivalence and outcome argument. Reproducing one failure without running a sanitizer does not establish sanitizer blindness. Reported observations with missing artifacts remain separate from independently verified local execution and from source predictions.
+The columns are not interchangeable outcomes. A scope prediction means that the established root does not require the property the approach normally checks. It is not a demonstrated tool miss. A proposed API is also not a detector: applying it changes code and requires a separate equivalence and outcome argument. Reproducing one failure without running a sanitizer does not establish sanitizer blindness. Contributor-supplied execution, an independent audit of its artifacts, new local execution and source predictions remain distinct evidence levels.
 
 ## Why the distribution is not a prevalence result
 
@@ -218,7 +225,7 @@ A useful regression plan includes cancellation before attachment, cancellation a
 
 Prefer an explicit, valid API-level ordering over a loop whose only argument is that it ran often. Preserve production lock boundaries. Test adapters should identify which action is being modeled and whether they bypass application integration. A reduction that calls two state-machine methods in an order impossible under the production lock cannot validate the claimed bug. Save the faulty and repaired revision, language mode, flags, fixture, result and controls together.
 
-These are proposed review/test practices. Akhrameev reports independent reruns and mutation experiments, with evidence still pending as identified in section 2. Finite passes do not prove all schedules safe, and no amount of repetition repairs an invalid reduction. The retained v1.0 fixtures remain bounded regression observations.
+These practices and fixtures remain bounded observations. Contributor evidence is audited in section 2 and Appendix D; finite passes do not prove all schedules safe or repair an invalid reduction.
 
 # 10. Negative evidence, limits and prior work
 
@@ -228,7 +235,7 @@ NIO P01 (#3453) did not reproduce in the completed isolated state-machine/public
 
 ## What this report cannot establish
 
-The 29-family classification remains single-author AI-assisted first-pass coding by Ehsan; independent replay validation does not constitute a blind second coding. No investigator-ratified independent human ratings or kappa are recorded. Families may be split or recoded by a future reviewer. Targeted discovery, capped windows and repository clustering limit external validity. Historical source was tested with the installed modern toolchain/runtime. Internal components, production pipelines and full applications are different validation levels. The reported sequential TSan replays are uninformative about concurrent schedules; the mutation study on a component copy has a narrower, separate scope and awaits artifacts. No full upstream suite or 29-family sanitizer benchmark is claimed.
+The 29-family classification remains single-author AI-assisted first-pass coding by Ehsan; independent replay validation does not constitute a blind second coding. No investigator-ratified independent human ratings or kappa are recorded. Families may be split or recoded by a future reviewer. Targeted discovery, capped windows and repository clustering limit external validity. Historical source was tested with the installed modern toolchain/runtime. Internal components, production pipelines and full applications are different validation levels. The artifact-supported sequential TSan replays are uninformative about concurrent schedules; the mutation study on a component copy has a narrower, separate scope. Contributor scripts were AI-assisted and their human reruns used the same scripts; this is not independently authored instrumentation or blind second coding. No full upstream suite or 29-family sanitizer benchmark is claimed.
 
 An accepted patch and passing controls strengthen a local diagnosis; they do not prove universal correctness. Later related changes can concern a new property rather than a regression. Pre-merge IINA lock-order mistakes and bundled workaround reversions are not counted as independent shipped-fix failures. Lack of a later issue is not evidence that a repair is complete.
 
@@ -255,23 +262,69 @@ In Sources/Nuke/Tasks/TaskFetchOriginalData.swift, line 74 is the initial guard,
 
 The commit adds cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:), gated for both queue modes. Lines 150-153 suspend in the delegate, cancel, drain the actor and release the gate; lines 160-161 assert that no loading starts and the queue is empty. During v1.1 preparation the upstream test failed on parent 2197bea6147a317c7719be439c194783fa45d822 and passed on the repair, using test-only SwiftPM/resource/helper adapters. Production sources were unchanged. See Appendix C for paired outcomes and limits. [N2]
 
-## I02. Embrace: a snapshot before the lifecycle lock
+# 11. Illustrative cases: Embrace session snapshots
 
-Embrace embrace-io/embrace-apple-sdk#905 and issue #904 describe SessionController reading the session snapshot before acquiring its lifecycle lock: a heartbeat can restore an ended session, overlapping ends can duplicate uploader invocations, and overlapping starts can lose or duplicate a part. This is a GCD/lock check-then-act case, not async/await reentrancy. Status checked 12 December 2026: fix proposed, pending maintainer review (PR open, unmerged; issue open). The proposed fix author, Akhrameev, is a co-author of this report; this is a disclosed author contribution, not independent maintainer acceptance. Production frequency and duplicate network delivery remain unmeasured. [E1, E2]
+I02 remains outside the sampling procedure and the 29-family denominator. It is a GCD/lock check-then-act case, not async/await reentrancy.
 
-## I03. Other Embrace lifecycle examples
+## I02. Embrace #905 / issue #904
 
-Cancel racing completion, and a deadlock fix opening a new gap: PENDING_EMBRACE_LINKS. These are leads awaiting exact sources and validation, not established findings or extra sampled families.
+SessionController reads a session snapshot before acquiring its lifecycle lock. Overlapping ends can queue duplicate uploader invocations; a heartbeat can restore an ended session; overlapping starts can lose or duplicate a part. The supplied probes exercise the real controller with local test support. The measured uploader calls are not proof of duplicate network delivery. [E1, E2, A1]
+
+| Pavel's manual probe | Base 5d03206c / 300 | Proposed head db260368 / 300 |
+| --- | --- | --- |
+| Overlapping ends: duplicate uploads | 39 | 0 |
+| Heartbeat vs end: restored sessions | 196 | 0 |
+| Overlapping starts: duplicate uploads | 222 | 0 |
+| Overlapping starts: iterations with open part | 287 | 0 |
+
+These are the supplied manual-run counts; the AI-directed run had different counts but the same direction. The probes impose overlap, not a deterministic interleaving or production failure rate. The snapshot methods print measurements without asserting invariants, so exit 0 is not a correctness result. Older revisions lacked the storage API needed by the open-part probe; that probe was not run there.
+
+## Status and author disclosure
+
+Upstream #905 was checked again on 15 December 2026: open and unmerged, fix proposed, pending maintainer review, at head db260368339208a0dc57d28d5e24412043f2d2f2. Pavel Akhrameev, a co-author of this report, authored that proposed fix and supplied these probes; no independent maintainer acceptance is implied. Production reachability and frequency were not measured.
+
+## Recovery is a separate question
+
+The contributor describes one-off in-process next-launch recovery simulations, outside the recorded run set. They do not establish a real process restart, network upload, or closure of open spans. Those simulations are excluded from the report's recorded findings. The raw fixtures, logs and limitations remain at the pinned artifact snapshot [A1].
+
+# 11. Illustrative cases: two Embrace repair histories
+
+I03a and I03b are outside the targeted sample and its 29-family denominator. Their upstream PRs and full revision pairs were verified on 15 December 2026. [E3, E4]
+
+## I03a. Embrace #632: cancellation racing completion
+
+The #632 repair guards upload-operation state and adds a once-only completion gate. Its pair is 84b846298a2c949bdc105e71a856a8c3cfdafef6 and 3cb9067d141156d2fec61881715950f1c64323c5. The upstream test cancels after success; the concurrent probe overlaps cancel() with a gated HTTP response and delay sweep. Silence here does not refute reporter evidence about a separate task-access race. [E3, A1]
+
+| Pavel's check | Repair control | Faulty parent |
+| --- | --- | --- |
+| Upstream test: repeated runs | 5/5 pass | 5/5 fail |
+| Concurrent completions: duplicates / 3000 | 0 | 2412 |
+| Concurrent + TSan: duplicates / 3000 | 0 | 2385 |
+| Concurrent + TSan: warning reports | 0 | 0 |
+
+The probe asserts duplicate and missing completions, but its finite settling window may miss late duplicates. It does not measure the whole repair’s diagnostic reach.
+
+## I03b. Embrace #450: a deadlock-oriented repair exposes a snapshot gap
+
+Repair c46178f882b145f1f9075237473215f06adecba4 (parent 8774f64dcf7340b1aa83bc7d512c210bc0430f22) moves reads before the lifecycle lock and publication after it to avoid nested-lock deadlock. Paired counters support a snapshot gap: zero on the parent, nonzero after repair, zero on proposed #905. This is no general incomplete-fix rate. [E4, A1]
+
+| Pavel's snapshot measurements / 300 | Parent 8774f64d | Repair c46178f8 |
+| --- | --- | --- |
+| Overlapping ends: duplicate uploads | 0 | 212 |
+| Heartbeat vs end: restored sessions | 0 | 125 |
+| Overlapping starts: duplicate uploads | 0 | 172 |
+
+Counts are bounded observations. Tests were adapted for OTel setup. Snapshot methods were reordered after execution without executed-file hashes; that provenance limit remains.
 
 # Author contributions and AI assistance
 
 ## Author contributions
 
-CRediT-style roles, subject to PENDING_AKHRAMEEV_CONFIRMATION. Ehsan Azish: conceptualization, data curation, source review, original reproductions, writing (original draft). Pavel Akhrameev (@Akhrameev): independent reproduction of all replays, TSan mutation experiments, validation, review, writing (review & editing). Reported execution claims await the artifacts identified in this report.
+Ehsan Azish: conceptualization, data curation, source review, original reproductions, writing (original draft). Pavel Akhrameev (@Akhrameev): Investigation; Validation, as explicitly confirmed in PR #2. The previous proposed broader roles are not treated as confirmed. Pavel supplied scripts, experiment evidence and manual reruns of the original replays and new lifecycle probes. [A1]
 
 ## Human contributions and AI-assisted work
 
-Ehsan is responsible for the report method, ledger, source review and original reproductions; Akhrameev is credited with independent reruns, mutation experiments, validation and review, pending confirmation. AI assistance was used for source retrieval, extraction, provisional classification, research-fixture construction, report drafting and v1.1 editorial/artifact preparation. Human responsibility for the work does not imply that all fixture code was written unaided.
+Ehsan is responsible for the method, ledger, source review and original reproductions. Pavel directed Claude Code to write and execute the new scripts/probes, reviewed the scripts, then reran them in his own terminal. The supplied VM runs were AI-executed at his direction, not additional manual runs. AI assistance also supported source retrieval, extraction, provisional classification, original research-fixture construction, drafting and v1.1 editorial/artifact preparation. Human responsibility does not imply unaided fixture coding.
 
 The 29-family labels remain single-author AI-assisted first-pass coding by Ehsan. Independent replay execution is not an independent blind classification, and no human inter-rater agreement score is claimed. No upstream maintainer endorsement or affiliation is implied. A future academic study would require its own research question and validation.
 
@@ -324,7 +377,7 @@ P07 links the original #2398 family; its completed local observation is the late
 
 # Appendix B. Reproduction and artifact provenance
 
-The original completed observations were recorded on a Mac Studio (Mac13,1), Apple M1 Max, 32 GB, macOS 27.2 build 26B123, Apple Swift 6.4.2 (swiftlang-6.4.2.1.9), Xcode 27.2 build 27B52 and the macOS 27.2 SDK. These identifiers are copied from the frozen execution record; historical sources were not tested on historical runtimes. For v1.1, Akhrameev reports independently re-running all three replays (Nuke #916, Kingfisher #2526 and NIO #3453) with the same outcomes; NIO still did not reproduce and remains disputed. Independent run commands, environment and logs remain PENDING_INDEPENDENT_REPLAY_ARTIFACTS.
+The original completed observations were recorded on a Mac Studio (Mac13,1), Apple M1 Max, 32 GB, macOS 27.2 build 26B123, Apple Swift 6.4.2 (swiftlang-6.4.2.1.9), Xcode 27.2 build 27B52 and the macOS 27.2 SDK. These identifiers are copied from the frozen execution record; historical sources were not tested on historical runtimes. For v1.1, the second author supplied reruns with matching outcomes on a different recorded OS. See Appendix D for human/AI provenance, the same-OS VM limit and the unmerged evidence dependency. NIO still did not reproduce and remains disputed.
 
 ## Kingfisher #2526
 
@@ -350,7 +403,7 @@ Nuke and Kingfisher add research test targets; NIO isolates the research target 
 
 ## What the retained record contains
 
-The companion retains fixtures, test-only manifest diffs, selected dependency resolution, sanitized build/test logs, commands, exit codes and available timestamps. Raw-log and sanitized-log hashes and redaction policy are in reproduction/log-provenance.json. The v1.0 archive has DOI 10.5281/zenodo.24005436; no v1.1 DOI or public release has been assigned. The second author's independent reruns and TSan mutations await artifacts. Separate agent-executed commit checks and their logs are retained in reproduction/v1.1-validation/ (Appendix C). Source PR and commit links remain independently inspectable.
+The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; v1.1 is not released. Contributor evidence is cited at the immutable PR #2 snapshot [A1] pending integration. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
 
 Some initial whole-command times were not captured; logs retain test durations. Later runs record timing, but cache-dependent build time is not human adjudication time. Per-case coding time was unmeasured. The 29-family diagnostic matrix remains source triage, not an executed benchmark.
 
@@ -380,6 +433,31 @@ The parent uses the repair commit's unchanged upstream test and AsyncGate helper
 ## Commands, logs and setup failures
 
 reproduction/v1.1-validation/results.json records exact commands, revision SHAs, exit statuses, environment, raw/sanitized hashes and redaction policy; the directory includes both test-only diffs and logs. Initial attempts failed to compile because of a missing await in the Kingfisher adapter and package-local @retroactive attributes in Nuke test helpers. These setup failures are retained and do not count as runtime evidence. The successful retries and expected parent test failures are recorded separately. No TSan run or new three-replay campaign was performed by this preparation agent.
+
+# Appendix D. Contributor evidence and dependency
+
+Repository PR #2 was reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7. This preparation updates v1.1 before integrating that PR, so evidence is cited at an immutable fork snapshot [A1]. Release validation requires the reviewed evidence files and hashes. Neither PR is merged by this work.
+
+## What was supplied and audited
+
+The audit compared the contributor manifest, result metadata and sanitized logs. It did not execute Swift, download the VM, or recover raw logs/binaries. Machine-readable results are in data/contributor-artifact-audit.json; tools/audit_contributor_artifacts.py repeats the log/metadata audit against the pinned extraction. Scripts, copy hashes and limitations are documented separately from execution identity.
+
+| Evidence | Initial execution | Human verification |
+| --- | --- | --- |
+| Original replay cases | Claude Code at Pavel's direction | Pavel: same scripts, plain + TSan |
+| Kingfisher mutation variants | Claude Code at Pavel's direction | Pavel: same scripts; same direction |
+| Embrace lifecycle probes | Claude Code at Pavel's direction | Pavel: same direction; counts vary |
+| Digest-pinned tart VM | Claude Code at Pavel's direction | Not an additional manual run |
+
+## Environment and epistemic limits
+
+Host and VM record macOS 26.6.2 (25G83), arm64, Swift 6.4.2 and Xcode 27.2 (27B52); the original record says macOS 27.2. The digest pins a clean environment on the same OS, not the original runtime or a newer guest. Recorded nm symbol counts cannot be reconstructed without the binaries.
+
+Supplied raw-log hashes are provenance declarations; the audit verifies only published sanitized bytes. Measurements in the snapshot probes must be read from their printed counters. A later source-order adjustment lacks executed-file hashes. One-off recovery simulations are outside the recorded evidence. None of these replications is blind second coding of the 29-family ledger.
+
+## Remaining release work
+
+Review and integrate PR #2, preserve its evidence and regenerate the combined manifest. The Embrace licence question is answered by THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's affiliation and optional ORCID remain unresolved. Recheck upstream status, finish author review, inspect the final PDF and pass default validation before tagging or publishing.
 
 # References and source links
 
@@ -421,8 +499,14 @@ reproduction/v1.1-validation/results.json records exact commands, revision SHAs,
 
 **[N2]** Nuke 08e6441bb1a79393508760b6e683d12688c27132: post-suspension cancellation recheck and gated upstream regression test. [Source](https://github.com/kean/Nuke/commit/08e6441bb1a79393508760b6e683d12688c27132).
 
-**[E1]** Embrace #905: proposed lifecycle snapshot fix; open and unmerged as of 12 December 2026. [Source](https://github.com/embrace-io/embrace-apple-sdk/pull/905).
+**[E1]** Embrace #905: proposed lifecycle snapshot fix; open and unmerged as of 15 December 2026. [Source](https://github.com/embrace-io/embrace-apple-sdk/pull/905).
 
 **[E2]** Embrace #904: heartbeat/end, overlapping-end and overlapping-start report. [Source](https://github.com/embrace-io/embrace-apple-sdk/issues/904).
+
+**[E3]** Embrace #632, merged: upload cancel/completion race, repair 3cb9067d141156d2fec61881715950f1c64323c5. [Source](https://github.com/embrace-io/embrace-apple-sdk/pull/632).
+
+**[E4]** Embrace #450, merged: deadlock-oriented SessionController refactor, c46178f882b145f1f9075237473215f06adecba4. [Source](https://github.com/embrace-io/embrace-apple-sdk/pull/450).
+
+**[A1]** Pavel Akhrameev: contributor artifacts reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; repository PR #2 is not yet integrated into this preparation. [Source](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction).
 
 All case PR links in Appendix A are additional primary source references. Reference metadata and inspected sections were checked in the preceding literature review. No claim of exhaustive literature coverage is made.
