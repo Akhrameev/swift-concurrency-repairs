@@ -1,0 +1,101 @@
+Building for debugging...
+[Computing dependencies]
+[Provisioning 1 / 87]
+[Provisioning 15 / 87]
+[Using on-disk description]
+[1 / 5]
+[1 / 3] EmbraceCaptureServiceTests-product
+[1 / 4] EmbraceIO
+[1 / 5] SwiftIDEUtils
+Build complete! (4,22 secs)
+Test Suite 'Selected tests' started at 2026-12-12 22:51:04.973.
+Test Suite 'EmbraceUploadInternalTests.xctest' started at 2026-12-12 22:51:04.975.
+Test Suite 'EmbraceUploadOperationConcurrencyTests' started at 2026-12-12 22:51:04.975.
+Test Case '-[EmbraceUploadInternalTests.EmbraceUploadOperationConcurrencyTests test_completionFiresExactlyOnce_whenCancelOverlapsResponse]' started.
+Test Case '-[EmbraceUploadInternalTests.EmbraceUploadOperationConcurrencyTests test_completionFiresExactlyOnce_whenCancelOverlapsResponse]' passed (25.363 seconds).
+Test Suite 'EmbraceUploadOperationConcurrencyTests' passed at 2026-12-12 22:51:30.338.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.363 (25.364) seconds
+Test Suite 'EmbraceUploadInternalTests.xctest' passed at 2026-12-12 22:51:30.338.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.363 (25.364) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:30.338.
+	 Executed 1 test, with 0 failures (0 unexpected) in 25.363 (25.365) seconds
+REPLAY-RESULT iterations=3000 single=3000 double=0 lost=0
+REPLAY-OUTCOMES cancelled=529 success=2471
+Test Suite 'Selected tests' started at 2026-12-12 22:51:30.502.
+Test Suite 'EmbraceStorageInternalTests.xctest' started at 2026-12-12 22:51:30.504.
+Test Suite 'EmbraceStorageInternalTests.xctest' passed at 2026-12-12 22:51:30.504.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:30.504.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:30.610.
+Test Suite 'EmbraceObjCUtilsInternalTests.xctest' started at 2026-12-12 22:51:30.611.
+Test Suite 'EmbraceObjCUtilsInternalTests.xctest' passed at 2026-12-12 22:51:30.611.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:30.611.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:30.710.
+Test Suite 'EmbraceOTelInternalTests.xctest' started at 2026-12-12 22:51:30.712.
+Test Suite 'EmbraceOTelInternalTests.xctest' passed at 2026-12-12 22:51:30.712.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:30.712.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:30.818.
+Test Suite 'EmbraceMacrosTests.xctest' started at 2026-12-12 22:51:30.820.
+Test Suite 'EmbraceMacrosTests.xctest' passed at 2026-12-12 22:51:30.820.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:30.820.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:30.920.
+Test Suite 'EmbraceIOTests.xctest' started at 2026-12-12 22:51:30.921.
+Test Suite 'EmbraceIOTests.xctest' passed at 2026-12-12 22:51:30.921.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:30.921.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.014.
+Test Suite 'EmbraceCrashlyticsSupportTests.xctest' started at 2026-12-12 22:51:31.015.
+Test Suite 'EmbraceCrashlyticsSupportTests.xctest' passed at 2026-12-12 22:51:31.015.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.015.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.112.
+Test Suite 'EmbraceCrashTests.xctest' started at 2026-12-12 22:51:31.114.
+Test Suite 'EmbraceCrashTests.xctest' passed at 2026-12-12 22:51:31.114.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.114.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.218.
+Test Suite 'EmbraceCoreTests.xctest' started at 2026-12-12 22:51:31.219.
+Test Suite 'EmbraceCoreTests.xctest' passed at 2026-12-12 22:51:31.219.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.219.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.321.
+Test Suite 'EmbraceCoreDataInternalTests.xctest' started at 2026-12-12 22:51:31.322.
+Test Suite 'EmbraceCoreDataInternalTests.xctest' passed at 2026-12-12 22:51:31.322.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.322.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.409.
+Test Suite 'EmbraceConfigurationTests.xctest' started at 2026-12-12 22:51:31.410.
+Test Suite 'EmbraceConfigurationTests.xctest' passed at 2026-12-12 22:51:31.410.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.411.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.507.
+Test Suite 'EmbraceConfigInternalTests.xctest' started at 2026-12-12 22:51:31.508.
+Test Suite 'EmbraceConfigInternalTests.xctest' passed at 2026-12-12 22:51:31.508.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.508.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.609.
+Test Suite 'EmbraceCommonInternalTests.xctest' started at 2026-12-12 22:51:31.611.
+Test Suite 'EmbraceCommonInternalTests.xctest' passed at 2026-12-12 22:51:31.611.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.611.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-12 22:51:31.704.
+Test Suite 'EmbraceCaptureServiceTests.xctest' started at 2026-12-12 22:51:31.705.
+Test Suite 'EmbraceCaptureServiceTests.xctest' passed at 2026-12-12 22:51:31.705.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 22:51:31.705.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds

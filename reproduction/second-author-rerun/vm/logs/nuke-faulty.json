@@ -1,0 +1,22 @@
+{
+  "command": [
+    "swift",
+    "test",
+    "--disable-sandbox",
+    "--package-path",
+    "/RESEARCH_ROOT/nuke",
+    "--cache-path",
+    "/RESEARCH_ROOT/cache",
+    "--filter",
+    "ResearchRepro",
+    "--jobs",
+    "4",
+    "-v"
+  ],
+  "started_utc": "2026-12-13T04:36:22.344138+00:00",
+  "production_revision": "be75e5ff30d50ed6b7ce3fff6839d9b490678d20",
+  "timed_out": false,
+  "exit_code": 1,
+  "elapsed_seconds": 59.012,
+  "ended_utc": "2026-12-13T04:37:21.356901+00:00"
+}

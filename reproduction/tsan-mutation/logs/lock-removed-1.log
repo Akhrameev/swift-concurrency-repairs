@@ -1,0 +1,151 @@
+warning: 'lock-removed': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/lock-removed/Sources/Info.plist
+Building for debugging...
+[Pre-planning 1 / 124]
+[Planning deferred tasks]
+[43 / 70]
+[44 / 71] Kingfisher
+[54 / 169]
+[58 / 169]
+[66 / 169]
+[69 / 169]
+[70 / 169]
+[76 / 169]
+[78 / 169]
+[82 / 169]
+[88 / 169]
+[91 / 169]
+[93 / 169]
+[94 / 169]
+[106 / 169]
+[112 / 169]
+[114 / 169]
+[119 / 169]
+[124 / 169]
+[125 / 169]
+[126 / 169]
+[130 / 169]
+[131 / 169]
+[142 / 169] Kingfisher
+[143 / 169] Kingfisher
+[150 / 169] Kingfisher
+/RESEARCH_ROOT/lock-removed/Sources/General/ImageSource/AVAssetImageDataProvider.swift:146:79: [1;33mwarning: [1;39m'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m144 |[0;0m         }
+[0;36m145 |[0;0m #else
+[0;36m146 |[0;0m         guard let destination = CGImageDestinationCreateWithData(mutableData, kUTTypeJPEG, 1, nil) else {
+    [0;36m|[0;0m                                                                               `- [1;33mwarning: [1;39m'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m147 |[0;0m             return nil
+[0;36m148 |[0;0m         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/RESEARCH_ROOT/lock-removed/Sources/Image/Image.swift:348:57: [1;33mwarning: [1;39m'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m346 |[0;0m         let info: [String: Any] = [
+[0;36m347 |[0;0m             kCGImageSourceShouldCache as String: true,
+[0;36m348 |[0;0m             kCGImageSourceTypeIdentifierHint as String: kUTTypeGIF
+    [0;36m|[0;0m                                                         `- [1;33mwarning: [1;39m'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m349 |[0;0m         ]
+[0;36m350 |[0;0m         #endif
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/RESEARCH_ROOT/lock-removed/Sources/General/KingfisherManager.swift:875:53: [1;33mwarning: [1;39m'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture\ImplicitStrongCapture]8;;\]
+ [0;36m859 |[0;0m                 forcedExtension: options.forcedExtension,
+ [0;36m860 |[0;0m                 callbackQueue: .untouch
+ [0;36m861 |[0;0m             ) { originalImageCacheType in
+     [0;36m|[0;0m               |- [1;39mnote: [1;39m'self' implicitly strongly captured here[0;0m
+     [0;36m|[0;0m               `- [1;39mnote: [1;39madd 'self' as a capture list item to silence[0;0m
+ [0;36m862 |[0;0m                 let canAcceptDiskCache = !options.fromMemoryCacheOrRefresh
+ [0;36m863 |[0;0m                 let canUseOriginalImageCache =
+     [0;36m:[0;0m
+ [0;36m873 |[0;0m                         context: context,
+ [0;36m874 |[0;0m                         options: options,
+ [0;36m875 |[0;0m                         fallbackToDownload: { [weak self] in
+     [0;36m|[0;0m                                                     |- [1;33mwarning: [1;39m'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture\ImplicitStrongCapture]8;;\]
+     [0;36m|[0;0m                                                     `- [1;39mnote: [1;39mexplicitly assign the capture list item to silence[0;0m
+ [0;36m876 |[0;0m                             guard let self else { return }
+ [0;36m877 |[0;0m                             _ = self.loadAndCacheImage(
+
+[#ImplicitStrongCapture]: <https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture>
+[152 / 169] Kingfisher
+[159 / 170] ResearchRepro-product
+[163 / 178]
+[164 / 178]
+[167 / 178] ResearchRepro-product
+[172 / 178] ResearchRepro-product
+[174 / 178] ResearchRepro-product
+Build complete! (14,06 secs)
+Test Suite 'Selected tests' started at 2026-12-12 20:04:48.318.
+Test Suite 'ResearchRepro.xctest' started at 2026-12-12 20:04:48.320.
+Test Suite 'DefectPath' started at 2026-12-12 20:04:48.320.
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' started.
+==================
+WARNING: ThreadSanitizer: data race (pid=51807)
+  Write of size 8 at 0x00010de03c18 by thread T1:
+    #0 CancellationDownloadTask.setTask(_:) ImageDownloader.swift:171 (ResearchRepro:arm64+0x165a68)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55ec)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+
+  Previous read of size 8 at 0x00010de03c18 by thread T3:
+    #0 CancellationDownloadTask.cancel() ImageDownloader.swift:179 (ResearchRepro:arm64+0x165bd4)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55d0)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+    #5 _swift_dispatch_apply_current <null> (libswiftDispatch.dylib:arm64e+0x4f38)
+    #6 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Location is heap block of size 33 at 0x00010de03c00 allocated by thread T3:
+    #0 malloc <null> (libclang_rt.tsan_osx_dynamic.dylib:arm64e+0x67d68)
+    #1 _malloc_type_malloc_outlined <null> (libsystem_malloc.dylib:arm64e+0x1e6a4)
+    #2 DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:14 (ResearchRepro:arm64+0x4750)
+    #3 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Thread T1 (tid=358854261, running) is a GCD worker thread
+
+  Thread T3 (tid=358854329, running) is a GCD worker thread
+
+SUMMARY: ThreadSanitizer: data race ImageDownloader.swift:171 in CancellationDownloadTask.setTask(_:)
+==================
+==================
+WARNING: ThreadSanitizer: data race (pid=51807)
+  Read of size 1 at 0x00010de03c20 by thread T1:
+    #0 CancellationDownloadTask.setTask(_:) ImageDownloader.swift:172 (ResearchRepro:arm64+0x165ab0)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55ec)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+
+  Previous write of size 1 at 0x00010de03c20 by thread T3:
+    #0 CancellationDownloadTask.cancel() ImageDownloader.swift:178 (ResearchRepro:arm64+0x165b9c)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55d0)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+    #5 _swift_dispatch_apply_current <null> (libswiftDispatch.dylib:arm64e+0x4f38)
+    #6 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Location is heap block of size 33 at 0x00010de03c00 allocated by thread T3:
+    #0 malloc <null> (libclang_rt.tsan_osx_dynamic.dylib:arm64e+0x67d68)
+    #1 _malloc_type_malloc_outlined <null> (libsystem_malloc.dylib:arm64eerror: Process '/Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xctest -XCTest ResearchRepro.DefectPath/testConcurrentCancelAndAttach /RESEARCH_ROOT/build-lock-removed/out/Products/Debug/ResearchRepro.xctest' exited with unexpected signal code 6
++0x1e6a4)
+    #2 DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:14 (ResearchRepro:arm64+0x4750)
+    #3 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Thread T1 (tid=358854261, running) is a GCD worker thread
+
+  Thread T3 (tid=358854329, running) is a GCD worker thread
+
+SUMMARY: ThreadSanitizer: data race ImageDownloader.swift:172 in CancellationDownloadTask.setTask(_:)
+==================
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' passed (0.301 seconds).
+Test Suite 'DefectPath' passed at 2026-12-12 20:04:48.622.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.301 (0.302) seconds
+Test Suite 'ResearchRepro.xctest' passed at 2026-12-12 20:04:48.622.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.301 (0.302) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 20:04:48.622.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.301 (0.304) seconds
+REPLAY-DEFECT lostCancellations=0/2000
+ThreadSanitizer: reported 2 warnings
+Note: Some test targets reported failures:
+  - ResearchRepro (XCTest)

@@ -1,0 +1,295 @@
+{
+  "status": "executed by Claude Code at Pavel Akhrameev's direction with the repository harness (install_fixtures.py, run_test.py); single run per label; verified by a hand rerun of the same script by the reviewer in his own terminal (reruns/human-pavel/replays/), which matched on all eight labels",
+  "environment_file": "logs/environment.txt",
+  "redaction": "scratch root -> /RESEARCH_ROOT, source clones -> /RESEARCH_ROOT/src-*, home -> /HOME; raw and sanitized SHA-256 both recorded",
+  "runs": [
+    {
+      "label": "nuke-faulty",
+      "log": {
+        "raw_sha256": "ddca87c4ecc60720b469d61c12dccc714cf692b393c2dbdb17cad9db70276a93",
+        "sanitized_sha256": "87f35c7720ce92ba64a2c774b073d2b4ec5580745bcd7288a94a1bfffc78b975"
+      },
+      "json": {
+        "raw_sha256": "52fe188b5d8e1cb6fa4b853692fd89d14ef86aa4588f925b48be98b6e1982a01",
+        "sanitized_sha256": "bf1d1f02609c615f6c022c7ac00fb726129de7718fba85e220d07971444bf309"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "be75e5ff30d50ed6b7ce3fff6839d9b490678d20",
+      "exit_code": 1,
+      "elapsed_seconds": 17.905,
+      "started_utc": "2026-12-13T03:35:57.929550+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nuke",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v"
+      ],
+      "issues": 40,
+      "summary": "Test run with 2 tests in 1 suite failed after 0.058 seconds with 40 issues."
+    },
+    {
+      "label": "nuke-fixed",
+      "log": {
+        "raw_sha256": "7cc7649770c9cadca377a18c1fb7e89b28853e57e5bdf6ebdf0b72297b98e11c",
+        "sanitized_sha256": "f7812fa25caf6e4d2a91dc4ee193f15e1238fb2387f825c382bc6567ef138968"
+      },
+      "json": {
+        "raw_sha256": "b0209ff5167a586ba65f908fee77d45b093797ee9c2872ea9573e07e7bb7ed69",
+        "sanitized_sha256": "58cf1206bc0561d3c79a2576eb353157eaba9193b22e5a9306158f03e179a357"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "47bc90620d18f48e54668c26a34d0d14d554777a",
+      "exit_code": 0,
+      "elapsed_seconds": 14.316,
+      "started_utc": "2026-12-13T03:36:16.535597+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nuke",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v"
+      ],
+      "issues": 0,
+      "summary": "Test run with 2 tests in 1 suite passed after 0.060 seconds."
+    },
+    {
+      "label": "kingfisher-faulty-default",
+      "log": {
+        "raw_sha256": "928241910cc87391357853063def4272d98bd5ed157f8b72c008937aa400818f",
+        "sanitized_sha256": "9f7f6dc60a5e66d467632ba6845ce35ce0c42f12cf6069b07764cbd18f780b5d"
+      },
+      "json": {
+        "raw_sha256": "23a9e722e34af4c73972b29f12c951772bcca58027bd561991be2e61479aa0ed",
+        "sanitized_sha256": "c5771bbd4e010093f1a9a752f34a9ea198d9e1dd677ee747c7c4aeeeff998c14"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "fcf02a9ab324e2a346aa5f82480d60e1c6a04448",
+      "exit_code": 1,
+      "elapsed_seconds": 14.655,
+      "started_utc": "2026-12-13T03:36:31.155055+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "-Xswiftc",
+        "-DREPRO_FAULTY"
+      ],
+      "issues": 100,
+      "summary": "Test run with 3 tests in 1 suite failed after 0.008 seconds with 100 issues."
+    },
+    {
+      "label": "kingfisher-faulty-complete",
+      "log": {
+        "raw_sha256": "d90cf338d7c097146ced794d73965fd2fb65646cd7c39bdeacd71786c827b467",
+        "sanitized_sha256": "d61c4505d3a5a62409b7da9aaea1f9d27c3dd2e1999d3d37568903c8d51f7cb5"
+      },
+      "json": {
+        "raw_sha256": "c7638bedea721ddb8e599a90b93c8d2f30cff378cae69d2460eda59bac88bda7",
+        "sanitized_sha256": "147b5a06f061cb707ac040279b7ffabd2910c34a6f5744d6f7e27d249ffb29ac"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "fcf02a9ab324e2a346aa5f82480d60e1c6a04448",
+      "exit_code": 1,
+      "elapsed_seconds": 13.66,
+      "started_utc": "2026-12-13T03:36:46.517052+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "-Xswiftc",
+        "-DREPRO_FAULTY",
+        "-Xswiftc",
+        "-strict-concurrency=complete"
+      ],
+      "issues": 100,
+      "summary": "Test run with 3 tests in 1 suite failed after 0.008 seconds with 100 issues."
+    },
+    {
+      "label": "kingfisher-fixed-default",
+      "log": {
+        "raw_sha256": "bc2ae1240198fce36b4a441d7c70abd5315138173057370e34f87ff36ce69497",
+        "sanitized_sha256": "03d2c7a5ad3283126abcc5d01bd03e8bb90d4dd2d01ae486b926ae2dd771aa61"
+      },
+      "json": {
+        "raw_sha256": "bcb61fed2aa0d1b12482581718404b4b80e53d3134715084b4dcff5ec5f0c56a",
+        "sanitized_sha256": "6dd86c1495f01071f5c9c98b6eb226133dd22fe06fbabb3da8a66486515b4b76"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "77173fa007500c701392d8376a5fa43a4aee9990",
+      "exit_code": 0,
+      "elapsed_seconds": 13.596,
+      "started_utc": "2026-12-13T03:37:00.873202+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v"
+      ],
+      "issues": 0,
+      "summary": "Test run with 3 tests in 1 suite passed after 0.002 seconds."
+    },
+    {
+      "label": "kingfisher-fixed-complete",
+      "log": {
+        "raw_sha256": "79d18e0178fa1d08d78827a2e57cdd3fbdb0b057282826127c5d5eee1c0e52d8",
+        "sanitized_sha256": "c1d49fa4a62f2a0f6d51080821602abe83834520a0e4de6a51e83f6579b91150"
+      },
+      "json": {
+        "raw_sha256": "7e54a5f388ebcb9e19cbc2c6943245f9f064e0576b1310d8ee2689947a10f395",
+        "sanitized_sha256": "3d0a94d0bb5a9b3162eb4c8bebb547824a5648f7152cf101d8a30ba1e2074b6c"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "77173fa007500c701392d8376a5fa43a4aee9990",
+      "exit_code": 0,
+      "elapsed_seconds": 13.423,
+      "started_utc": "2026-12-13T03:37:15.176617+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "-Xswiftc",
+        "-strict-concurrency=complete"
+      ],
+      "issues": 0,
+      "summary": "Test run with 3 tests in 1 suite passed after 0.001 seconds."
+    },
+    {
+      "label": "nio-faulty",
+      "log": {
+        "raw_sha256": "cc9804984d3525140eb16c6a041b04633fda22f91df25dcf99dca97daab73c1e",
+        "sanitized_sha256": "e10c64a64c20bcc52714b9ffd0c84b47e231a856e549d0ab951f65d698f6d905"
+      },
+      "json": {
+        "raw_sha256": "6a2638c20c4d3af34cba3c2036734abff14e3e669b2b13a1dd1597dbbf7bf1b8",
+        "sanitized_sha256": "0e09e9cbbccdb2bb078499935bf26121b9429d4e3727939c0260bccbbb482767"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "5bf841dde54db41048f17a394061753d91fc889a",
+      "exit_code": 0,
+      "elapsed_seconds": 42.521,
+      "started_utc": "2026-12-13T03:37:28.989574+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nio",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v"
+      ],
+      "issues": 0,
+      "summary": "Executed 2 tests, with 0 failures (0 unexpected) in 0.004 (0.007) seconds"
+    },
+    {
+      "label": "nio-fixed",
+      "log": {
+        "raw_sha256": "6f4d4ea3b04f267b48b3e2ef8b6c5d86f0dec8e849d95159e97f2f97373844aa",
+        "sanitized_sha256": "739e2fb6394198ece85017eceb74d025099dc0a4ad0c3ac637f4a0b769b046c0"
+      },
+      "json": {
+        "raw_sha256": "ba6a21202ae399c160488532d0c83f7e39a7b87e0298f8f1c53668a584c59c7a",
+        "sanitized_sha256": "62315e65c4db94c38877aae4ec491d0f7cf768b8d2081e72b0250a3f64e3a990"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "d2feeaa3631561117aa5276a5166505fe5dcfab7",
+      "exit_code": 0,
+      "elapsed_seconds": 34.809,
+      "started_utc": "2026-12-13T03:38:12.709586+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nio",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v"
+      ],
+      "issues": 0,
+      "summary": "Executed 2 tests, with 0 failures (0 unexpected) in 0.003 (0.005) seconds"
+    }
+  ]
+}

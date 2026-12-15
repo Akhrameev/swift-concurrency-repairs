@@ -8,7 +8,7 @@ Practitioner technical report by Ehsan Azish and Pavel Akhrameev. Version 1.1, r
 
 [Archived v1.0 report and artifacts on Zenodo](https://doi.org/10.5281/zenodo.24005436) | [Swift Forums discussion](https://forums.swift.org/t/pitch-split-continuation/90096/15)
 
-v1.1 is a review preparation, with an outstanding contributor-evidence integration dependency; no v1.1 DOI or publication is claimed. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
+v1.1 is a review preparation, with preparation status retained; no v1.1 DOI or publication is claimed. The [v1.0 PDF](report/swift-concurrency-repairs-v1.0.pdf) and `v1.0.0` tag are preserved. See [CHANGELOG.md](CHANGELOG.md), [MAINTAINERS.md](MAINTAINERS.md) and [CONTRIBUTING.md](CONTRIBUTING.md). The Zenodo v1.0 archive preserves the initial files, whose README and publication metadata predate the live-link correction; use the links above for current access. The report, original data and logs are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); original scripts and research fixtures are [MIT licensed](LICENSES/MIT.txt). See [LICENSE](LICENSE) for exact scopes and third-party exceptions.
 
 ## Results and scope
 
@@ -24,9 +24,9 @@ The fixes passed bounded fixtures; no claim covers every schedule. The targeted 
 
 ## Contributor evidence dependency
 
-This v1.1 preparation incorporates findings from the immutable [PR #2 snapshot](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction). PR #2 targets `v1.1`; PR #1 targets `main`. **PR #2 has not been merged by this preparation.** Its evidence must be reviewed and integrated before PR #1 can be released. The release gate checks all 205 required artifact paths and their reviewed hashes. The existing local mutation-placeholder README is replaced by PR #2, so its old placeholders remain a blocker until integration.
+PR #2's reviewed head, [d7eea659](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction), is now integrated into `v1.1`. PR #1 remains open against `main`. The release gate checks all 205 required artifact paths against their reviewed hashes; the combined manifest is regenerated after integration.
 
-Pavel confirmed his affiliation as Independent developer and ORCID https://orcid.org/0009-0008-2327-3323 in PR #2. After integrating the contribution, regenerate the combined manifest rather than accepting either branch's old manifest unchanged. See [the integration plan](Docs/v1.1-artifact-integration.md) and [Embrace attribution](THIRD_PARTY_LICENSES/embrace-attribution.md). A contributor's `tools/validate_artifacts.py passes` statement refers to draft integrity: the default release command must still fail until dependencies, placeholders and preparation status are resolved.
+Pavel confirmed his affiliation as Independent developer and ORCID https://orcid.org/0009-0008-2327-3323 in PR #2. See [the integration plan](Docs/v1.1-artifact-integration.md) and [Embrace attribution](THIRD_PARTY_LICENSES/embrace-attribution.md). Draft integrity uses `--allow-pending`; default validation continues to block release while preparation status and labels remain.
 
 ## Files
 

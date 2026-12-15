@@ -1,0 +1,23 @@
+{
+  "command": [
+    "swift",
+    "test",
+    "--disable-sandbox",
+    "--package-path",
+    "/RESEARCH_ROOT/kingfisher",
+    "--cache-path",
+    "/RESEARCH_ROOT/cache",
+    "--filter",
+    "ResearchRepro",
+    "--jobs",
+    "4",
+    "-v",
+    "--sanitize=thread"
+  ],
+  "started_utc": "2026-12-14T02:03:33.800615+00:00",
+  "production_revision": "77173fa007500c701392d8376a5fa43a4aee9990",
+  "timed_out": false,
+  "exit_code": 0,
+  "elapsed_seconds": 19.452,
+  "ended_utc": "2026-12-14T02:03:53.253019+00:00"
+}

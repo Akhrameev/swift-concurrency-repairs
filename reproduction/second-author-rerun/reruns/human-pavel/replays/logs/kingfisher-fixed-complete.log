@@ -1,0 +1,838 @@
+warning: 'kingfisher': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/kingfisher/Sources/Info.plist
+Building for debugging...
+Planning build
+Compute target dependency graph
+info: Building targets in dependency order
+info: Target dependency graph (5 targets)
+info: Target 'AllIncludingTests' in project 'Aggregate'
+info: ➜ Explicit dependency on target 'ResearchRepro-product' in project 'Kingfisher'
+info: ➜ Dependency on target 'ResearchRepro-product' in project 'Kingfisher' via transitive dependency through 'ResearchRepro-test-runner'
+info: ➜ Explicit dependency on target 'Kingfisher-product' in project 'Kingfisher'
+info: ➜ Explicit dependency on target 'Kingfisher' in project 'Kingfisher'
+info: ➜ Explicit dependency on target 'Kingfisher_Kingfisher' in project 'Kingfisher'
+info: Target 'Kingfisher-product' in project 'Kingfisher'
+info: ➜ Explicit dependency on target 'Kingfisher' in project 'Kingfisher'
+info: ➜ Explicit dependency on target 'Kingfisher_Kingfisher' in project 'Kingfisher'
+info: Target 'ResearchRepro-product' in project 'Kingfisher'
+info: ➜ Explicit dependency on target 'Kingfisher' in project 'Kingfisher'
+info: Target 'Kingfisher' in project 'Kingfisher'
+info: ➜ Explicit dependency on target 'Kingfisher_Kingfisher' in project 'Kingfisher'
+info: Target 'Kingfisher_Kingfisher' in project 'Kingfisher' (no dependencies)
+Gather provisioning inputs
+Planning complete
+[Pre-planning 1 / 124]
+Discovering version info for clang
+Discovering version info for swiftc
+Discovering version info for libtool
+Discovering version info for ld
+[Planning deferred tasks]
+Create build description
+Build description signature: e5ae862dbe430ef9717258f10bd5e957
+Build description path: /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/XCBuildData/e5ae862dbe430ef9717258f10bd5e957.xcbuilddata
+Create build directory $(DERIVED_DATA_DIR)/CompilationCache.noindex
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/CompilationCache.noindex
+
+Create build directory $(DERIVED_DATA_DIR)/ModuleCache.noindex
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex
+
+Create build directory $(DERIVED_DATA_DIR)/SDKExplicitPrecompiledModules
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules
+
+Create build directory $(DERIVED_DATA_DIR)/PCH
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/PCH
+
+Create build directory $(TARGET_BUILD_DIR)
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/Products
+
+Create build directory $(OBJROOT)
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex
+
+Create build directory $(TARGET_BUILD_DIR)/Debug
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug
+
+Create build directory $(OBJROOT)/SwiftExplicitPrecompiledModules
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+Create build directory $(OBJROOT)/ExplicitPrecompiledModules
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/ExplicitPrecompiledModules
+
+Create build directory $(OBJROOT)/EagerLinkingTBDs/Debug
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug
+
+Create build directory $(TARGET_BUILD_DIR)/Debug/PackageFrameworks
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/PackageFrameworks
+
+Write empty-ResearchRepro.plist
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/empty-ResearchRepro.plist
+
+Write ResearchRepro_const_extract_protocols.json (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro_const_extract_protocols.json
+
+Write ResearchRepro.SwiftFileList (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList
+
+Write ResearchRepro.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.LinkFileList
+
+Write ResearchRepro-OutputFileMap.json (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-OutputFileMap.json
+
+Write Entitlements.plist
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources/Entitlements.plist
+
+Write empty-Kingfisher_Kingfisher.plist
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher_Kingfisher-b.build/empty-Kingfisher_Kingfisher.plist
+
+Write Entitlements.plist
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher_Kingfisher-b.build/DerivedSources/Entitlements.plist
+
+Create directory Resources
+    cd /RESEARCH_ROOT/kingfisher
+    /bin/mkdir -p /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Resources
+
+Create directory MacOS
+    cd /RESEARCH_ROOT/kingfisher
+    /bin/mkdir -p /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/MacOS
+
+Create directory Contents
+    cd /RESEARCH_ROOT/kingfisher
+    /bin/mkdir -p /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents
+
+Write Kingfisher.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-product-p.build/Objects-normal/arm64/Kingfisher.LinkFileList
+
+Create directory ResearchRepro.xctest
+    cd /RESEARCH_ROOT/kingfisher
+    /bin/mkdir -p /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest
+
+Create directory Contents
+    cd /RESEARCH_ROOT/kingfisher
+    /bin/mkdir -p /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle/Contents
+
+Create directory Resources
+    cd /RESEARCH_ROOT/kingfisher
+    /bin/mkdir -p /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle/Contents/Resources
+
+Create directory Kingfisher_Kingfisher.bundle
+    cd /RESEARCH_ROOT/kingfisher
+    /bin/mkdir -p /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle
+
+Write Kingfisher.SwiftFileList (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.SwiftFileList
+
+Write Kingfisher_const_extract_protocols.json (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher_const_extract_protocols.json
+
+Write Kingfisher.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.LinkFileList
+
+Write Kingfisher-OutputFileMap.json (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-OutputFileMap.json
+
+Write Kingfisher.modulemap
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Kingfisher.modulemap
+
+Write resource_bundle_accessor.swift
+    cd /RESEARCH_ROOT/kingfisher
+    write-file /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources/resource_bundle_accessor.swift
+
+Process product packaging
+    cd /RESEARCH_ROOT/kingfisher
+    
+    Entitlements:
+    
+    {
+    "com.apple.security.get-task-allow" = 1;
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher_Kingfisher-b.build/Kingfisher_Kingfisher.bundle.xcent
+
+Copy Kingfisher.modulemap
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Kingfisher.modulemap /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/GeneratedModuleMaps
+
+Generate DER entitlements
+    cd /RESEARCH_ROOT/kingfisher
+    /usr/bin/derq query -f xml -i /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher_Kingfisher-b.build/Kingfisher_Kingfisher.bundle.xcent -o /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher_Kingfisher-b.build/Kingfisher_Kingfisher.bundle.xcent.der --raw
+
+Copy PrivacyInfo.xcprivacy
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /RESEARCH_ROOT/kingfisher/Sources/PrivacyInfo.xcprivacy /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle/Contents/Resources
+
+Process empty-Kingfisher_Kingfisher.plist
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-infoPlistUtility /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher_Kingfisher-b.build/empty-Kingfisher_Kingfisher.plist -producttype com.apple.product-type.bundle -expandbuildsettings -platform macosx -o /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle/Contents/Info.plist
+
+Sign Kingfisher_Kingfisher.bundle
+    cd /RESEARCH_ROOT/kingfisher
+    
+    Signing Identity:     "-"
+    
+    /usr/bin/codesign --force --sign - --entitlements /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher_Kingfisher-b.build/Kingfisher_Kingfisher.bundle.xcent --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle
+
+Register execution policy exception for Kingfisher_Kingfisher.bundle
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-RegisterExecutionPolicyException /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle
+
+[41 / 67] Kingfisher_Kingfisher
+Touch Kingfisher_Kingfisher.bundle
+    cd /RESEARCH_ROOT/kingfisher
+    /usr/bin/touch -c /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle
+
+Build stat cache for /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+    cd /RESEARCH_ROOT
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -o /RESEARCH_ROOT/kingfisher/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache
+
+[42 / 67]
+Planning Swift module Kingfisher (arm64)
+    cd /RESEARCH_ROOT
+    builtin-SwiftDriver -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Kingfisher -Onone @/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -strict-concurrency\=complete -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -enable-testing -index-store-path /RESEARCH_ROOT/kingfisher/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/kingfisher/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name kingfisher -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+[43 / 68] Kingfisher
+Compiling Clang module ptrcheck
+[48 / 166]
+Compiling Clang module _Builtin_stdarg
+Compiling Clang module _SwiftConcurrencyShims
+Compiling Clang module _Builtin_float
+Compiling Clang module _Builtin_stddef
+Compiling Clang module _Builtin_stdbool
+Compiling Clang module _AvailabilityInternal
+Compiling Clang module SwiftShims
+Compiling Clang module DeveloperToolsSupport
+[54 / 166]
+Compiling Clang module ptrauth
+Compiling Clang module _DarwinFoundation1
+Compiling Clang module ExtensionFoundation
+Compiling Clang module _Builtin_limits
+Compiling Clang module _DarwinFoundation2
+[57 / 166]
+Compiling Clang module string_h
+Compiling Clang module _Builtin_stdint
+Compiling Clang module sys_types
+Compiling Clang module _Builtin_tgmath
+Compiling Clang module libDER
+Compiling Clang module _Builtin_stdatomic
+[65 / 166]
+Compiling Clang module _DarwinFoundation3
+Compiling Clang module _Builtin_inttypes
+Compiling Clang module CommonCrypto
+Compiling Clang module _Builtin_intrinsics
+[68 / 166]
+Compiling Clang module Darwin
+[69 / 166]
+Compiling Clang module libkern
+Compiling Clang module MachO
+Compiling Clang module CUPS
+Compiling Clang module simd
+Compiling Clang module launch
+[75 / 166]
+Compiling Clang module ObjectiveC
+Compiling Clang module os_object
+Compiling Clang module os_workgroup
+[77 / 166]
+Compiling Clang module Spatial
+Compiling Clang module Dispatch
+Compiling Clang module dnssd
+[81 / 166]
+Compiling Clang module XPC
+Compiling Clang module CoreFoundation
+Compiling Clang module os
+[86 / 166]
+Compiling Clang module ColorSync
+Compiling Clang module CoreAudioTypes
+Compiling Clang module CFNetwork
+[87 / 166]
+Compiling Clang module Security
+Compiling Clang module IOKit
+Compiling Clang module DiskArbitration
+[89 / 166]
+Compiling Clang module CoreGraphics
+Compiling Clang module ImageIO
+[92 / 166]
+Compiling Clang module CoreText
+Compiling Clang module CoreServices
+Compiling Clang module Foundation
+[93 / 166]
+Compiling Clang module DataDetection
+Compiling Clang module UniformTypeIdentifiers
+Compiling Clang module LocalAuthentication
+Compiling Clang module Network
+[101 / 166]
+Compiling Clang module OSLog
+Compiling Clang module IOSurface
+Compiling Clang module CoreTransferable
+Compiling Clang module ApplicationServices
+Compiling Clang module Symbols
+[106 / 166]
+Compiling Clang module CoreMIDI
+Compiling Clang module CoreData
+Compiling Clang module Accessibility
+Compiling Clang module _LocationEssentials
+[109 / 166]
+Compiling Clang module OpenGL
+Compiling Clang module Carbon
+Compiling Clang module Metal
+Compiling Clang module CoreAudio
+Compiling Clang module CoreLocation
+[113 / 166]
+Compiling Clang module CoreVideo
+Compiling Clang module AudioToolbox
+Compiling Clang module CloudKit
+[118 / 166]
+Compiling Clang module QuartzCore
+Compiling Clang module CoreMedia
+Compiling Clang module SwiftUICore
+Compiling Clang module CoreImage
+[121 / 166]
+Compiling Clang module VideoToolbox
+Compiling Clang module MediaToolbox
+Compiling Clang module AVFAudio
+[123 / 166]
+Compiling Clang module Accelerate
+[124 / 166]
+Compiling Clang module AVFoundation
+Compiling Clang module Photos
+[125 / 166]
+Compiling Clang module AppKit
+Compiling Clang module SwiftUI
+[128 / 166]
+Compiling Clang module Cocoa
+Compiling Clang module MapKit
+Compiling Clang module AVKit
+Compiling Clang module PhotosUI
+[130 / 166]
+Compile
+    cd /RESEARCH_ROOT
+    
+
+Emitting module for Kingfisher
+[135 / 166] Kingfisher
+Discovering Swift tasks after 'Emitting module for Kingfisher'
+Compile ImageTransition.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageTransition.swift
+
+Compile Placeholder.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Placeholder.swift
+
+Compile AuthenticationChallengeResponsable.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile AuthenticationChallengeResponsable.swift
+
+Compile ImageDataProcessor.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDataProcessor.swift
+
+Compile ImageDownloader+LivePhoto.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDownloader+LivePhoto.swift
+
+Compile ImageDownloader.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDownloader.swift
+
+Compile ImageDownloaderDelegate.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDownloaderDelegate.swift
+
+Compiling ImageTransition.swift, Placeholder.swift, AuthenticationChallengeResponsable.swift, ImageDataProcessor.swift, ImageDownloader+LivePhoto.swift, ImageDownloader.swift, ImageDownloaderDelegate.swift
+[136 / 166] Kingfisher
+Unblock downstream dependents of Kingfisher (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Kingfisher -Onone @/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -strict-concurrency\=complete -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -enable-testing -index-store-path /RESEARCH_ROOT/kingfisher/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/kingfisher/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name kingfisher -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Discovering Swift tasks after 'Compiling ImageTransition.swift, Placeholder.swift, AuthenticationChallengeResponsable.swift, ImageDataProcessor.swift, ImageDownloader+LivePhoto.swift, ImageDownloader.swift, ImageDownloaderDelegate.swift'
+Compile resource_bundle_accessor.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile resource_bundle_accessor.swift
+
+Compile CacheSerializer.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile CacheSerializer.swift
+
+Compile DiskStorage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile DiskStorage.swift
+
+Compile FormatIndicatedCacheSerializer.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile FormatIndicatedCacheSerializer.swift
+
+Compile ImageCache.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageCache.swift
+
+Compile MemoryStorage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile MemoryStorage.swift
+
+Compile Storage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Storage.swift
+
+Compile CPListItem+Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile CPListItem+Kingfisher.swift
+
+Compiling resource_bundle_accessor.swift, CacheSerializer.swift, DiskStorage.swift, FormatIndicatedCacheSerializer.swift, ImageCache.swift, MemoryStorage.swift, Storage.swift, CPListItem+Kingfisher.swift
+Merge Objective-C generated interface headers
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-swiftHeaderTool -arch arm64 /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-Swift.h -o /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/GeneratedModuleMaps/Kingfisher-Swift.h
+
+Copy Kingfisher.swiftmodule (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.swiftmodule /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy Kingfisher.swiftdoc (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.swiftdoc /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher.swiftmodule/arm64-apple-macos.swiftdoc
+
+Discovering Swift tasks after 'Compiling resource_bundle_accessor.swift, CacheSerializer.swift, DiskStorage.swift, FormatIndicatedCacheSerializer.swift, ImageCache.swift, MemoryStorage.swift, Storage.swift, CPListItem+Kingfisher.swift'
+Copy Kingfisher.abi.json (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.abi.json /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher.swiftmodule/arm64-apple-macos.abi.json
+
+Copy Kingfisher.swiftsourceinfo (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.swiftsourceinfo /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Compile ImageModifier.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageModifier.swift
+
+Compile ImagePrefetcher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePrefetcher.swift
+
+Compile NetworkMetrics.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile NetworkMetrics.swift
+
+Compile NetworkMonitor.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile NetworkMonitor.swift
+
+Compile RedirectHandler.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile RedirectHandler.swift
+
+Compile RequestModifier.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile RequestModifier.swift
+
+Compile RetryStrategy.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile RetryStrategy.swift
+
+Compiling ImageModifier.swift, ImagePrefetcher.swift, NetworkMetrics.swift, NetworkMonitor.swift, RedirectHandler.swift, RequestModifier.swift, RetryStrategy.swift
+Discovering Swift tasks after 'Compiling ImageModifier.swift, ImagePrefetcher.swift, NetworkMetrics.swift, NetworkMonitor.swift, RedirectHandler.swift, RequestModifier.swift, RetryStrategy.swift'
+Compile KFImageProtocol.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KFImageProtocol.swift
+
+Compile KFImageRenderer.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KFImageRenderer.swift
+
+Compile Box.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Box.swift
+
+Compile CallbackQueue.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile CallbackQueue.swift
+
+Compile CancellationToken.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile CancellationToken.swift
+
+Compile Delegate.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Delegate.swift
+
+Compile DisplayLink.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile DisplayLink.swift
+
+Compiling KFImageProtocol.swift, KFImageRenderer.swift, Box.swift, CallbackQueue.swift, CancellationToken.swift, Delegate.swift, DisplayLink.swift
+[144 / 166] ResearchRepro-product
+Discovering Swift tasks after 'Compiling KFImageProtocol.swift, KFImageRenderer.swift, Box.swift, CallbackQueue.swift, CancellationToken.swift, Delegate.swift, DisplayLink.swift'
+Compile ExtensionHelpers.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ExtensionHelpers.swift
+
+Compile Result.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Result.swift
+
+Compile Runtime.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Runtime.swift
+
+Compile SizeExtensions.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile SizeExtensions.swift
+
+Compile String+SHA256.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile String+SHA256.swift
+
+Compile AnimatedImageView.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile AnimatedImageView.swift
+
+Compile Indicator.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Indicator.swift
+
+Compiling ExtensionHelpers.swift, Result.swift, Runtime.swift, SizeExtensions.swift, String+SHA256.swift, AnimatedImageView.swift, Indicator.swift
+[145 / 166] ResearchRepro-product
+Discovering Swift tasks after 'Compiling ExtensionHelpers.swift, Result.swift, Runtime.swift, SizeExtensions.swift, String+SHA256.swift, AnimatedImageView.swift, Indicator.swift'
+Compile ImageDataProvider.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDataProvider.swift
+
+Compile LivePhotoSource.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile LivePhotoSource.swift
+
+Compile PHPickerResultImageDataProvider.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile PHPickerResultImageDataProvider.swift
+
+Compile PhotosPickerItemImageDataProvider.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile PhotosPickerItemImageDataProvider.swift
+
+Compile Resource.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Resource.swift
+
+Compile Source.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Source.swift
+
+Compile KF.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KF.swift
+
+Compiling ImageDataProvider.swift, LivePhotoSource.swift, PHPickerResultImageDataProvider.swift, PhotosPickerItemImageDataProvider.swift, Resource.swift, Source.swift, KF.swift
+[147 / 166] Kingfisher
+Discovering Swift tasks after 'Compiling ImageDataProvider.swift, LivePhotoSource.swift, PHPickerResultImageDataProvider.swift, PhotosPickerItemImageDataProvider.swift, Resource.swift, Source.swift, KF.swift'
+Compile HasImageComponent+Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile HasImageComponent+Kingfisher.swift
+
+Compile ImageView+Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageView+Kingfisher.swift
+
+Compile NSButton+Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile NSButton+Kingfisher.swift
+
+Compile NSTextAttachment+Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile NSTextAttachment+Kingfisher.swift
+
+Compile PHLivePhotoView+Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile PHLivePhotoView+Kingfisher.swift
+
+Compile UIButton+Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile UIButton+Kingfisher.swift
+
+Compile AVAssetImageDataProvider.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile AVAssetImageDataProvider.swift
+
+Compiling HasImageComponent+Kingfisher.swift, ImageView+Kingfisher.swift, NSButton+Kingfisher.swift, NSTextAttachment+Kingfisher.swift, PHLivePhotoView+Kingfisher.swift, UIButton+Kingfisher.swift, AVAssetImageDataProvider.swift
+/RESEARCH_ROOT/kingfisher/Sources/General/ImageSource/AVAssetImageDataProvider.swift:146:79: [1;33mwarning: [1;39m'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m144 |[0;0m         }
+[0;36m145 |[0;0m #else
+[0;36m146 |[0;0m         guard let destination = CGImageDestinationCreateWithData(mutableData, kUTTypeJPEG, 1, nil) else {
+    [0;36m|[0;0m                                                                               `- [1;33mwarning: [1;39m'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m147 |[0;0m             return nil
+[0;36m148 |[0;0m         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+Discovering Swift tasks after 'Compiling HasImageComponent+Kingfisher.swift, ImageView+Kingfisher.swift, NSButton+Kingfisher.swift, NSTextAttachment+Kingfisher.swift, PHLivePhotoView+Kingfisher.swift, UIButton+Kingfisher.swift, AVAssetImageDataProvider.swift'
+Process product packaging
+    cd /RESEARCH_ROOT/kingfisher
+    
+    Entitlements:
+    
+    {
+    "com.apple.security.get-task-allow" = 1;
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent
+
+Generate DER entitlements
+    cd /RESEARCH_ROOT/kingfisher
+    /usr/bin/derq query -f xml -i /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent -o /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent.der --raw
+
+Compile KFOptionsSetter.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KFOptionsSetter.swift
+
+Compile Kingfisher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Kingfisher.swift
+
+Compile KingfisherError.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KingfisherError.swift
+
+Compile KingfisherManager+LivePhoto.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KingfisherManager+LivePhoto.swift
+
+Compile KingfisherManager.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KingfisherManager.swift
+
+Compile KingfisherOptionsInfo.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KingfisherOptionsInfo.swift
+
+Compile Filter.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Filter.swift
+
+Compiling KFOptionsSetter.swift, Kingfisher.swift, KingfisherError.swift, KingfisherManager+LivePhoto.swift, KingfisherManager.swift, KingfisherOptionsInfo.swift, Filter.swift
+/RESEARCH_ROOT/kingfisher/Sources/General/KingfisherManager.swift:875:53: [1;33mwarning: [1;39m'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture\ImplicitStrongCapture]8;;\]
+ [0;36m859 |[0;0m                 forcedExtension: options.forcedExtension,
+ [0;36m860 |[0;0m                 callbackQueue: .untouch
+ [0;36m861 |[0;0m             ) { originalImageCacheType in
+     [0;36m|[0;0m               |- [1;39mnote: [1;39m'self' implicitly strongly captured here[0;0m
+     [0;36m|[0;0m               `- [1;39mnote: [1;39madd 'self' as a capture list item to silence[0;0m
+ [0;36m862 |[0;0m                 let canAcceptDiskCache = !options.fromMemoryCacheOrRefresh
+ [0;36m863 |[0;0m                 let canUseOriginalImageCache =
+     [0;36m:[0;0m
+ [0;36m873 |[0;0m                         context: context,
+ [0;36m874 |[0;0m                         options: options,
+ [0;36m875 |[0;0m                         fallbackToDownload: { [weak self] in
+     [0;36m|[0;0m                                                     |- [1;33mwarning: [1;39m'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture\ImplicitStrongCapture]8;;\]
+     [0;36m|[0;0m                                                     `- [1;39mnote: [1;39mexplicitly assign the capture list item to silence[0;0m
+ [0;36m876 |[0;0m                             guard let self else { return }
+ [0;36m877 |[0;0m                             _ = self.loadAndCacheImage(
+
+[#ImplicitStrongCapture]: <https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture>
+[149 / 166] Kingfisher
+Discovering Swift tasks after 'Compiling KFOptionsSetter.swift, Kingfisher.swift, KingfisherError.swift, KingfisherManager+LivePhoto.swift, KingfisherManager.swift, KingfisherOptionsInfo.swift, Filter.swift'
+Compile SessionDataTask.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile SessionDataTask.swift
+
+Compile SessionDelegate.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile SessionDelegate.swift
+
+Compile ImageBinder.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageBinder.swift
+
+Compile ImageContext.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageContext.swift
+
+Compile KFAnimatedImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KFAnimatedImage.swift
+
+Compile KFImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KFImage.swift
+
+Compile KFImageOptions.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile KFImageOptions.swift
+
+Compiling SessionDataTask.swift, SessionDelegate.swift, ImageBinder.swift, ImageContext.swift, KFAnimatedImage.swift, KFImage.swift, KFImageOptions.swift
+Discovering Swift tasks after 'Compiling SessionDataTask.swift, SessionDelegate.swift, ImageBinder.swift, ImageContext.swift, KFAnimatedImage.swift, KFImage.swift, KFImageOptions.swift'
+Compile GIFAnimatedImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile GIFAnimatedImage.swift
+
+Compile GraphicsContext.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile GraphicsContext.swift
+
+Compile Image.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Image.swift
+
+Compile ImageDrawing.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDrawing.swift
+
+Compile ImageFormat.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageFormat.swift
+
+Compile ImageProcessor.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessor.swift
+
+Compile ImageProgressive.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProgressive.swift
+
+Compiling GIFAnimatedImage.swift, GraphicsContext.swift, Image.swift, ImageDrawing.swift, ImageFormat.swift, ImageProcessor.swift, ImageProgressive.swift
+/RESEARCH_ROOT/kingfisher/Sources/Image/Image.swift:348:57: [1;33mwarning: [1;39m'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m346 |[0;0m         let info: [String: Any] = [
+[0;36m347 |[0;0m             kCGImageSourceShouldCache as String: true,
+[0;36m348 |[0;0m             kCGImageSourceTypeIdentifierHint as String: kUTTypeGIF
+    [0;36m|[0;0m                                                         `- [1;33mwarning: [1;39m'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead.[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m349 |[0;0m         ]
+[0;36m350 |[0;0m         #endif
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+Discovering Swift tasks after 'Compiling GIFAnimatedImage.swift, GraphicsContext.swift, Image.swift, ImageDrawing.swift, ImageFormat.swift, ImageProcessor.swift, ImageProgressive.swift'
+Compile Kingfisher (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Kingfisher -Onone @/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -strict-concurrency\=complete -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos12.0 -g -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -enable-testing -index-store-path /RESEARCH_ROOT/kingfisher/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/kingfisher/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name kingfisher -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Link Kingfisher.o (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos12.0 -r -isysroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -F/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -iframework /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -filelist /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher_lto.o -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-t.build/Objects-normal/arm64/Kingfisher.swiftmodule -o /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher.o
+
+Generate entry point for ResearchRepro
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-generateTestEntryPoint --output /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources/test_entry_point.swift
+
+Copy Kingfisher_Kingfisher.bundle
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/Kingfisher_Kingfisher.bundle /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Resources
+
+Create static library libKingfisher.a (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -static -arch_only arm64 -D -syslibroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -L/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -L/Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -filelist /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-product-p.build/Objects-normal/arm64/Kingfisher.LinkFileList -no_warning_for_no_symbols -dependency_info /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/Kingfisher-product-p.build/Objects-normal/arm64/Kingfisher_libtool_dependency_info.dat -o /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/libKingfisher.a
+
+Process empty-ResearchRepro.plist
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-infoPlistUtility /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/empty-ResearchRepro.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -platform macosx -scanforprivacyfile /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Resources/Kingfisher_Kingfisher.bundle -o /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Info.plist
+
+Planning Swift module ResearchRepro (arm64)
+    cd /RESEARCH_ROOT
+    builtin-SwiftDriver -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name ResearchRepro -Onone @/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -strict-concurrency\=complete -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -enable-testing -index-store-path /RESEARCH_ROOT/kingfisher/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/kingfisher/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name kingfisher -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+[156 / 167] ResearchRepro-product
+Compiling Swift module Testing
+[157 / 171]
+Compile
+    cd /RESEARCH_ROOT
+    
+
+Emitting module for ResearchRepro
+[160 / 171] ResearchRepro-product
+Discovering Swift tasks after 'Emitting module for ResearchRepro'
+Unblock downstream dependents of ResearchRepro (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name ResearchRepro -Onone @/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -strict-concurrency\=complete -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -enable-testing -index-store-path /RESEARCH_ROOT/kingfisher/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/kingfisher/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name kingfisher -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Copy ResearchRepro.swiftdoc (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftdoc /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy ResearchRepro.swiftmodule (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftmodule /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy ResearchRepro.abi.json (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.abi.json /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.swiftmodule/arm64-apple-macos.abi.json
+
+Copy ResearchRepro.swiftsourceinfo (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftsourceinfo /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Compile test_entry_point.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile test_entry_point.swift
+
+Compiling test_entry_point.swift
+Discovering Swift tasks after 'Compiling test_entry_point.swift'
+Compile ResearchRepro.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ResearchRepro.swift
+
+Compiling ResearchRepro.swift
+[165 / 171] ResearchRepro-product
+Discovering Swift tasks after 'Compiling ResearchRepro.swift'
+Compile ResearchRepro (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name ResearchRepro -Onone @/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -strict-concurrency\=complete -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -enable-testing -index-store-path /RESEARCH_ROOT/kingfisher/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/kingfisher/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/kingfisher/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name kingfisher -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Link ResearchRepro (arm64)
+    cd /RESEARCH_ROOT/kingfisher
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -Xlinker -reproducible -target arm64-apple-macos14.0 -Xlinker -bundle -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Xlinker -no_warn_duplicate_libraries -L/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -L/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -L/Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -F/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/PackageFrameworks -F/RESEARCH_ROOT/kingfisher/.build/out/Products/Debug -Fsystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks @/RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path -Xlinker -rpath -Xlinker /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/PackageFrameworks -Xlinker -rpath -Xlinker @loader_path/../../.. -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @loader_path/../Frameworks -Xlinker -rpath -Xlinker /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.aH0TyS/Metal.xctoolchain/usr/lib/swift-6.2/macosx -Xlinker -rpath -Xlinker /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro_lto.o -Xclang-linker -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro_dependency_info.dat -link-objc-runtime -L/Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftmodule -strict-concurrency\=complete -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -no_adhoc_codesign -o /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/MacOS/ResearchRepro -no-stdlib-rpath
+
+[167 / 171] ResearchRepro-product
+Copy Swift standard libraries into ResearchRepro.xctest
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/MacOS/ResearchRepro --scan-folder /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks --scan-folder /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/PlugIns --scan-folder /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Library/SystemExtensions --scan-folder /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Extensions --platform macosx --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.aH0TyS/Metal.xctoolchain --toolchain /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+Sign ResearchRepro.xctest
+    cd /RESEARCH_ROOT/kingfisher
+    
+    Signing Identity:     "-"
+    
+    /usr/bin/codesign --force --sign - --entitlements /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest
+
+Register execution policy exception for ResearchRepro.xctest
+    cd /RESEARCH_ROOT/kingfisher
+    builtin-RegisterExecutionPolicyException /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest
+
+Touch ResearchRepro.xctest
+    cd /RESEARCH_ROOT/kingfisher
+    /usr/bin/touch -c /RESEARCH_ROOT/kingfisher/.build/out/Products/Debug/ResearchRepro.xctest
+
+Prune stale explicit modules at /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/ExplicitPrecompiledModules
+Prune stale explicit modules at /RESEARCH_ROOT/kingfisher/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules
+Prune stale explicit modules at /RESEARCH_ROOT/kingfisher/.build/out/SDKExplicitPrecompiledModules
+Build complete! (15,62 secs)
+􀟈  Test run started.
+􀄵  Swift Standard Library Version: 6.3
+􀄵  Swift Compiler Version: 6.4.2
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀄵  OS Version: 26.6.2 (25G83)
+􀟈  Suite ResearchRepro started.
+􀟈  Test cancellationBeforeAttachmentIsRemembered() started.
+􁁛  Test cancellationBeforeAttachmentIsRemembered() passed after 0.001 seconds.
+􀟈  Test cancellationAfterAttachmentControl() started.
+􁁛  Test cancellationAfterAttachmentControl() passed after 0.001 seconds.
+􀟈  Test noCancellationControl() started.
+􁁛  Test noCancellationControl() passed after 0.001 seconds.
+􁁛  Suite ResearchRepro passed after 0.002 seconds.
+􁁛  Test run with 3 tests in 1 suite passed after 0.002 seconds.

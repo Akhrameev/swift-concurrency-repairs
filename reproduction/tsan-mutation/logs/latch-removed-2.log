@@ -1,0 +1,16 @@
+warning: 'latch-removed': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/latch-removed/Sources/Info.plist
+Building for debugging...
+Build complete! (0,37 secs)
+Test Suite 'Selected tests' started at 2026-12-12 20:05:33.140.
+Test Suite 'ResearchRepro.xctest' started at 2026-12-12 20:05:33.142.
+Test Suite 'DefectPath' started at 2026-12-12 20:05:33.142.
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' started.
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' passed (0.067 seconds).
+Test Suite 'DefectPath' passed at 2026-12-12 20:05:33.209.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.067 (0.068) seconds
+Test Suite 'ResearchRepro.xctest' passed at 2026-12-12 20:05:33.210.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.067 (0.068) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 20:05:33.210.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.067 (0.070) seconds
+REPLAY-DEFECT lostCancellations=1999/2000
