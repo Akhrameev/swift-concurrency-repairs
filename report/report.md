@@ -4,7 +4,7 @@
 
 Ehsan Azish | Independent developer
 
-Pavel Akhrameev | PENDING_AKHRAMEEV_AFFILIATION
+Pavel Akhrameev | Independent developer
 
 Technical report, version 1.1 (review preparation) | 15 December 2026
 
@@ -457,7 +457,7 @@ Supplied raw-log hashes are provenance declarations; the audit verifies only pub
 
 ## Remaining release work
 
-Review and integrate PR #2, preserve its evidence and regenerate the combined manifest. The Embrace licence question is answered by THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's affiliation and optional ORCID remain unresolved. Recheck upstream status, finish author review, inspect the final PDF and pass default validation before tagging or publishing.
+Review and integrate PR #2, preserve its evidence and regenerate the combined manifest. The Embrace licence question is answered by THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are recorded in CITATION.cff. Recheck upstream status, finish author review, inspect the final PDF and pass default validation before tagging or publishing.
 
 # References and source links
 

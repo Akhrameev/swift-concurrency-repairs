@@ -15,7 +15,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ehsan Azish | Independent developer<br/>Pavel Akhrameev | PENDING_AKHRAMEEV_AFFILIATION<br/>{version_line}",
+          "text": "Ehsan Azish | Independent developer<br/>Pavel Akhrameev | Independent developer<br/>{version_line}",
           "style": "body"
         },
         {
@@ -1430,7 +1430,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Review and integrate PR #2, preserve its evidence and regenerate the combined manifest. The Embrace licence question is answered by THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's affiliation and optional ORCID remain unresolved. Recheck upstream status, finish author review, inspect the final PDF and pass default validation before tagging or publishing.",
+          "text": "Review and integrate PR #2, preserve its evidence and regenerate the combined manifest. The Embrace licence question is answered by THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are recorded in CITATION.cff. Recheck upstream status, finish author review, inspect the final PDF and pass default validation before tagging or publishing.",
           "style": "body"
         }
       ]
