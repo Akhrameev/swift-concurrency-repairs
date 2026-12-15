@@ -1,0 +1,287 @@
+{
+  "status": "executed by Claude Code at Pavel Akhrameev's direction on the host; same harness and revisions as the non-sanitizer rerun, with --sanitize=thread added; one run per label; the fixtures impose sequential actions; verified by a hand rerun by the reviewer in his own terminal (reruns/human-pavel/replays-tsan/), which matched on all eight labels with 0 TSan reports",
+  "command_suffix": "--sanitize=thread (TSAN=1 rerun.sh)",
+  "redaction": "scratch root -> /RESEARCH_ROOT, sources -> /RESEARCH_ROOT/src-*, home -> /HOME; raw and sanitized SHA-256 both recorded",
+  "runs": [
+    {
+      "label": "nuke-faulty-tsan",
+      "log": {
+        "raw_sha256": "5421341bd8401d151c787aebfb997e1c85d22fa22941a8b9a42cf5a63cc87a23",
+        "sanitized_sha256": "464749c20f3b5c07a40c2f57d2c17d63d88ace7b56f946634e517d216449d76a"
+      },
+      "json": {
+        "raw_sha256": "46b37b4efedb9d5ee15987c1379abdf9de52b5178117e0a959e16bcbee351bdf",
+        "sanitized_sha256": "9b7330bfb5405d8a0b895024d9c3ec406103638965697df57f13c268c02509ff"
+      },
+      "revision": "be75e5ff30d50ed6b7ce3fff6839d9b490678d20",
+      "exit_code": 1,
+      "elapsed_seconds": 50.824,
+      "started_utc": "2026-12-13T04:55:42.258072+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nuke",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "--sanitize=thread"
+      ],
+      "issues": 40,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 20,
+      "summary": "Test run with 2 tests in 1 suite failed after 0.312 seconds with 40 issues."
+    },
+    {
+      "label": "nuke-fixed-tsan",
+      "log": {
+        "raw_sha256": "cfdc0d1f02c893d711d4aa3944069c25ae2fbd3f754bcfa337f60ad20b096ce4",
+        "sanitized_sha256": "1a66ee41998a6359c1138873ae9bd0f501c237a98e8b878ecea8c4a8d2db42c1"
+      },
+      "json": {
+        "raw_sha256": "c1de80ecf3014cfffea90cad199e4e0ebeb5cf6e8573db93ebadd16c5008d866",
+        "sanitized_sha256": "186c854653a6d0cdfbd893d5b917496b583f01f79e831cc0a591482d68c3e6e2"
+      },
+      "revision": "47bc90620d18f48e54668c26a34d0d14d554777a",
+      "exit_code": 0,
+      "elapsed_seconds": 37.858,
+      "started_utc": "2026-12-13T04:56:34.118666+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nuke",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "--sanitize=thread"
+      ],
+      "issues": 0,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 20,
+      "summary": "Test run with 2 tests in 1 suite passed after 0.238 seconds."
+    },
+    {
+      "label": "kingfisher-faulty-default-tsan",
+      "log": {
+        "raw_sha256": "d4d2360327303cda5f8145f4188d010523572f1f032e2934642b4f250601cd5f",
+        "sanitized_sha256": "fd32d06ef364c3c80f9c2a78b268be63faf6f4db8ba2fdfe8790efd98b56763d"
+      },
+      "json": {
+        "raw_sha256": "94eb3ca897f597f2c153d8a87c5b60c602ea071361c2cf14f6e6857ee9f184f5",
+        "sanitized_sha256": "bd41289e29608660a74047d9ac30bfc888a5f12f3103bb3099c8640a4daa17c6"
+      },
+      "revision": "fcf02a9ab324e2a346aa5f82480d60e1c6a04448",
+      "exit_code": 1,
+      "elapsed_seconds": 27.719,
+      "started_utc": "2026-12-13T04:57:12.561544+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "-Xswiftc",
+        "-DREPRO_FAULTY",
+        "--sanitize=thread"
+      ],
+      "issues": 100,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 20,
+      "summary": "Test run with 3 tests in 1 suite failed after 0.017 seconds with 100 issues."
+    },
+    {
+      "label": "kingfisher-faulty-complete-tsan",
+      "log": {
+        "raw_sha256": "95194e877cba5e3bf65aea41b0ea15155f122503d51dd45a8a04a0f1219aedd5",
+        "sanitized_sha256": "2dfbced135f096f0895c4256eaa4b78acae535e369fba0efe2dd3f5d9c0a21fe"
+      },
+      "json": {
+        "raw_sha256": "7e1be06cd53b964c9fed29505859a838bd3b324e519e23b9bca0c97e83dbf492",
+        "sanitized_sha256": "490eb4444fa9f72aaf05cd932d533bdfe63d7d2006048f25bce0328031060f27"
+      },
+      "revision": "fcf02a9ab324e2a346aa5f82480d60e1c6a04448",
+      "exit_code": 1,
+      "elapsed_seconds": 33.824,
+      "started_utc": "2026-12-13T04:57:41.139086+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "-Xswiftc",
+        "-DREPRO_FAULTY",
+        "-Xswiftc",
+        "-strict-concurrency=complete",
+        "--sanitize=thread"
+      ],
+      "issues": 100,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 20,
+      "summary": "Test run with 3 tests in 1 suite failed after 0.021 seconds with 100 issues."
+    },
+    {
+      "label": "kingfisher-fixed-default-tsan",
+      "log": {
+        "raw_sha256": "2da05dc00b865ea065db8193be1ef54ca9b518829076be9e12b5f5538a0d562b",
+        "sanitized_sha256": "f6ae9c508379e14579d29bdf25cab16c63cfacbe6ec16bb7b4c6bc72e2a4a4d9"
+      },
+      "json": {
+        "raw_sha256": "7f2175eec035ae1ab1791985e1afb856449ed72a772afcf111dd4b6a91edeb26",
+        "sanitized_sha256": "709b8459e26616e4df0312058a715bfae41b4716764e9f254afeed9b9d60ffa4"
+      },
+      "revision": "77173fa007500c701392d8376a5fa43a4aee9990",
+      "exit_code": 0,
+      "elapsed_seconds": 31.329,
+      "started_utc": "2026-12-13T04:58:15.992245+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "--sanitize=thread"
+      ],
+      "issues": 0,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 20,
+      "summary": "Test run with 3 tests in 1 suite passed after 0.007 seconds."
+    },
+    {
+      "label": "kingfisher-fixed-complete-tsan",
+      "log": {
+        "raw_sha256": "dc9df65e6abe55e1d5045b22d052c377cfe47818efedc9d51eab1baee9d360ba",
+        "sanitized_sha256": "8aa26e0891ab398c44447781199dd697f41c8b19db36f55cb5ff0902ab3e6be8"
+      },
+      "json": {
+        "raw_sha256": "04d1acd8324123ffee3177b784efc71f0b853017b57701a9b2f6a5241c113649",
+        "sanitized_sha256": "a048e0d1e0f5cf2f6542c08455cc1e1515dda8c01feeb810aa9f8c4e681cce41"
+      },
+      "revision": "77173fa007500c701392d8376a5fa43a4aee9990",
+      "exit_code": 0,
+      "elapsed_seconds": 31.15,
+      "started_utc": "2026-12-13T04:58:48.194293+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/kingfisher",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "-Xswiftc",
+        "-strict-concurrency=complete",
+        "--sanitize=thread"
+      ],
+      "issues": 0,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 20,
+      "summary": "Test run with 3 tests in 1 suite passed after 0.006 seconds."
+    },
+    {
+      "label": "nio-faulty-tsan",
+      "log": {
+        "raw_sha256": "34d840ab2e7a8a615a89bca2869489bfa026e3e2048c7dddf260feeabd6fc254",
+        "sanitized_sha256": "5c998ae13373a0120669aab5207be106b95abfb47b772ea8d6f669b467bbf708"
+      },
+      "json": {
+        "raw_sha256": "151e13023c7a7f300c76feedcc258f7e1f45872205733db69b3acf0615fa74a1",
+        "sanitized_sha256": "abc2c3c1bd10bc821c6d9576ebb67680829c962736d04c6f6cfcc60edede56fc"
+      },
+      "revision": "5bf841dde54db41048f17a394061753d91fc889a",
+      "exit_code": 0,
+      "elapsed_seconds": 80.538,
+      "started_utc": "2026-12-13T04:59:19.983731+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nio",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "--sanitize=thread"
+      ],
+      "issues": 0,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 63,
+      "summary": "Executed 2 tests, with 0 failures (0 unexpected) in 0.107 (0.114) seconds"
+    },
+    {
+      "label": "nio-fixed-tsan",
+      "log": {
+        "raw_sha256": "a5c2961b82c4e354c357bb8b396783063cdd9ab53fbb8858f117372ab52163b7",
+        "sanitized_sha256": "80c45405bef6c37206ff6d660bcb7b311d1c9a2a42e016055912da03e12b91a3"
+      },
+      "json": {
+        "raw_sha256": "221c4221b0829b592a66a2e9997f7fcbe3be907f954a51133957a44693cad19f",
+        "sanitized_sha256": "175771768dce58a3cc22fe0e1ca42fb4b1048a3b1e9db4aaa08e1dfa6fa06af4"
+      },
+      "revision": "d2feeaa3631561117aa5276a5166505fe5dcfab7",
+      "exit_code": 0,
+      "elapsed_seconds": 82.449,
+      "started_utc": "2026-12-13T05:00:43.256246+00:00",
+      "command": [
+        "swift",
+        "test",
+        "--disable-sandbox",
+        "--package-path",
+        "/RESEARCH_ROOT/nio",
+        "--cache-path",
+        "/RESEARCH_ROOT/cache",
+        "--filter",
+        "ResearchRepro",
+        "--jobs",
+        "4",
+        "-v",
+        "--sanitize=thread"
+      ],
+      "issues": 0,
+      "tsan_reports": 0,
+      "tsan_symbols_in_test_binary": 63,
+      "summary": "Executed 2 tests, with 0 failures (0 unexpected) in 0.080 (0.086) seconds"
+    }
+  ]
+}

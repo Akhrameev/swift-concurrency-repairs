@@ -1,0 +1,8 @@
+nuke-faulty rev=be75e5ff meta_exit=1 issues=40 􀢄  Test run with 2 tests in 1 suite failed after 0.072 seconds with 40 issues.
+nuke-fixed rev=47bc9062 meta_exit=0 issues=0 􁁛  Test run with 2 tests in 1 suite passed after 0.057 seconds.
+kingfisher-faulty-default rev=fcf02a9a meta_exit=1 issues=100 􀢄  Test run with 3 tests in 1 suite failed after 0.008 seconds with 100 issues.
+kingfisher-faulty-complete rev=fcf02a9a meta_exit=1 issues=100 􀢄  Test run with 3 tests in 1 suite failed after 0.007 seconds with 100 issues.
+kingfisher-fixed-default rev=77173fa0 meta_exit=0 issues=0 􁁛  Test run with 3 tests in 1 suite passed after 0.002 seconds.
+kingfisher-fixed-complete rev=77173fa0 meta_exit=0 issues=0 􁁛  Test run with 3 tests in 1 suite passed after 0.002 seconds.
+nio-faulty rev=5bf841dd meta_exit=0 issues=0 
+nio-fixed rev=d2feeaa3 meta_exit=0 issues=0 

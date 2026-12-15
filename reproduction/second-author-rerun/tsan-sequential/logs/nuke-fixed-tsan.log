@@ -1,0 +1,984 @@
+Building for debugging...
+Planning build
+Compute target dependency graph
+info: Building targets in dependency order
+[Provisioning 4 / 10]info: Target dependency graph (10 targets)
+
+info: Target 'AllIncludingTests' in project 'Aggregate'
+info: ➜ Explicit dependency on target 'ResearchRepro-product' in project 'Nuke'
+info: ➜ Dependency on target 'ResearchRepro-product' in project 'Nuke' via transitive dependency through 'ResearchRepro-test-runner'
+info: ➜ Explicit dependency on target 'Nuke-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeUI-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeVideo-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeExtensions-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeUI' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeVideo' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeExtensions' in project 'Nuke'
+info: Target 'NukeExtensions-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeExtensions' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'NukeExtensions' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'NukeVideo-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeVideo' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'NukeVideo' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'NukeUI-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'NukeUI' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'NukeUI' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'Nuke-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'ResearchRepro-product' in project 'Nuke'
+info: ➜ Explicit dependency on target 'Nuke' in project 'Nuke'
+info: Target 'Nuke' in project 'Nuke' (no dependencies)
+Gather provisioning inputs
+Planning complete
+[Planning 30 / 269]
+Discovering version info for clang
+Discovering version info for swiftc
+Discovering version info for libtool
+Discovering version info for ld
+[Planning deferred tasks]
+Create build description
+Build description signature: 545766045837d8d12d173e99eeb05ca0
+Build description path: /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/XCBuildData/545766045837d8d12d173e99eeb05ca0.xcbuilddata
+Create build directory $(DERIVED_DATA_DIR)/ModuleCache.noindex
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex
+
+Create build directory $(TARGET_BUILD_DIR)
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/Products
+
+Create build directory $(DERIVED_DATA_DIR)/SDKExplicitPrecompiledModules
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules
+
+Create build directory $(DERIVED_DATA_DIR)/PCH
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/PCH
+
+Create build directory $(OBJROOT)
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex
+
+Create build directory $(DERIVED_DATA_DIR)/CompilationCache.noindex
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/CompilationCache.noindex
+
+Create build directory $(TARGET_BUILD_DIR)/Debug
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/Products/Debug
+
+Create build directory $(OBJROOT)/ExplicitPrecompiledModules
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/ExplicitPrecompiledModules
+
+Create build directory $(TARGET_BUILD_DIR)/Debug/PackageFrameworks
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks
+
+Create build directory $(OBJROOT)/SwiftExplicitPrecompiledModules
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+Create build directory $(OBJROOT)/EagerLinkingTBDs/Debug
+    cd /RESEARCH_ROOT
+    builtin-create-build-directory /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug
+
+Write empty-ResearchRepro.plist
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/empty-ResearchRepro.plist
+
+Write NukeVideo.SwiftFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal/arm64/NukeVideo.SwiftFileList
+
+Write NukeVideo.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-product-p.build/Objects-normal/arm64/NukeVideo.LinkFileList
+
+Write ResearchRepro.SwiftFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList
+
+Write ResearchRepro.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.LinkFileList
+
+Write ResearchRepro_const_extract_protocols.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro_const_extract_protocols.json
+
+Write ResearchRepro-OutputFileMap.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro-OutputFileMap.json
+
+Write Entitlements.plist
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources/Entitlements.plist
+
+Write NukeVideo.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal/arm64/NukeVideo.LinkFileList
+
+Write NukeVideo_const_extract_protocols.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo_const_extract_protocols.json
+
+Write NukeVideo-OutputFileMap.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-OutputFileMap.json
+
+Write NukeVideo.modulemap
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/NukeVideo.modulemap
+
+Write NukeUI.SwiftFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal/arm64/NukeUI.SwiftFileList
+
+Write NukeUI.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-product-p.build/Objects-normal/arm64/NukeUI.LinkFileList
+
+Write NukeUI.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal/arm64/NukeUI.LinkFileList
+
+Write NukeUI_const_extract_protocols.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI_const_extract_protocols.json
+
+Write NukeUI-OutputFileMap.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-OutputFileMap.json
+
+Write NukeUI.modulemap
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/NukeUI.modulemap
+
+Create directory MacOS
+    cd /RESEARCH_ROOT/nuke
+    /bin/mkdir -p /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/MacOS
+
+Create directory Frameworks
+    cd /RESEARCH_ROOT/nuke
+    /bin/mkdir -p /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks
+
+Create directory Contents
+    cd /RESEARCH_ROOT/nuke
+    /bin/mkdir -p /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents
+
+Create directory ResearchRepro.xctest
+    cd /RESEARCH_ROOT/nuke
+    /bin/mkdir -p /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest
+
+Write NukeExtensions.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-product-p.build/Objects-normal/arm64/NukeExtensions.LinkFileList
+
+Write NukeExtensions.SwiftFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal/arm64/NukeExtensions.SwiftFileList
+
+Write NukeExtensions.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal/arm64/NukeExtensions.LinkFileList
+
+Write NukeExtensions_const_extract_protocols.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions_const_extract_protocols.json
+
+Copy NukeVideo.modulemap
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/NukeVideo.modulemap /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps
+
+Copy NukeUI.modulemap
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/NukeUI.modulemap /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps
+
+Write NukeExtensions-OutputFileMap.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-OutputFileMap.json
+
+Write NukeExtensions.modulemap
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/NukeExtensions.modulemap
+
+Write Nuke.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-product-p.build/Objects-normal/arm64/Nuke.LinkFileList
+
+Write Nuke.SwiftFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal/arm64/Nuke.SwiftFileList
+
+Write Nuke.LinkFileList (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal/arm64/Nuke.LinkFileList
+
+Write Nuke_const_extract_protocols.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke_const_extract_protocols.json
+
+Write Nuke-OutputFileMap.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-OutputFileMap.json
+
+Write Nuke.modulemap
+    cd /RESEARCH_ROOT/nuke
+    write-file /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Nuke.modulemap
+
+Copy NukeExtensions.modulemap
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/NukeExtensions.modulemap /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps
+
+Copy Nuke.modulemap
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Nuke.modulemap /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps
+
+Build stat cache for /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk
+    cd /RESEARCH_ROOT
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -o /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache
+
+[50 / 103]
+Planning Swift module Nuke (arm64)
+    cd /RESEARCH_ROOT
+    builtin-SwiftDriver -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Nuke -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal/arm64/Nuke.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+[51 / 104] Nuke
+Compiling Clang module ptrauth
+Compiling Clang module ptrcheck
+[55 / 191]
+Compiling Clang module _Builtin_stdarg
+Compiling Clang module _AvailabilityInternal
+Compiling Clang module DeveloperToolsSupport
+Compiling Clang module _Builtin_stdbool
+Compiling Clang module _SwiftConcurrencyShims
+Compiling Clang module SwiftShims
+Compiling Clang module _Builtin_float
+[61 / 191]
+Compiling Clang module _Builtin_stddef
+Compiling Clang module _DarwinFoundation1
+Compiling Clang module _Builtin_limits
+[64 / 191]
+Compiling Clang module _DarwinFoundation2
+Compiling Clang module _Builtin_stdint
+[68 / 191]
+Compiling Clang module string_h
+Compiling Clang module sys_types
+Compiling Clang module _Builtin_tgmath
+Compiling Clang module libDER
+Compiling Clang module _Builtin_stdatomic
+Compiling Clang module _DarwinFoundation3
+[72 / 191]
+Compiling Clang module _Builtin_inttypes
+[73 / 191]
+Compiling Clang module _Builtin_intrinsics
+Compiling Clang module Darwin
+[75 / 191]
+Compiling Clang module simd
+Compiling Clang module libkern
+Compiling Clang module MachO
+[80 / 191]
+Compiling Clang module CUPS
+Compiling Clang module launch
+Compiling Clang module ObjectiveC
+[81 / 191]
+Compiling Clang module os_object
+[82 / 191]
+Compiling Clang module Spatial
+Compiling Clang module os_workgroup
+[83 / 191]
+Compiling Clang module Dispatch
+[84 / 191]
+Compiling Clang module XPC
+[86 / 191]
+Compiling Clang module CoreFoundation
+Compiling Clang module os
+Compiling Clang module ColorSync
+[92 / 191]
+Compiling Clang module CoreAudioTypes
+Compiling Clang module CFNetwork
+Compiling Clang module Security
+Compiling Clang module IOKit
+Compiling Clang module DiskArbitration
+[94 / 191]
+Compiling Clang module CoreGraphics
+Compiling Clang module ImageIO
+[97 / 191]
+Compiling Clang module CoreText
+Compiling Clang module CoreServices
+Compiling Clang module Foundation
+[98 / 191]
+Compiling Clang module DataDetection
+Compiling Clang module LocalAuthentication
+Compiling Clang module IOSurface
+Compiling Clang module Accessibility
+Compiling Clang module CoreTransferable
+[107 / 191]
+Compiling Clang module Symbols
+Compiling Clang module OSLog
+Compiling Clang module CoreData
+Compiling Clang module UniformTypeIdentifiers
+[111 / 191]
+Compiling Clang module ApplicationServices
+Compiling Clang module CoreAudio
+Compiling Clang module CoreMIDI
+[113 / 191]
+Compiling Clang module Metal
+Compiling Clang module OpenGL
+Compiling Clang module Carbon
+Compiling Clang module CoreVideo
+[115 / 191]
+Compiling Clang module QuartzCore
+[119 / 191]
+Compiling Clang module AudioToolbox
+Compiling Clang module CoreMedia
+Compiling Clang module SwiftUICore
+[122 / 191]
+Compiling Clang module CoreImage
+Compiling Clang module AVFAudio
+[124 / 191]
+Compiling Clang module VideoToolbox
+Compiling Clang module MediaToolbox
+Compiling Clang module Accelerate
+[125 / 191]
+Compiling Clang module AVFoundation
+Compiling Clang module AppKit
+Compiling Clang module Cocoa
+Compiling Clang module AVKit
+[127 / 191]
+Compile
+    cd /RESEARCH_ROOT
+    
+
+Emitting module for Nuke
+[132 / 191] Nuke
+Discovering Swift tasks after 'Emitting module for Nuke'
+Compile Extensions.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Extensions.swift
+
+Compile Graphics.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Graphics.swift
+
+Compile ImageRequestKeys.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageRequestKeys.swift
+
+Compile LinkedList.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile LinkedList.swift
+
+Compile Log.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Log.swift
+
+Compile Mutex.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Mutex.swift
+
+Compiling Extensions.swift, Graphics.swift, ImageRequestKeys.swift, LinkedList.swift, Log.swift, Mutex.swift
+Unblock downstream dependents of Nuke (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Nuke -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal/arm64/Nuke.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Discovering Swift tasks after 'Compiling Extensions.swift, Graphics.swift, ImageRequestKeys.swift, LinkedList.swift, Log.swift, Mutex.swift'
+Compile ImageDecoderRegistry.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDecoderRegistry.swift
+
+Compile ImageDecoders+Default.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDecoders+Default.swift
+
+Compile ImageDecoders+Empty.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDecoders+Empty.swift
+
+Compile ImageDecoding.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDecoding.swift
+
+Compile ImageEncoders+Default.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageEncoders+Default.swift
+
+Compile ImageEncoders+ImageIO.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageEncoders+ImageIO.swift
+
+Compiling ImageDecoderRegistry.swift, ImageDecoders+Default.swift, ImageDecoders+Empty.swift, ImageDecoding.swift, ImageEncoders+Default.swift, ImageEncoders+ImageIO.swift
+Compile ImageProcessors+GaussianBlur.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors+GaussianBlur.swift
+
+Compile ImageProcessors+Resize.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors+Resize.swift
+
+Compile ImageProcessors+RoundedCorners.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors+RoundedCorners.swift
+
+Compile ImageProcessors.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors.swift
+
+Compile AsyncPipelineTask.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile AsyncPipelineTask.swift
+
+Compiling ImageProcessors+GaussianBlur.swift, ImageProcessors+Resize.swift, ImageProcessors+RoundedCorners.swift, ImageProcessors.swift, AsyncPipelineTask.swift
+Discovering Swift tasks after 'Compiling ImageDecoderRegistry.swift, ImageDecoders+Default.swift, ImageDecoders+Empty.swift, ImageDecoding.swift, ImageEncoders+Default.swift, ImageEncoders+ImageIO.swift'
+Discovering Swift tasks after 'Compiling ImageProcessors+GaussianBlur.swift, ImageProcessors+Resize.swift, ImageProcessors+RoundedCorners.swift, ImageProcessors.swift, AsyncPipelineTask.swift'
+Compile ImageEncoders.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageEncoders.swift
+
+Compile ImageEncoding.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageEncoding.swift
+
+Compile ImageContainer.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageContainer.swift
+
+Compile ImageRequest.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageRequest.swift
+
+Compile ImageResponse.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageResponse.swift
+
+Compile ImageTask.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageTask.swift
+
+Compiling ImageEncoders.swift, ImageEncoding.swift, ImageContainer.swift, ImageRequest.swift, ImageResponse.swift, ImageTask.swift
+[137 / 191] Nuke
+Merge Objective-C generated interface headers
+    cd /RESEARCH_ROOT/nuke
+    builtin-swiftHeaderTool -arch arm64 /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-Swift.h -o /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps/Nuke-Swift.h
+
+Copy Nuke.swiftmodule (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.swiftmodule /RESEARCH_ROOT/nuke/.build/out/Products/Debug/Nuke.swiftmodule/arm64-apple-macos.swiftmodule
+
+Discovering Swift tasks after 'Compiling ImageEncoders.swift, ImageEncoding.swift, ImageContainer.swift, ImageRequest.swift, ImageResponse.swift, ImageTask.swift'
+Copy Nuke.swiftdoc (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.swiftdoc /RESEARCH_ROOT/nuke/.build/out/Products/Debug/Nuke.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy Nuke.abi.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.abi.json /RESEARCH_ROOT/nuke/.build/out/Products/Debug/Nuke.swiftmodule/arm64-apple-macos.abi.json
+
+Copy Nuke.swiftsourceinfo (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.swiftsourceinfo /RESEARCH_ROOT/nuke/.build/out/Products/Debug/Nuke.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Compile ImageProcessingOptions.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessingOptions.swift
+
+Compile ImageProcessors+Anonymous.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors+Anonymous.swift
+
+Compile ImageProcessors+Circle.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors+Circle.swift
+
+Compile ImageProcessors+Composition.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors+Composition.swift
+
+Compile ImageProcessors+CoreImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessors+CoreImage.swift
+
+Compiling ImageProcessingOptions.swift, ImageProcessors+Anonymous.swift, ImageProcessors+Circle.swift, ImageProcessors+Composition.swift, ImageProcessors+CoreImage.swift
+Discovering Swift tasks after 'Compiling ImageProcessingOptions.swift, ImageProcessors+Anonymous.swift, ImageProcessors+Circle.swift, ImageProcessors+Composition.swift, ImageProcessors+CoreImage.swift'
+Compile Deprecated.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Deprecated.swift
+
+Compile ImagePipeline+Cache.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePipeline+Cache.swift
+
+Compile ImagePipeline+Configuration.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePipeline+Configuration.swift
+
+Compile ImagePipeline+Delegate.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePipeline+Delegate.swift
+
+Compile ImagePipeline+Error.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePipeline+Error.swift
+
+Compiling Deprecated.swift, ImagePipeline+Cache.swift, ImagePipeline+Configuration.swift, ImagePipeline+Delegate.swift, ImagePipeline+Error.swift
+[143 / 191] ResearchRepro-product
+Discovering Swift tasks after 'Compiling Deprecated.swift, ImagePipeline+Cache.swift, ImagePipeline+Configuration.swift, ImagePipeline+Delegate.swift, ImagePipeline+Error.swift'
+Compile Cache.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Cache.swift
+
+Compile DataCache.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile DataCache.swift
+
+Compile DataCaching.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile DataCaching.swift
+
+Compile ImageCache.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageCache.swift
+
+Compile ImageCaching.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageCaching.swift
+
+Compile AssetType.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile AssetType.swift
+
+Compiling Cache.swift, DataCache.swift, DataCaching.swift, ImageCache.swift, ImageCaching.swift, AssetType.swift
+[144 / 191] ResearchRepro-product
+Discovering Swift tasks after 'Compiling Cache.swift, DataCache.swift, DataCaching.swift, ImageCache.swift, ImageCaching.swift, AssetType.swift'
+Process product packaging
+    cd /RESEARCH_ROOT/nuke
+    
+    Entitlements:
+    
+    {
+    "com.apple.security.get-task-allow" = 1;
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent
+
+Generate DER entitlements
+    cd /RESEARCH_ROOT/nuke
+    /usr/bin/derq query -f xml -i /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent -o /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent.der --raw
+
+[146 / 191]
+Compile ImagePipeline.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePipeline.swift
+
+Compile ImagePipelineActor.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePipelineActor.swift
+
+Compile ImagePrefetcher.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImagePrefetcher.swift
+
+Compile ImageDecompression.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDecompression.swift
+
+Compile ImageProcessing.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageProcessing.swift
+
+Compiling ImagePipeline.swift, ImagePipelineActor.swift, ImagePrefetcher.swift, ImageDecompression.swift, ImageProcessing.swift
+[147 / 192]
+Discovering Swift tasks after 'Compiling ImagePipeline.swift, ImagePipelineActor.swift, ImagePrefetcher.swift, ImageDecompression.swift, ImageProcessing.swift'
+Compile RateLimiter.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile RateLimiter.swift
+
+Compile ResumableData.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ResumableData.swift
+
+Compile TaskQueue.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile TaskQueue.swift
+
+Compile DataLoader.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile DataLoader.swift
+
+Compile DataLoading.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile DataLoading.swift
+
+Compiling RateLimiter.swift, ResumableData.swift, TaskQueue.swift, DataLoader.swift, DataLoading.swift
+[148 / 193]
+Discovering Swift tasks after 'Compiling RateLimiter.swift, ResumableData.swift, TaskQueue.swift, DataLoader.swift, DataLoading.swift'
+Planning Swift module NukeVideo (arm64)
+    cd /RESEARCH_ROOT
+    builtin-SwiftDriver -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeVideo -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal/arm64/NukeVideo.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+[149 / 194]
+Compile AsyncTask.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile AsyncTask.swift
+
+Compile TaskFetchOriginalData.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile TaskFetchOriginalData.swift
+
+Compile TaskFetchOriginalImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile TaskFetchOriginalImage.swift
+
+Compile TaskLoadData.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile TaskLoadData.swift
+
+Compile TaskLoadImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile TaskLoadImage.swift
+
+Compiling AsyncTask.swift, TaskFetchOriginalData.swift, TaskFetchOriginalImage.swift, TaskLoadData.swift, TaskLoadImage.swift
+Discovering Swift tasks after 'Compiling AsyncTask.swift, TaskFetchOriginalData.swift, TaskFetchOriginalImage.swift, TaskLoadData.swift, TaskLoadImage.swift'
+Planning Swift module NukeUI (arm64)
+    cd /RESEARCH_ROOT
+    builtin-SwiftDriver -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeUI -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal/arm64/NukeUI.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+[152 / 198] NukeVideo
+Compile
+    cd /RESEARCH_ROOT
+    
+
+Emitting module for NukeVideo
+Discovering Swift tasks after 'Emitting module for NukeVideo'
+Compiling Clang module SwiftUI
+[153 / 205]
+Unblock downstream dependents of NukeVideo (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeVideo -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal/arm64/NukeVideo.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Compile ImageDecoders+Video.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageDecoders+Video.swift
+
+Compiling ImageDecoders+Video.swift
+[155 / 205] NukeVideo
+Merge Objective-C generated interface headers
+    cd /RESEARCH_ROOT/nuke
+    builtin-swiftHeaderTool -arch arm64 /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-Swift.h -o /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps/NukeVideo-Swift.h
+
+Copy NukeVideo.swiftmodule (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.swiftmodule /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeVideo.swiftmodule/arm64-apple-macos.swiftmodule
+
+Discovering Swift tasks after 'Compiling ImageDecoders+Video.swift'
+Copy NukeVideo.swiftdoc (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.swiftdoc /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeVideo.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy NukeVideo.abi.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.abi.json /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeVideo.swiftmodule/arm64-apple-macos.abi.json
+
+Copy NukeVideo.swiftsourceinfo (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.swiftsourceinfo /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeVideo.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Planning Swift module NukeExtensions (arm64)
+    cd /RESEARCH_ROOT
+    builtin-SwiftDriver -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeExtensions -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal/arm64/NukeExtensions.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+[161 / 205] NukeVideo
+Compile AVDataAsset.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile AVDataAsset.swift
+
+Compiling AVDataAsset.swift
+Discovering Swift tasks after 'Compiling AVDataAsset.swift'
+Compile
+    cd /RESEARCH_ROOT
+    
+
+Emitting module for NukeUI
+[163 / 208] NukeVideo-product
+Discovering Swift tasks after 'Emitting module for NukeUI'
+Compile
+    cd /RESEARCH_ROOT
+    
+
+Emitting module for NukeExtensions
+[164 / 208] NukeExtensions
+Discovering Swift tasks after 'Emitting module for NukeExtensions'
+Unblock downstream dependents of NukeUI (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeUI -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal/arm64/NukeUI.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Unblock downstream dependents of NukeExtensions (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeExtensions -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal/arm64/NukeExtensions.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Merge Objective-C generated interface headers
+    cd /RESEARCH_ROOT/nuke
+    builtin-swiftHeaderTool -arch arm64 /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-Swift.h -o /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps/NukeUI-Swift.h
+
+Copy NukeUI.swiftmodule (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.swiftmodule /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeUI.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy NukeUI.swiftdoc (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.swiftdoc /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeUI.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy NukeUI.abi.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.abi.json /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeUI.swiftmodule/arm64-apple-macos.abi.json
+
+Copy NukeUI.swiftsourceinfo (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.swiftsourceinfo /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeUI.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Merge Objective-C generated interface headers
+    cd /RESEARCH_ROOT/nuke
+    builtin-swiftHeaderTool -arch arm64 /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-Swift.h -o /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/GeneratedModuleMaps/NukeExtensions-Swift.h
+
+Copy NukeExtensions.swiftmodule (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.swiftmodule /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeExtensions.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy NukeExtensions.swiftdoc (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.swiftdoc /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeExtensions.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy NukeExtensions.abi.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.abi.json /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeExtensions.swiftmodule/arm64-apple-macos.abi.json
+
+Copy NukeExtensions.swiftsourceinfo (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.swiftsourceinfo /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeExtensions.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Compile VideoPlayerView.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile VideoPlayerView.swift
+
+Compiling VideoPlayerView.swift
+Discovering Swift tasks after 'Compiling VideoPlayerView.swift'
+Compile LazyImageView.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile LazyImageView.swift
+
+Compiling LazyImageView.swift
+[179 / 208] NukeVideo
+Compile NukeVideo (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeVideo -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal/arm64/NukeVideo.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Discovering Swift tasks after 'Compiling LazyImageView.swift'
+Compile FetchImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile FetchImage.swift
+
+Compiling FetchImage.swift
+[181 / 208] NukeExtensions
+Discovering Swift tasks after 'Compiling FetchImage.swift'
+Compile Internal.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile Internal.swift
+
+Compiling Internal.swift
+Discovering Swift tasks after 'Compiling Internal.swift'
+Compile LazyImage.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile LazyImage.swift
+
+Compiling LazyImage.swift
+Discovering Swift tasks after 'Compiling LazyImage.swift'
+Compile Nuke (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Nuke -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal/arm64/Nuke.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Compile ImageLoadingOptions.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageLoadingOptions.swift
+
+Compiling ImageLoadingOptions.swift
+[184 / 208]
+Discovering Swift tasks after 'Compiling ImageLoadingOptions.swift'
+Link Nuke.o (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -r -isysroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug -iframework /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal/arm64/Nuke.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke_lto.o -Xlinker -no_deduplicate -fsanitize\=thread -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-t.build/Objects-normal-tsan/arm64/Nuke.swiftmodule -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/Nuke.o
+
+Create static library libNuke.a (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -static -arch_only arm64 -D -syslibroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -L/RESEARCH_ROOT/nuke/.build/out/Products/Debug -L/Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-product-p.build/Objects-normal/arm64/Nuke.LinkFileList -no_warning_for_no_symbols -dependency_info /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/Nuke-product-p.build/Objects-normal-tsan/arm64/Nuke_libtool_dependency_info.dat -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/libNuke.a
+
+Generate entry point for ResearchRepro
+    cd /RESEARCH_ROOT/nuke
+    builtin-generateTestEntryPoint --output /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources/test_entry_point.swift
+
+Link NukeVideo.o (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -r -isysroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug -iframework /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal/arm64/NukeVideo.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo_lto.o -Xlinker -no_deduplicate -fsanitize\=thread -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-t.build/Objects-normal-tsan/arm64/NukeVideo.swiftmodule -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeVideo.o
+
+Process empty-ResearchRepro.plist
+    cd /RESEARCH_ROOT/nuke
+    builtin-infoPlistUtility /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/empty-ResearchRepro.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -platform macosx -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Info.plist
+
+Copy Thread Sanitizer library
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/lib/darwin/libclang_rt.tsan_osx_dynamic.dylib /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks
+
+[190 / 209] NukeVideo
+Compile ImageViewExtensions.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ImageViewExtensions.swift
+
+Compiling ImageViewExtensions.swift
+Discovering Swift tasks after 'Compiling ImageViewExtensions.swift'
+Sign libclang_rt.tsan_osx_dynamic.dylib
+    cd /RESEARCH_ROOT/nuke
+    
+    Signing Identity:     "-"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --preserve-metadata\=identifier,entitlements,flags --generate-entitlement-der --strip-disallowed-xattrs /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks/libclang_rt.tsan_osx_dynamic.dylib
+
+/RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks/libclang_rt.tsan_osx_dynamic.dylib: replacing existing signature
+Compile NukeExtensions (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeExtensions -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal/arm64/NukeExtensions.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Compile LazyImageState.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile LazyImageState.swift
+
+Compiling LazyImageState.swift
+Discovering Swift tasks after 'Compiling LazyImageState.swift'
+Compile NukeUI (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name NukeUI -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal/arm64/NukeUI.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos13.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI-Swift.h -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Create static library libNukeVideo.a (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -static -arch_only arm64 -D -syslibroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -L/RESEARCH_ROOT/nuke/.build/out/Products/Debug -L/Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-product-p.build/Objects-normal/arm64/NukeVideo.LinkFileList -no_warning_for_no_symbols -dependency_info /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeVideo-product-p.build/Objects-normal-tsan/arm64/NukeVideo_libtool_dependency_info.dat -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/libNukeVideo.a
+
+[196 / 209] NukeVideo-product
+Link NukeExtensions.o (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -r -isysroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug -iframework /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal/arm64/NukeExtensions.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions_lto.o -Xlinker -no_deduplicate -fsanitize\=thread -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-t.build/Objects-normal-tsan/arm64/NukeExtensions.swiftmodule -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeExtensions.o
+
+Link NukeUI.o (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -r -isysroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug -iframework /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal/arm64/NukeUI.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI_lto.o -Xlinker -no_deduplicate -fsanitize\=thread -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-t.build/Objects-normal-tsan/arm64/NukeUI.swiftmodule -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/NukeUI.o
+
+Create static library libNukeExtensions.a (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -static -arch_only arm64 -D -syslibroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -L/RESEARCH_ROOT/nuke/.build/out/Products/Debug -L/Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-product-p.build/Objects-normal/arm64/NukeExtensions.LinkFileList -no_warning_for_no_symbols -dependency_info /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeExtensions-product-p.build/Objects-normal-tsan/arm64/NukeExtensions_libtool_dependency_info.dat -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/libNukeExtensions.a
+
+Create static library libNukeUI.a (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/libtool -static -arch_only arm64 -D -syslibroot /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -L/RESEARCH_ROOT/nuke/.build/out/Products/Debug -L/Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -filelist /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-product-p.build/Objects-normal/arm64/NukeUI.LinkFileList -no_warning_for_no_symbols -dependency_info /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/NukeUI-product-p.build/Objects-normal-tsan/arm64/NukeUI_libtool_dependency_info.dat -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/libNukeUI.a
+
+Planning Swift module ResearchRepro (arm64)
+    cd /RESEARCH_ROOT
+    builtin-SwiftDriver -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name ResearchRepro -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+[198 / 209] ResearchRepro-product
+Compiling Swift module Testing
+[199 / 215]
+Compiling Swift module _Testing_CoreGraphics
+[200 / 215]
+Compiling Swift module _Testing_AppKit
+[201 / 215]
+Compile
+    cd /RESEARCH_ROOT
+    
+
+Emitting module for ResearchRepro
+[204 / 215] ResearchRepro-product
+Discovering Swift tasks after 'Emitting module for ResearchRepro'
+Unblock downstream dependents of ResearchRepro (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name ResearchRepro -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Copy ResearchRepro.swiftmodule (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.swiftmodule /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy ResearchRepro.swiftdoc (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.swiftdoc /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.swiftmodule/arm64-apple-macos.swiftdoc
+
+Copy ResearchRepro.abi.json (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.abi.json /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.swiftmodule/arm64-apple-macos.abi.json
+
+Copy ResearchRepro.swiftsourceinfo (arm64)
+    cd /RESEARCH_ROOT/nuke
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.swiftsourceinfo /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Compile test_entry_point.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile test_entry_point.swift
+
+Compiling test_entry_point.swift
+Discovering Swift tasks after 'Compiling test_entry_point.swift'
+Compile ResearchRepro.swift
+    cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ResearchRepro.swift
+
+Compiling ResearchRepro.swift
+[209 / 215] ResearchRepro-product
+Discovering Swift tasks after 'Compiling ResearchRepro.swift'
+Compile ResearchRepro (arm64)
+    cd /RESEARCH_ROOT
+    builtin-Swift-Compilation -- /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name ResearchRepro -Onone @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-macos14.0 -g -module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -Xfrontend -serialize-debugging-options -disable-sandbox -sanitize\=thread -enable-testing -index-store-path /RESEARCH_ROOT/nuke/.build/out -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /RESEARCH_ROOT/nuke/.build/out/Products/Debug -Isystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/nuke/.build/out/Products/Debug -F /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -c -j10 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/nuke/.build/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b52381320ebe3dad37430e01b485811412.sdkstatcache -output-file-map /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro-OutputFileMap.json -save-temps -color-diagnostics -explicit-module-build -module-cache-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex -sdk-module-cache-path /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/nuke/.build/out/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name nuke -emit-const-values -const-gather-protocols-list /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro_const_extract_protocols.json -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /RESEARCH_ROOT -experimental-emit-module-separately -disable-cmo
+
+Link ResearchRepro (arm64)
+    cd /RESEARCH_ROOT/nuke
+    /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -Xlinker -reproducible -target arm64-apple-macos14.0 -Xlinker -bundle -sdk /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Xlinker -no_warn_duplicate_libraries -L/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -L/RESEARCH_ROOT/nuke/.build/out/Products/Debug -L/Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/EagerLinkingTBDs/Debug -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -F/RESEARCH_ROOT/nuke/.build/out/Products/Debug -Fsystem /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks @/RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path -Xlinker -rpath -Xlinker /RESEARCH_ROOT/nuke/.build/out/Products/Debug/PackageFrameworks -Xlinker -rpath -Xlinker @loader_path/../../.. -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @loader_path/../Frameworks -Xlinker -rpath -Xlinker /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.aH0TyS/Metal.xctoolchain/usr/lib/swift-6.2/macosx -Xlinker -rpath -Xlinker /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro_lto.o -Xclang-linker -rdynamic -Xlinker -no_deduplicate -sanitize\=thread -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro_dependency_info.dat -link-objc-runtime -L/Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/Objects-normal-tsan/arm64/ResearchRepro.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -no_adhoc_codesign -o /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/MacOS/ResearchRepro -no-stdlib-rpath
+
+[211 / 215] ResearchRepro-product
+Copy Swift standard libraries into ResearchRepro.xctest
+    cd /RESEARCH_ROOT/nuke
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/MacOS/ResearchRepro --scan-folder /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks --scan-folder /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/PlugIns --scan-folder /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Library/SystemExtensions --scan-folder /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Extensions --platform macosx --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.aH0TyS/Metal.xctoolchain --toolchain /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest/Contents/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_27.2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_27.2.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+Sign ResearchRepro.xctest
+    cd /RESEARCH_ROOT/nuke
+    
+    Signing Identity:     "-"
+    
+    /usr/bin/codesign --force --sign - --entitlements /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/Nuke.build/Debug/ResearchRepro-p.build/ResearchRepro.xctest.xcent --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest
+
+Register execution policy exception for ResearchRepro.xctest
+    cd /RESEARCH_ROOT/nuke
+    builtin-RegisterExecutionPolicyException /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest
+
+[214 / 215] ResearchRepro-product
+Touch ResearchRepro.xctest
+    cd /RESEARCH_ROOT/nuke
+    /usr/bin/touch -c /RESEARCH_ROOT/nuke/.build/out/Products/Debug/ResearchRepro.xctest
+
+Prune stale explicit modules at /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/SwiftExplicitPrecompiledModules
+Prune stale explicit modules at /RESEARCH_ROOT/nuke/.build/out/SDKExplicitPrecompiledModules
+Prune stale explicit modules at /RESEARCH_ROOT/nuke/.build/out/Intermediates.noindex/ExplicitPrecompiledModules
+Build complete! (31,32 secs)
+􀟈  Test run started.
+􀄵  Swift Standard Library Version: 6.3
+􀄵  Swift Compiler Version: 6.4.2
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀄵  OS Version: 26.6.2 (25G83)
+􀟈  Suite ResearchRepro started.
+􀟈  Test immediateMemoryHitKeepsTerminalEvent() started.
+􁁛  Test immediateMemoryHitKeepsTerminalEvent() passed after 0.229 seconds.
+􀟈  Test completedTaskReplaysTerminalEvent() started.
+􁁛  Test completedTaskReplaysTerminalEvent() passed after 0.007 seconds.
+􁁛  Suite ResearchRepro passed after 0.237 seconds.
+􁁛  Test run with 2 tests in 1 suite passed after 0.238 seconds.
