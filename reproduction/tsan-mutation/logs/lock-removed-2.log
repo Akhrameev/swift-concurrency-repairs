@@ -1,0 +1,81 @@
+warning: 'lock-removed': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/lock-removed/Sources/Info.plist
+Building for debugging...
+[1 / 4]
+Build complete! (0,61 secs)
+Test Suite 'Selected tests' started at 2026-12-12 20:04:56.230.
+Test Suite 'ResearchRepro.xctest' started at 2026-12-12 20:04:56.232.
+Test Suite 'DefectPath' started at 2026-12-12 20:04:56.232.
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' started.
+==================
+WARNING: ThreadSanitizer: data race (pid=52389)
+  Write of size 8 at 0x0001121090d8 by thread T1:
+    #0 CancellationDownloadTask.setTask(_:) ImageDownloader.swift:171 (ResearchRepro:arm64+0x165a68)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55ec)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+
+  Previous read of size 8 at 0x0001121090d8 by thread T2:
+    #0 CancellationDownloadTask.cancel() ImageDownloader.swift:179 (ResearchRepro:arm64+0x165bd4)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55d0)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+    #5 _swift_dispatch_apply_current <null> (libswiftDispatch.dylib:arm64e+0x4f38)
+    #6 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Location is heap block of size 33 at 0x0001121090c0 allocated by thread T2:
+    #0 malloc <null> (libclang_rt.tsan_osx_dynamic.dylib:arm64e+0x67d68)
+    #1 _malloc_type_malloc_outlined <null> (libsystem_malloc.dylib:arm64e+0x1e6a4)
+    #2 DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:14 (ResearchRepro:arm64+0x4750)
+    #3 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Thread T1 (tid=358863093, running) is a GCD worker thread
+
+  Thread T2 (tid=358863094, running) is a GCD worker thread
+
+SUMMARY: ThreadSanitizer: data race ImageDownloader.swift:171 in CancellationDownloadTask.setTask(_:)
+==================
+==================
+WARNING: ThreadSanitizer: data race (pid=52389)
+  Read of size 1 at 0x0001121090e0 by thread T1:
+    #0 CancellationDownloadTask.setTask(_:) ImageDownloader.swift:172 (ResearchRepro:arm64+0x165ab0)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55ec)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+
+  Previous write of size 1 at 0x0001121090e0 by thread T2:
+    #0 CancellationDownloadTask.cancel() ImageDownloader.swift:178 (ResearchRepro:arm64+0x165b9c)
+    #1 closure #2 in DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:16 (ResearchRepro:arm64+0x55d0)
+    #2 partial apply for closure #2 in DefectPath.testConcurrentCancelAndAttach() /<compiler-generated> (ResearchRepro:arm64+0x5970)
+    #3 partial apply for thunk for @callee_guaranteed (@unowned Int) -> () <null> (libswiftDispatch.dylib:arm64e+0x4e80)
+    #4 _dispatch_client_callout2 <null> (libdispatch.dylib:arm64e+0x1b4c4)
+    #5 _swift_dispatch_apply_current <null> (libswiftDispatch.dylib:arm64e+0x4f38)
+    #6 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Location is heap block of size 33 at 0x0001121090c0 allocated by thread T2:
+    #0 malloc <null> (libclang_rt.tsan_osx_dynamic.dylib:arm64e+0x67d68)
+    #1 _malloc_type_malloc_outlined <null> (libsystem_malloc.dylib:arm64eerror: Process '/Applications/Xcode_27.2.app/Contents/Developer/usr/bin/xctest -XCTest ResearchRepro.DefectPath/testConcurrentCancelAndAttach /RESEARCH_ROOT/build-lock-removed/out/Products/Debug/ResearchRepro.xctest' exited with unexpected signal code 6
++0x1e6a4)
+    #2 DefectPath.testConcurrentCancelAndAttach() DefectPath.swift:14 (ResearchRepro:arm64+0x4750)
+    #3 swift::runJobInEstablishedExecutorContext(swift::Job*) <null> (libswift_Concurrency.dylib:arm64e+0x2e14)
+
+  Thread T1 (tid=358863093, running) is a GCD worker thread
+
+  Thread T2 (tid=358863094, running) is a GCD worker thread
+
+SUMMARY: ThreadSanitizer: data race ImageDownloader.swift:172 in CancellationDownloadTask.setTask(_:)
+==================
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' passed (0.233 seconds).
+Test Suite 'DefectPath' passed at 2026-12-12 20:04:56.465.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.233 (0.233) seconds
+Test Suite 'ResearchRepro.xctest' passed at 2026-12-12 20:04:56.465.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.233 (0.233) seconds
+Test Suite 'Selected tests' passed at 2026-12-12 20:04:56.465.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.233 (0.235) seconds
+REPLAY-DEFECT lostCancellations=0/2000
+ThreadSanitizer: reported 2 warnings
+Note: Some test targets reported failures:
+  - ResearchRepro (XCTest)

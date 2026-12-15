@@ -1,0 +1,10 @@
+--- a/Sources/Networking/ImageDownloader.swift
++++ b/Sources/Networking/ImageDownloader.swift
+@@ -178,7 +178,6 @@
+ 
+     func cancel() {
+         lock.lock()
+-        isCancelled = true
+         let task = task
+         lock.unlock()
+ 

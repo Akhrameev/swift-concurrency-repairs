@@ -1,0 +1,8 @@
+--- a/Package@swift-5.9.swift
++++ b/Package@swift-5.9.swift
+@@ -21,3 +21,5 @@ let package = Package(
+         )
+     ]
+ )
++
++package.targets.append(.testTarget(name: "ResearchRepro", dependencies: ["Kingfisher"], path: "ResearchRepro"))
