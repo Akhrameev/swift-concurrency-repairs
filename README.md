@@ -1,6 +1,6 @@
 # What Swift Concurrency Repairs Actually Guarantee
 
-Practitioner technical report by Ehsan Azish and Pavel Akhrameev. Version 1.1, review preparation, 12 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
+Practitioner technical report by Ehsan Azish and Pavel Akhrameev. Version 1.1, review preparation, 15 December 2026. Two completed local regression comparisons and a targeted source review of 29 production defect families. Not peer reviewed; classifications are provisional AI-assisted first-pass coding without independent human agreement scores.
 
 [Read the report (PDF)](report/swift-concurrency-repairs-v1.1.pdf) | [Download the PDF](https://raw.githubusercontent.com/EhsanAzish80/swift-concurrency-repairs/v1.1/report/swift-concurrency-repairs-v1.1.pdf)
 

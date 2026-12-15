@@ -742,7 +742,7 @@
       ]
     },
     {
-      "title": "11. Illustrative cases outside the targeted sample",
+      "title": "11.1. Illustrative cases: Nuke",
       "blocks": [
         {
           "type": "paragraph",
@@ -776,7 +776,7 @@
       ]
     },
     {
-      "title": "11. Illustrative cases: Embrace session snapshots",
+      "title": "11.2. Illustrative cases: Embrace snapshots",
       "blocks": [
         {
           "type": "paragraph",
@@ -790,7 +790,7 @@
         },
         {
           "type": "paragraph",
-          "text": "SessionController reads a session snapshot before acquiring its lifecycle lock. Overlapping ends can queue duplicate uploader invocations; a heartbeat can restore an ended session; overlapping starts can lose or duplicate a part. The supplied probes exercise the real controller with local test support. The measured uploader calls are not proof of duplicate network delivery. [E1, E2, A1]",
+          "text": "SessionController reads a session snapshot before acquiring its lifecycle lock. Overlapping ends can queue duplicate uploader invocations; a heartbeat can restore an ended session; overlapping starts can duplicate a session upload or leave an unfinished part orphaned until the next launch. The supplied probes exercise the real controller with local test support. The measured uploader calls are not proof of duplicate network delivery. [E1, E2, A1]",
           "style": "body"
         },
         {
@@ -856,7 +856,7 @@
       ]
     },
     {
-      "title": "11. Illustrative cases: two Embrace repair histories",
+      "title": "11.3. Illustrative cases: Embrace repair histories",
       "blocks": [
         {
           "type": "paragraph",

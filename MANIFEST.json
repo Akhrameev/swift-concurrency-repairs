@@ -56,7 +56,7 @@
   },
   {
     "file": "README.md",
-    "sha256": "389c4f5ed330550cf656fa6cbd2dc2f9a143a0407cfcc6a5b92f212e0a914efc",
+    "sha256": "016fd363cdaac1626c82cdea224586101b0ec4e9cc82ba653b0467f453f215e8",
     "bytes": 8131
   },
   {
@@ -156,13 +156,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "eec048a7a3d762fc24f6c682ec17a117ebb7945c94a69de1f328e2fe5bd2b46f",
-    "bytes": 79682
+    "sha256": "fb87bb1ee6317b83c0fbe2ae356d2a9265c8bb1613c6ed49ca7e6fc104ebdf0b",
+    "bytes": 79715
   },
   {
     "file": "report/report.md",
-    "sha256": "c79455589f845c799268fab7e9470083e7369033bf551cfd208e5f29c44ccfc6",
-    "bytes": 51710
+    "sha256": "6b88f8c83ae8ad72fb8a9d5af3e0e22d823bc4de75e935344a2f08412d04be7b",
+    "bytes": 51743
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -171,8 +171,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.1.pdf",
-    "sha256": "9d60df0a3ef6718c1b4cd92a6e31b91486f1a13a424fb3f0331ca6d61e905e5c",
-    "bytes": 142055
+    "sha256": "340b374f8bbfae42a202d051e294335c04afd81533026d5baabdad1a1adde4c0",
+    "bytes": 142084
   },
   {
     "file": "reproduction/fixtures/kingfisher-original-Package.swift",

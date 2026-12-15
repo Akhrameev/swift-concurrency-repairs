@@ -243,7 +243,7 @@ An accepted patch and passing controls strengthen a local diagnosis; they do not
 
 Earlier concurrency studies already analyze ordering, callback readiness and repairs beyond locks [R1, R2]. Cancellation propagation and cleanup have a substantial empirical treatment [R3]. Incorrect-fix research distinguishes incomplete fixes from newly introduced problems [R4]. Actor and Rust studies already show lifecycle/identity failures and semantic concurrency bugs beyond basic safety guarantees [R5, R6]. This report contributes concrete Swift case explanations and bounded regression evidence, not a new mechanism, taxonomy or first-study claim.
 
-# 11. Illustrative cases outside the targeted sample
+# 11.1. Illustrative cases: Nuke
 
 These cases were found outside the sampling procedure. They are stored in data/illustrative-cases.json, excluded from the 29-family ledger and denominator, and do not alter its context or handoff counts.
 
@@ -262,13 +262,13 @@ In Sources/Nuke/Tasks/TaskFetchOriginalData.swift, line 74 is the initial guard,
 
 The commit adds cancellationDuringWillLoadDataPreventsDataLoading(skipDataLoadingQueue:), gated for both queue modes. Lines 150-153 suspend in the delegate, cancel, drain the actor and release the gate; lines 160-161 assert that no loading starts and the queue is empty. During v1.1 preparation the upstream test failed on parent 2197bea6147a317c7719be439c194783fa45d822 and passed on the repair, using test-only SwiftPM/resource/helper adapters. Production sources were unchanged. See Appendix C for paired outcomes and limits. [N2]
 
-# 11. Illustrative cases: Embrace session snapshots
+# 11.2. Illustrative cases: Embrace snapshots
 
 I02 remains outside the sampling procedure and the 29-family denominator. It is a GCD/lock check-then-act case, not async/await reentrancy.
 
 ## I02. Embrace #905 / issue #904
 
-SessionController reads a session snapshot before acquiring its lifecycle lock. Overlapping ends can queue duplicate uploader invocations; a heartbeat can restore an ended session; overlapping starts can lose or duplicate a part. The supplied probes exercise the real controller with local test support. The measured uploader calls are not proof of duplicate network delivery. [E1, E2, A1]
+SessionController reads a session snapshot before acquiring its lifecycle lock. Overlapping ends can queue duplicate uploader invocations; a heartbeat can restore an ended session; overlapping starts can duplicate a session upload or leave an unfinished part orphaned until the next launch. The supplied probes exercise the real controller with local test support. The measured uploader calls are not proof of duplicate network delivery. [E1, E2, A1]
 
 | Pavel's manual probe | Base 5d03206c / 300 | Proposed head db260368 / 300 |
 | --- | --- | --- |
@@ -287,7 +287,7 @@ Upstream #905 was checked again on 15 December 2026: open and unmerged, fix prop
 
 The contributor describes one-off in-process next-launch recovery simulations, outside the recorded run set. They do not establish a real process restart, network upload, or closure of open spans. Those simulations are excluded from the report's recorded findings. The raw fixtures, logs and limitations remain at the pinned artifact snapshot [A1].
 
-# 11. Illustrative cases: two Embrace repair histories
+# 11.3. Illustrative cases: Embrace repair histories
 
 I03a and I03b are outside the targeted sample and its 29-family denominator. Their upstream PRs and full revision pairs were verified on 15 December 2026. [E3, E4]
 
