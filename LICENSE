@@ -20,8 +20,11 @@ Upstream Package.swift snapshots, dependency resolution files, upstream portions
 of patches, quotations, and third-party portions of build/test output retain their
 original terms. No additional rights in third-party material are claimed.
 See THIRD_PARTY_LICENSES/ for NIO (Apache-2.0 and NOTICE), Nuke (MIT), and
-Kingfisher (MIT). The split licenses above apply only to author-owned material;
+Kingfisher (MIT), and Embrace (Apache-2.0, with preserved upstream dependency
+acknowledgements). See THIRD_PARTY_LICENSES/embrace-attribution.md for provenance
+and the scope of the contributor probes. The split licenses above apply only to author-owned material;
 they do not replace those upstream licenses or notices.
 
-Recommended attribution: Ehsan Azish, What Swift Concurrency Repairs Actually
-Guarantee (2026), https://doi.org/10.5281/zenodo.24005436 .
+Recommended v1.1 attribution: Ehsan Azish and Pavel Akhrameev, What Swift
+Concurrency Repairs Actually Guarantee (2026), repository version 1.1.
+The DOI https://doi.org/10.5281/zenodo.24005436 identifies the archived v1.0 only.

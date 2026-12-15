@@ -1,0 +1,535 @@
+Fetching https://github.com/kstenerud/KSCrash from cache
+Fetching https://github.com/swiftlang/swift-syntax.git from cache
+Fetching https://github.com/open-telemetry/opentelemetry-swift-core from cache
+Fetching https://github.com/apple/swift-atomics.git from cache
+Fetched https://github.com/kstenerud/KSCrash from cache (1.05s)
+Fetched https://github.com/open-telemetry/opentelemetry-swift-core from cache (1.06s)
+Fetched https://github.com/swiftlang/swift-syntax.git from cache (1.28s)
+Computing version for https://github.com/swiftlang/swift-syntax.git
+Fetched https://github.com/apple/swift-atomics.git from cache (1.33s)
+Computed https://github.com/swiftlang/swift-syntax.git at 602.0.0 (3.04s)
+Computing version for https://github.com/open-telemetry/opentelemetry-swift-core
+Computed https://github.com/open-telemetry/opentelemetry-swift-core at 2.2.0 (1.25s)
+Computing version for https://github.com/kstenerud/KSCrash
+Computed https://github.com/kstenerud/KSCrash at 2.4.0 (1.47s)
+Computing version for https://github.com/apple/swift-atomics.git
+Computed https://github.com/apple/swift-atomics.git at 1.3.0 (1.06s)
+Creating working copy for https://github.com/apple/swift-atomics.git
+Working copy of https://github.com/apple/swift-atomics.git resolved at 1.3.0
+Creating working copy for https://github.com/open-telemetry/opentelemetry-swift-core
+Working copy of https://github.com/open-telemetry/opentelemetry-swift-core resolved at 2.2.0
+Creating working copy for https://github.com/kstenerud/KSCrash
+Working copy of https://github.com/kstenerud/KSCrash resolved at 2.4.0
+Creating working copy for https://github.com/swiftlang/swift-syntax.git
+Working copy of https://github.com/swiftlang/swift-syntax.git resolved at 602.0.0
+Building for debugging...
+[Computing dependencies]
+[Provisioning 1 / 85]
+[Pre-planning 1 / 2288]
+[Planning 198 / 2288]
+[Planning 874 / 2288]
+[Planning 1389 / 2288]
+[Planning 1902 / 2288]
+[Planning 2221 / 2288]
+[Planning deferred tasks]
+[Constructing 1 / 5151]
+[Constructing 1332 / 5151]
+[Constructing 4199 / 5151]
+[Starting]
+[82 / 1277] SwiftSyntax509
+[293 / 1277] EmbraceIO
+[501 / 1277]
+[537 / 1277] KSCrash_KSCrashRecordingCore
+[545 / 1277] EmbraceIO_EmbraceCoreTests
+[546 / 1277]
+[556 / 1285] KSCrashDemangleFilter
+[559 / 1285] _SwiftSyntaxCShims
+[565 / 1300] KSCrashRecordingCore
+[567 / 1300] _SwiftSyntaxGenericTestSupport
+[568 / 1313] SwiftSyntax602
+[572 / 1317] _SwiftSyntaxGenericTestSupport
+[583 / 1317] SwiftSyntax602
+[595 / 1317] SwiftSyntax600
+[604 / 1346]
+[619 / 1421]
+[623 / 1421]
+[638 / 1468]
+[647 / 1468]
+[660 / 1468]
+[667 / 1468]
+[668 / 1468]
+[673 / 1468]
+[677 / 1468]
+[681 / 1468]
+[685 / 1468]
+[688 / 1468]
+[693 / 1468] SwiftSyntax602
+[702 / 1468] KSCrashRecordingCore
+[715 / 1468] KSCrashRecordingCore
+[723 / 1471] KSCrashRecordingCore
+[730 / 1476] KSCrashRecordingCore
+[741 / 1477] KSCrashRecordingCore
+[746 / 1477] KSCrashRecording
+[749 / 1477] KSCrashRecording
+[756 / 1478] KSCrashRecordingCore
+[765 / 1478]
+[776 / 1479]
+[783 / 1479] KSCrashRecording
+[794 / 1481]
+[806 / 1481]
+[820 / 1481] KSCrashCore
+[828 / 1481] KSCrashRecordingCore
+[831 / 1481]
+[834 / 1481]
+[840 / 1481]
+[843 / 1481]
+[848 / 1482]
+[853 / 1482] KSCrashRecording
+[860 / 1482]
+[865 / 1482] KSCrashRecording
+[869 / 1482]
+[875 / 1482] EmbraceObjCUtilsInternal
+[879 / 1499]
+[884 / 1503]
+[889 / 1503] EmbraceObjCUtilsInternal
+[896 / 1503]
+[900 / 1504]
+[903 / 1504] SwiftSyntax600
+[904 / 1505] SwiftSyntax
+[906 / 1506]
+[912 / 1506] KSCrashRecording
+[921 / 1506] EmbraceObjCUtilsInternal
+[927 / 1506] KSCrashRecording
+[935 / 1506] EmbraceObjCUtilsInternal
+[940 / 1506]
+[947 / 1532]
+[956 / 1532]
+[958 / 1532]
+[962 / 1532] KSCrashRecordingCore
+[964 / 1532]
+[967 / 1532]
+[969 / 1532]
+[971 / 1532]
+[975 / 1532]
+[983 / 1532] EmbraceConfiguration
+[985 / 1532] EmbraceConfiguration
+[987 / 1532] EmbraceConfiguration
+[989 / 1532] EmbraceConfiguration
+[995 / 1532] EmbraceObjCUtilsInternal
+[997 / 1532] SwiftSyntax
+[998 / 1532] EmbraceObjCUtilsInternal
+[1005 / 1532] EmbraceObjCUtilsInternal
+[1006 / 1532] OpenTelemetryApi
+[1008 / 1532] OpenTelemetryApi
+[1010 / 1532] OpenTelemetryApi
+[1016 / 1532] OpenTelemetryApi
+[1018 / 1532] OpenTelemetryApi
+[1019 / 1532] OpenTelemetrySdk
+[1020 / 1532] OpenTelemetrySdk
+[1022 / 1532] OpenTelemetryApi
+[1023 / 1532] OpenTelemetryApi
+[1023 / 1532] EmbraceObjCUtilsInternal
+[1026 / 1533]
+[1031 / 1534] OpenTelemetrySdk
+[1034 / 1545] OpenTelemetrySdk
+[1034 / 1580] OpenTelemetrySdk
+[1037 / 1580]
+[1039 / 1580]
+[1041 / 1580]
+[1044 / 1580] OpenTelemetrySdk
+[1051 / 1580]
+[1052 / 1580]
+[1054 / 1580]
+[1058 / 1580] OpenTelemetrySdk
+[1061 / 1580]
+[1062 / 1580]
+[1063 / 1580]
+[1064 / 1580]
+[1065 / 1580]
+[1066 / 1580]
+[1067 / 1580]
+[1068 / 1580] OpenTelemetrySdk-product
+[1070 / 1580]
+[1071 / 1580] OpenTelemetrySdk
+[1072 / 1580] OpenTelemetrySdk
+[1073 / 1580] SwiftSyntax
+[1075 / 1580] SwiftSyntax
+[1080 / 1580] SwiftSyntax
+[1082 / 1580] SwiftParser
+[1085 / 1580] OpenTelemetryApi
+[1087 / 1580]
+[1089 / 1582] SwiftDiagnostics
+[1091 / 1582] EmbraceConfigurationTests-product
+[1092 / 1593] SwiftParser
+[1095 / 1604] EmbraceConfigurationTests-product
+[1106 / 1604] SwiftParser
+[1107 / 1604] SwiftParser
+[1108 / 1604] SwiftParser
+[1109 / 1604] SwiftParser
+[1110 / 1604] SwiftParser
+[1111 / 1604] SwiftParser
+[1113 / 1604] SwiftParser
+[1118 / 1604] SwiftParser
+[1120 / 1604] SwiftParser
+[1121 / 1604] SwiftDiagnostics
+[1123 / 1604] SwiftOperators
+[1126 / 1604] SwiftDiagnostics
+[1128 / 1604] SwiftDiagnostics
+[1130 / 1604] SwiftDiagnostics
+[1132 / 1604] EmbraceConfigurationTests-product
+[1133 / 1604]
+[1137 / 1608] SwiftIDEUtils
+[1138 / 1608] SwiftDiagnostics
+[1141 / 1615] SwiftBasicFormat
+[1142 / 1615] SwiftBasicFormat
+[1144 / 1635] SwiftIDEUtils
+[1145 / 1635] SwiftBasicFormat
+[1147 / 1635] SwiftBasicFormat
+[1154 / 1647] SwiftOperators
+[1170 / 1647] SwiftOperators
+[1173 / 1647] SwiftOperators
+[1177 / 1647] SwiftIDEUtils
+[1180 / 1647] EmbraceCommonInternal
+[1186 / 1647] EmbraceCommonInternal
+[1189 / 1647] SwiftBasicFormat
+[1194 / 1647] SwiftBasicFormat
+[1196 / 1647] EmbraceCommonInternal
+[1198 / 1647] EmbraceCrash
+[1201 / 1647] SwiftIDEUtils
+[1203 / 1647] EmbraceCommonInternal
+[1207 / 1647]
+[1210 / 1648]
+[1211 / 1649]
+[1212 / 1651] EmbraceCrashlyticsSupport
+[1215 / 1654] EmbraceCoreDataInternal
+[1216 / 1654] EmbraceConfigInternal
+[1218 / 1665] SwiftParserDiagnostics
+[1219 / 1676] EmbraceSemantics
+[1222 / 1676] SwiftParserDiagnostics
+[1231 / 1679] EmbraceSemantics
+[1237 / 1684] SwiftSyntaxBuilder
+[1241 / 1694] EmbraceCrashlyticsSupport
+[1244 / 1704] EmbraceCrashlyticsSupport
+[1249 / 1704]
+[1252 / 1704] SwiftParserDiagnostics
+[1255 / 1704]
+[1263 / 1704] EmbraceSemantics-product
+[1265 / 1704] EmbraceCrash
+[1268 / 1704] EmbraceSemantics
+[1270 / 1704] EmbraceCrash
+[1280 / 1704] EmbraceKSCrashBacktraceSupport
+[1288 / 1704] EmbraceOTelInternal
+[1290 / 1704] EmbraceKSCrashBacktraceSupport-product
+[1294 / 1704] EmbraceSemantics
+[1298 / 1704] EmbraceCoreDataInternal
+[1302 / 1704] EmbraceCoreDataInternal
+[1304 / 1704] EmbraceStorageInternal
+[1308 / 1704] EmbraceConfigInternal
+[1309 / 1704] EmbraceKSCrashBacktraceSupport
+[1312 / 1704] EmbraceCrash
+[1316 / 1704] EmbraceCommonInternal
+[1321 / 1707]
+[1322 / 1707] EmbraceSemantics
+[1324 / 1707] EmbraceConfigInternal
+[1325 / 1707] EmbraceSemantics
+[1327 / 1707]
+[1328 / 1707]
+[1336 / 1727]
+[1344 / 1738]
+[1346 / 1738] EmbraceOTelInternal
+[1347 / 1738] EmbraceOTelInternal
+[1355 / 1738] EmbraceOTelInternal
+[1360 / 1749] EmbraceStorageInternal
+[1363 / 1749] EmbraceStorageInternal
+[1365 / 1749]
+[1369 / 1749] EmbraceStorageInternal
+[1377 / 1749] EmbraceOTelInternal
+[1380 / 1751] EmbraceStorageInternal
+[1380 / 1751]
+[1385 / 1751] SwiftSyntaxBuilder
+[1386 / 1751] SwiftSyntaxBuilder
+[1388 / 1754] EmbraceCaptureService
+[1390 / 1754] SwiftSyntaxBuilder
+[1393 / 1754] SwiftSyntaxBuilder
+[1403 / 1754] SwiftSyntaxBuilder
+[1411 / 1765] SwiftSyntaxBuilder
+[1412 / 1765] SwiftSyntaxMacros
+[1413 / 1765] SwiftSyntaxMacros
+[1424 / 1765] EmbraceUploadInternal
+[1425 / 1765] EmbraceUploadInternal
+[1428 / 1765]
+[1430 / 1767]
+[1430 / 1767] EmbraceUploadInternal
+[1430 / 1767] SwiftSyntaxMacros
+[1438 / 1778] SwiftSyntaxMacros
+[1440 / 1778] SwiftSyntaxMacros
+[1442 / 1778] EmbraceUploadInternal
+[1443 / 1778] EmbraceUploadInternal
+[1449 / 1779] SwiftSyntaxMacroExpansion
+[1451 / 1779] SwiftSyntax
+[1462 / 1789] EmbraceCore
+[1462 / 1790] EmbraceCore
+[1466 / 1810]
+[1471 / 1810]
+[1472 / 1810]
+[1476 / 1810] SwiftDiagnostics
+[1479 / 1810] SwiftIDEUtils
+[1487 / 1810] SwiftSyntaxMacroExpansion
+[1492 / 1810] SwiftSyntaxMacroExpansion
+[1494 / 1810] SwiftSyntaxMacroExpansion
+[1495 / 1810] SwiftSyntaxMacrosGenericTestSupport
+[1497 / 1810] SwiftSyntaxMacrosGenericTestSupport
+[1504 / 1811]
+[1505 / 1812]
+[1507 / 1814] SwiftSyntaxMacrosGenericTestSupport
+[1510 / 1826] SwiftSyntaxMacrosGenericTestSupport
+[1516 / 1826] SwiftSyntaxMacrosGenericTestSupport
+[1517 / 1826] SwiftSyntaxMacrosTestSupport
+[1518 / 1826] SwiftSyntaxMacrosTestSupport
+[1520 / 1826] SwiftSyntaxMacrosGenericTestSupport
+[1523 / 1826] SwiftCompilerPluginMessageHandling
+[1525 / 1839]
+[1529 / 1839] SwiftCompilerPluginMessageHandling
+[1536 / 1841] SwiftSyntaxBuilder
+[1537 / 1841] SwiftSyntaxBuilder
+[1538 / 1842]
+[1539 / 1842] EmbraceCore
+[1539 / 1842] SwiftSyntaxMacros
+[1540 / 1842] SwiftCompilerPluginMessageHandling
+[1540 / 1842]
+[1548 / 1844] TestSupport
+[1551 / 1844] SwiftCompilerPlugin
+[1558 / 1893]
+[1560 / 1893]
+[1565 / 1893]
+[1574 / 1893] TestSupport
+[1584 / 1893] EmbraceIO
+[1588 / 1893]
+[1589 / 1893]
+[1594 / 1893]
+[1615 / 1893] EmbraceCommonInternalTests-product
+[1623 / 1894] EmbraceCore
+[1625 / 1894]
+[1644 / 1898] EmbraceOTelInternalTests-product
+[1654 / 1899] EmbraceCrashlyticsSupportTests-product
+[1662 / 1904] EmbraceMacroPlugin
+[1664 / 1904] EmbraceCrashlyticsSupportTests-product
+[1669 / 1904]
+[1670 / 1904] EmbraceMacroPlugin
+[1672 / 1904]
+[1677 / 1904] EmbraceMacroPlugin
+[1679 / 1904]
+[1680 / 1905]
+[1680 / 1905] EmbraceMacroPlugin
+[1683 / 1911] EmbraceCrashTests-product
+[1685 / 1911] EmbraceMacroPlugin
+[1687 / 1915] EmbraceMacroPlugin
+[1689 / 1915] EmbraceMacroPlugin
+[1692 / 1924] EmbraceObjCUtilsInternalTests-product
+[1694 / 1931] EmbraceUploadInternalTests-product
+[1698 / 1931]
+[1702 / 1942] EmbraceObjCUtilsInternalTests-product
+[1711 / 1946] EmbraceOTelInternalTests-product
+[1713 / 1946] EmbraceUploadInternalTests-product
+[1715 / 1960] EmbraceStorageInternalTests-product
+[1716 / 1960] EmbraceCrashTests-product
+[1718 / 1960] EmbraceConfigInternalTests-product
+[1726 / 1978] EmbraceStorageInternalTests-product
+[1735 / 1978] EmbraceCoreDataInternalTests-product
+[1747 / 1978] EmbraceCaptureServiceTests-product
+[1754 / 1981] EmbraceUploadInternalTests-product
+[1761 / 1993] EmbraceStorageInternalTests-product
+[1766 / 1993] EmbraceConfigInternalTests-product
+[1778 / 1993] EmbraceStorageInternalTests-product
+[1782 / 1993]
+[1784 / 1993] EmbraceUploadInternalTests-product
+[1787 / 1993] EmbraceStorageInternalTests-product
+[1788 / 1993]
+[1791 / 1993] EmbraceOTelInternalTests-product
+[1792 / 1993] EmbraceOTelInternalTests-product
+[1795 / 1993] EmbraceObjCUtilsInternalTests-product
+[1797 / 1993] EmbraceObjCUtilsInternalTests-product
+[1798 / 1993] EmbraceOTelInternalTests-product
+[1800 / 1993] EmbraceOTelInternalTests-product
+[1801 / 1993] EmbraceStorageInternalTests-product
+/RESEARCH_ROOT/e450-parent/Tests/EmbraceCoreTests/TestSupport/Utilities/Swizzlable+Unswizzle.swift:46:10: [1;33mwarning: [1;39massociated value 'implementationInCacheNotFound(method:)' of 'Sendable'-conforming enum 'UnswizzleError' contains non-Sendable type 'Method' (aka 'OpaquePointer')[0;0m
+[0;36m44 |[0;0m enum UnswizzleError: LocalizedError {
+[0;36m45 |[0;0m     case noMethodForSelector(value: Selector, class: AnyClass)
+[0;36m46 |[0;0m     case implementationInCacheNotFound(method: Method)
+   [0;36m|[0;0m          `- [1;33mwarning: [1;39massociated value 'implementationInCacheNotFound(method:)' of 'Sendable'-conforming enum 'UnswizzleError' contains non-Sendable type 'Method' (aka 'OpaquePointer')[0;0m
+[0;36m47 |[0;0m 
+[0;36m48 |[0;0m     var errorDescription: String? {
+
+Swift.OpaquePointer:1:23: [1;39mnote: [1;39mstruct 'OpaquePointer' does not conform to the 'Sendable' protocol[0;0m
+[0;36m1 |[0;0m @frozen public struct OpaquePointer {
+  [0;36m|[0;0m                       `- [1;39mnote: [1;39mstruct 'OpaquePointer' does not conform to the 'Sendable' protocol[0;0m
+[0;36m2 |[0;0m }
+[1806 / 1993] EmbraceCoreTests-product
+[1811 / 1993] EmbraceCoreTests-product
+[1817 / 1993] EmbraceCrashlyticsSupportTests-product
+[1822 / 1993] EmbraceCrashTests-product
+[1825 / 1993] EmbraceObjCUtilsInternalTests-product
+[1830 / 1993] EmbraceCoreTests-product
+[1835 / 1993] EmbraceCoreTests-product
+[1836 / 1993] EmbraceCrashlyticsSupportTests-product
+[1840 / 1993]
+[1841 / 1993] EmbraceStorageInternalTests-product
+[1845 / 1993] EmbraceCoreTests-product
+[1845 / 1993] EmbraceOTelInternalTests-product
+[1846 / 1993] EmbraceOTelInternalTests-product
+[1848 / 1993] EmbraceCrashlyticsSupportTests-product
+[1851 / 1993] EmbraceCoreTests-product
+[1852 / 1993] SwiftSyntaxMacrosTestSupport
+/RESEARCH_ROOT/e450-parent/Tests/EmbraceCoreTests/TestSupport/Utilities/Swizzlable+Unswizzle.swift:46:10: [1;33mwarning: [1;39massociated value 'implementationInCacheNotFound(method:)' of 'Sendable'-conforming enum 'UnswizzleError' contains non-Sendable type 'Method' (aka 'OpaquePointer')[0;0m
+[0;36m44 |[0;0m enum UnswizzleError: LocalizedError {
+[0;36m45 |[0;0m     case noMethodForSelector(value: Selector, class: AnyClass)
+[0;36m46 |[0;0m     case implementationInCacheNotFound(method: Method)
+   [0;36m|[0;0m          `- [1;33mwarning: [1;39massociated value 'implementationInCacheNotFound(method:)' of 'Sendable'-conforming enum 'UnswizzleError' contains non-Sendable type 'Method' (aka 'OpaquePointer')[0;0m
+[0;36m47 |[0;0m 
+[0;36m48 |[0;0m     var errorDescription: String? {
+
+Swift.OpaquePointer:1:23: [1;39mnote: [1;39mstruct 'OpaquePointer' does not conform to the 'Sendable' protocol[0;0m
+[0;36m1 |[0;0m @frozen public struct OpaquePointer {
+  [0;36m|[0;0m                       `- [1;39mnote: [1;39mstruct 'OpaquePointer' does not conform to the 'Sendable' protocol[0;0m
+[0;36m2 |[0;0m }
+[1858 / 1993] SwiftSyntaxMacrosTestSupport-product
+[1859 / 1993] SwiftSyntaxMacrosTestSupport-product
+[1860 / 1993] SwiftSyntaxMacrosTestSupport-product
+[1863 / 1993] EmbraceCoreDataInternalTests-product
+[1864 / 1993] EmbraceConfigInternalTests-product
+[1869 / 1993] EmbraceConfigInternalTests-product
+[1872 / 1993] EmbraceCoreDataInternalTests-product
+[1873 / 1993] EmbraceConfigInternalTests-product
+[1875 / 1993] EmbraceCommonInternalTests-product
+[1876 / 1993] EmbraceCommonInternalTests-product
+[1878 / 1993] EmbraceCommonInternalTests-product
+[1878 / 1993] EmbraceCoreDataInternalTests-product
+[1883 / 1993] EmbraceConfigInternalTests-product
+[1887 / 1993] EmbraceCommonInternalTests-product
+[1888 / 1993] EmbraceCommonInternalTests-product
+[1892 / 1993] EmbraceCaptureServiceTests-product
+[1893 / 1993] EmbraceCommonInternalTests-product
+[1902 / 1993] EmbraceCoreDataInternalTests-product
+[1910 / 1993] EmbraceIO-product
+[1916 / 1993] EmbraceIO-product
+[1924 / 1994] EmbraceCrashlyticsSupportTests-product
+[1928 / 1994]
+[1933 / 1994]
+[1939 / 1995]
+[1947 / 1996] EmbraceMacrosTests-product
+[1950 / 1996]
+[1951 / 1996] EmbraceConfigInternalTests-product
+[1953 / 1996] EmbraceCoreTests-product
+[1955 / 1996]
+[1955 / 1996] EmbraceCaptureServiceTests-product
+[1961 / 2000] EmbraceCaptureServiceTests-product
+[1965 / 2000] EmbraceCoreTests-product
+[1965 / 2000] EmbraceMacros
+[1972 / 2002] EmbraceIOTests-product
+[1974 / 2002] EmbraceMacrosTests-product
+[1979 / 2005] EmbraceCommonInternalTests-product
+[1980 / 2005] EmbraceMacrosTests-product
+[1986 / 2005] EmbraceMacrosTests-product
+[1988 / 2005] EmbraceMacros
+[1996 / 2005] EmbraceMacros
+[1997 / 2005]
+[1997 / 2005] EmbraceIOTests-product
+[1999 / 2005] EmbraceIOTests-product
+[2003 / 2005] EmbraceMacrosTests-product
+Build complete! (85,16 secs)
+Test Suite 'Selected tests' started at 2026-12-13 19:39:58.722.
+Test Suite 'EmbraceUploadInternalTests.xctest' started at 2026-12-13 19:39:58.730.
+Test Suite 'EmbraceUploadInternalTests.xctest' passed at 2026-12-13 19:39:58.730.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:58.730.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.008) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:58.885.
+Test Suite 'EmbraceStorageInternalTests.xctest' started at 2026-12-13 19:39:58.891.
+Test Suite 'EmbraceStorageInternalTests.xctest' passed at 2026-12-13 19:39:58.891.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:58.891.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:59.113.
+Test Suite 'EmbraceObjCUtilsInternalTests.xctest' started at 2026-12-13 19:39:59.115.
+Test Suite 'EmbraceObjCUtilsInternalTests.xctest' passed at 2026-12-13 19:39:59.115.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:59.115.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:59.244.
+Test Suite 'EmbraceOTelInternalTests.xctest' started at 2026-12-13 19:39:59.248.
+Test Suite 'EmbraceOTelInternalTests.xctest' passed at 2026-12-13 19:39:59.248.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:59.248.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.004) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:59.380.
+Test Suite 'EmbraceMacrosTests.xctest' started at 2026-12-13 19:39:59.388.
+Test Suite 'EmbraceMacrosTests.xctest' passed at 2026-12-13 19:39:59.388.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:59.388.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.009) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:59.519.
+Test Suite 'EmbraceIOTests.xctest' started at 2026-12-13 19:39:59.521.
+Test Suite 'EmbraceIOTests.xctest' passed at 2026-12-13 19:39:59.521.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:59.521.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:59.667.
+Test Suite 'EmbraceCrashlyticsSupportTests.xctest' started at 2026-12-13 19:39:59.670.
+Test Suite 'EmbraceCrashlyticsSupportTests.xctest' passed at 2026-12-13 19:39:59.670.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:59.672.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.005) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:59.828.
+Test Suite 'EmbraceCrashTests.xctest' started at 2026-12-13 19:39:59.831.
+Test Suite 'EmbraceCrashTests.xctest' passed at 2026-12-13 19:39:59.831.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:39:59.831.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:39:59.949.
+Test Suite 'EmbraceCoreTests.xctest' started at 2026-12-13 19:39:59.952.
+Test Suite 'SessionControllerSnapshotRaceTests' started at 2026-12-13 19:39:59.952.
+Test Case '-[EmbraceCoreTests.SessionControllerSnapshotRaceTests test_A_overlappingEndSession]' started.
+Test Case '-[EmbraceCoreTests.SessionControllerSnapshotRaceTests test_A_overlappingEndSession]' passed (0.429 seconds).
+Test Case '-[EmbraceCoreTests.SessionControllerSnapshotRaceTests test_B_heartbeatVsEnd]' started.
+Test Case '-[EmbraceCoreTests.SessionControllerSnapshotRaceTests test_B_heartbeatVsEnd]' passed (0.032 seconds).
+Test Case '-[EmbraceCoreTests.SessionControllerSnapshotRaceTests test_C_overlappingStart]' started.
+Test Case '-[EmbraceCoreTests.SessionControllerSnapshotRaceTests test_C_overlappingStart]' passed (0.527 seconds).
+Test Suite 'SessionControllerSnapshotRaceTests' passed at 2026-12-13 19:40:00.942.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.988 (0.989) seconds
+Test Suite 'EmbraceCoreTests.xctest' passed at 2026-12-13 19:40:00.942.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.988 (0.989) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:40:00.942.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.988 (0.993) seconds
+REPLAY-450 A doubleUploads=0/300 notStarted=0
+REPLAY-450 B resurrected=0/300 notStarted=0
+REPLAY-450 C doubleUploads=0/300 notStarted=0 firstIterCounts=[1, 1]
+Test Suite 'Selected tests' started at 2026-12-13 19:40:01.120.
+Test Suite 'EmbraceCoreDataInternalTests.xctest' started at 2026-12-13 19:40:01.123.
+Test Suite 'EmbraceCoreDataInternalTests.xctest' passed at 2026-12-13 19:40:01.123.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:40:01.123.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.003) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:40:01.416.
+Test Suite 'EmbraceConfigurationTests.xctest' started at 2026-12-13 19:40:01.420.
+Test Suite 'EmbraceConfigurationTests.xctest' passed at 2026-12-13 19:40:01.421.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:40:01.421.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.005) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:40:01.601.
+Test Suite 'EmbraceConfigInternalTests.xctest' started at 2026-12-13 19:40:01.608.
+Test Suite 'EmbraceConfigInternalTests.xctest' passed at 2026-12-13 19:40:01.608.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:40:01.608.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.007) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:40:01.794.
+Test Suite 'EmbraceCommonInternalTests.xctest' started at 2026-12-13 19:40:01.796.
+Test Suite 'EmbraceCommonInternalTests.xctest' passed at 2026-12-13 19:40:01.796.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:40:01.796.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-13 19:40:02.007.
+Test Suite 'EmbraceCaptureServiceTests.xctest' started at 2026-12-13 19:40:02.023.
+Test Suite 'EmbraceCaptureServiceTests.xctest' passed at 2026-12-13 19:40:02.024.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 19:40:02.024.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.017) seconds

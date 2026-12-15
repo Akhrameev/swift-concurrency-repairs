@@ -1,0 +1,567 @@
+{
+  "checked_on": "2026-12-12",
+  "method": "GitHub connector GET; existence only, not semantic validation",
+  "checks": [
+    {
+      "kind": "url",
+      "url": "https://github.com/awslabs/swift-aws-lambda-runtime/pull/508",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/apple/swift-nio/pull/3408",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/apple/swift-nio/pull/3433",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/apple/swift-nio/pull/3453",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/Alamofire/Alamofire/pull/3641",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/awslabs/swift-aws-lambda-runtime/pull/545",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/iina/iina/pull/3979",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/groue/GRDB.swift/pull/1364",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/iina/iina/pull/3581",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/groue/GRDB.swift/pull/1196",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/hummingbird-project/hummingbird/pull/908",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/iina/iina/pull/4068",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/iina/iina/pull/4356",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/kean/Nuke/pull/916",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/kean/Nuke/pull/898",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/kean/Nuke/pull/635",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/iina/iina/pull/4353",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/pull/11104",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/onevcat/Kingfisher/pull/2371",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/onevcat/Kingfisher/pull/2398",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/onevcat/Kingfisher/pull/2319",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/pull/13824",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/pull/14305",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/onevcat/Kingfisher/pull/2497",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/vapor/vapor/pull/3506",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/swift-server/async-http-client/pull/934",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/pointfreeco/swift-composable-architecture/pull/725",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/swift-server/swift-service-lifecycle/pull/258",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/pointfreeco/swift-composable-architecture/pull/669",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/onevcat/Kingfisher/pull/2526",
+      "verified": true
+    },
+    {
+      "kind": "url",
+      "url": "https://github.com/vapor/vapor/pull/3536",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "hummingbird-project/hummingbird",
+      "sha": "0806106c27df99018d302d9eaaea2ae105cddf10",
+      "url": "https://github.com/hummingbird-project/hummingbird/commit/0806106c27df99018d302d9eaaea2ae105cddf10",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "swift-server/async-http-client",
+      "sha": "4c005f955e83f888d5616e579717a36d2dfc6301",
+      "url": "https://github.com/swift-server/async-http-client/commit/4c005f955e83f888d5616e579717a36d2dfc6301",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "swift-server/async-http-client",
+      "sha": "73d0974823e3268a5adb3b9d7b659fc75da8d563",
+      "url": "https://github.com/swift-server/async-http-client/commit/73d0974823e3268a5adb3b9d7b659fc75da8d563",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "hummingbird-project/hummingbird",
+      "sha": "00d38315d711d7f07e5bce1cedbf597c82903f5f",
+      "url": "https://github.com/hummingbird-project/hummingbird/commit/00d38315d711d7f07e5bce1cedbf597c82903f5f",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "swift-server/swift-service-lifecycle",
+      "sha": "2d204a775a6e136eba73974715db191de1a7aff8",
+      "url": "https://github.com/swift-server/swift-service-lifecycle/commit/2d204a775a6e136eba73974715db191de1a7aff8",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "2dd662b6d215b21521b6579f3fae64c421c6d3d0",
+      "url": "https://github.com/onevcat/Kingfisher/commit/2dd662b6d215b21521b6579f3fae64c421c6d3d0",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "swift-server/swift-service-lifecycle",
+      "sha": "5e3b0e9a1ef23aa50d1350413c059edc93261ed8",
+      "url": "https://github.com/swift-server/swift-service-lifecycle/commit/5e3b0e9a1ef23aa50d1350413c059edc93261ed8",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "32610fcfdedb7a131c8781df958a7ba6799a2ab9",
+      "url": "https://github.com/onevcat/Kingfisher/commit/32610fcfdedb7a131c8781df958a7ba6799a2ab9",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "6d8b529d5fb40ec6d2fa7894bf6d1590da148764",
+      "url": "https://github.com/onevcat/Kingfisher/commit/6d8b529d5fb40ec6d2fa7894bf6d1590da148764",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "awslabs/swift-aws-lambda-runtime",
+      "sha": "efc4cd16bf2e25b863be574840c6b1fa2fe68d6f",
+      "url": "https://github.com/awslabs/swift-aws-lambda-runtime/commit/efc4cd16bf2e25b863be574840c6b1fa2fe68d6f",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "awslabs/swift-aws-lambda-runtime",
+      "sha": "323b3f2ac2f2721fd0ac0c069e958b8b03256ed2",
+      "url": "https://github.com/awslabs/swift-aws-lambda-runtime/commit/323b3f2ac2f2721fd0ac0c069e958b8b03256ed2",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "kean/Nuke",
+      "sha": "0fb3c57b0dad08a4b71329f06e16a6e8a195f0f7",
+      "url": "https://github.com/kean/Nuke/commit/0fb3c57b0dad08a4b71329f06e16a6e8a195f0f7",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "groue/GRDB.swift",
+      "sha": "9014b3ebd0a971a350087bb5214bd0134694767e",
+      "url": "https://github.com/groue/GRDB.swift/commit/9014b3ebd0a971a350087bb5214bd0134694767e",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "kean/Nuke",
+      "sha": "65d0a5ea1e4c8193b07af0d0424a4e3be9daa15b",
+      "url": "https://github.com/kean/Nuke/commit/65d0a5ea1e4c8193b07af0d0424a4e3be9daa15b",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "ebdfe95c0cc188c0215656035a4fe9d9234b382f",
+      "url": "https://github.com/onevcat/Kingfisher/commit/ebdfe95c0cc188c0215656035a4fe9d9234b382f",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "pointfreeco/swift-composable-architecture",
+      "sha": "b596de576a68890aafd6901b26f5accfabc0af87",
+      "url": "https://github.com/pointfreeco/swift-composable-architecture/commit/b596de576a68890aafd6901b26f5accfabc0af87",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "pointfreeco/swift-composable-architecture",
+      "sha": "40a6c2cd7dd1a613a456b6b4b7efefff4fb937a1",
+      "url": "https://github.com/pointfreeco/swift-composable-architecture/commit/40a6c2cd7dd1a613a456b6b4b7efefff4fb937a1",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "kean/Nuke",
+      "sha": "9011f56a536cf8638af31d10fc0a636b6a20668a",
+      "url": "https://github.com/kean/Nuke/commit/9011f56a536cf8638af31d10fc0a636b6a20668a",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "groue/GRDB.swift",
+      "sha": "051787b17f97caf1fdf39d85f0c6391a79048c0d",
+      "url": "https://github.com/groue/GRDB.swift/commit/051787b17f97caf1fdf39d85f0c6391a79048c0d",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "pointfreeco/swift-composable-architecture",
+      "sha": "30f3027cf79a9975479b04c5a7a6565a6eb425b9",
+      "url": "https://github.com/pointfreeco/swift-composable-architecture/commit/30f3027cf79a9975479b04c5a7a6565a6eb425b9",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "kean/Nuke",
+      "sha": "0ea51c497df152a5ad07a0cd1eae6ef0683931bf",
+      "url": "https://github.com/kean/Nuke/commit/0ea51c497df152a5ad07a0cd1eae6ef0683931bf",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "Alamofire/Alamofire",
+      "sha": "c3d01308c45e35b83389f34353ac5bf2f8149821",
+      "url": "https://github.com/Alamofire/Alamofire/commit/c3d01308c45e35b83389f34353ac5bf2f8149821",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "Alamofire/Alamofire",
+      "sha": "8dd85aee02e39dd280c75eef88ffdb86eed4b07b",
+      "url": "https://github.com/Alamofire/Alamofire/commit/8dd85aee02e39dd280c75eef88ffdb86eed4b07b",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "pointfreeco/swift-composable-architecture",
+      "sha": "65f1fa043f9eeb5e0567f4f80f33a42d6ae797b8",
+      "url": "https://github.com/pointfreeco/swift-composable-architecture/commit/65f1fa043f9eeb5e0567f4f80f33a42d6ae797b8",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "groue/GRDB.swift",
+      "sha": "5aa385094b0d6b862bd1f8b671369044a6457ad0",
+      "url": "https://github.com/groue/GRDB.swift/commit/5aa385094b0d6b862bd1f8b671369044a6457ad0",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "mozilla-mobile/firefox-ios",
+      "sha": "2ceb980a9fa85ab76869e37a05da9547a8b4c059",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/commit/2ceb980a9fa85ab76869e37a05da9547a8b4c059",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "groue/GRDB.swift",
+      "sha": "f955e5fabcb488f8105bef6f0b25b7720f3ab909",
+      "url": "https://github.com/groue/GRDB.swift/commit/f955e5fabcb488f8105bef6f0b25b7720f3ab909",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "mozilla-mobile/firefox-ios",
+      "sha": "a53626b4572614445a4e68762efa981698d51410",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/commit/a53626b4572614445a4e68762efa981698d51410",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "mozilla-mobile/firefox-ios",
+      "sha": "1e2fea5cf921479c4f520fbc938105c51669e967",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/commit/1e2fea5cf921479c4f520fbc938105c51669e967",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "7c21063f0bd7f9de7359cd43040dded52bb79f94",
+      "url": "https://github.com/iina/iina/commit/7c21063f0bd7f9de7359cd43040dded52bb79f94",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "12ae7380ebe65fb0f4c3b6ff97581effa5073975",
+      "url": "https://github.com/iina/iina/commit/12ae7380ebe65fb0f4c3b6ff97581effa5073975",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "f8811b6b696640a1ff0511f6c328294b13fa7599",
+      "url": "https://github.com/iina/iina/commit/f8811b6b696640a1ff0511f6c328294b13fa7599",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "d9c7768aa6d71a7cb0165738dd71a4976236326c",
+      "url": "https://github.com/iina/iina/commit/d9c7768aa6d71a7cb0165738dd71a4976236326c",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "869eaaf721cf25e9c62197e5746f2ae670339283",
+      "url": "https://github.com/iina/iina/commit/869eaaf721cf25e9c62197e5746f2ae670339283",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "mozilla-mobile/firefox-ios",
+      "sha": "a2e01fe77081af9109a30f110ef0f9fa73a5d59b",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/commit/a2e01fe77081af9109a30f110ef0f9fa73a5d59b",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "d40ad16c50abf05a1b9ac0d93924cce538a4a2dc",
+      "url": "https://github.com/iina/iina/commit/d40ad16c50abf05a1b9ac0d93924cce538a4a2dc",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "155b45e9740acc06d1861ba7b2d59dd03485579b",
+      "url": "https://github.com/iina/iina/commit/155b45e9740acc06d1861ba7b2d59dd03485579b",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "apple/swift-nio",
+      "sha": "4e8f4b1c9adaa59315c523540c1ff2b38adc20a9",
+      "url": "https://github.com/apple/swift-nio/commit/4e8f4b1c9adaa59315c523540c1ff2b38adc20a9",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "apple/swift-nio",
+      "sha": "cdf721f4d6c5d78b781f9aee5f7b763b5650af92",
+      "url": "https://github.com/apple/swift-nio/commit/cdf721f4d6c5d78b781f9aee5f7b763b5650af92",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "apple/swift-nio",
+      "sha": "a97b26909b48bc462d2fc8ac67fbbf3d635e86d2",
+      "url": "https://github.com/apple/swift-nio/commit/a97b26909b48bc462d2fc8ac67fbbf3d635e86d2",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "c5be6e000384ff989c30472cfad7fcce750e26cd",
+      "url": "https://github.com/iina/iina/commit/c5be6e000384ff989c30472cfad7fcce750e26cd",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "4ce3d8d73c1ca2f84c98766d1026c3457bc22640",
+      "url": "https://github.com/onevcat/Kingfisher/commit/4ce3d8d73c1ca2f84c98766d1026c3457bc22640",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "e6911358d37dab63dc0110227d516da180f67b43",
+      "url": "https://github.com/iina/iina/commit/e6911358d37dab63dc0110227d516da180f67b43",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "mozilla-mobile/firefox-ios",
+      "sha": "f91545b5c86ba80e5b385057be1ba257b7e9367e",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/commit/f91545b5c86ba80e5b385057be1ba257b7e9367e",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "apple/swift-nio",
+      "sha": "419f57f1364f749af6c63c2882a11879b860a965",
+      "url": "https://github.com/apple/swift-nio/commit/419f57f1364f749af6c63c2882a11879b860a965",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "mozilla-mobile/firefox-ios",
+      "sha": "23a430c08aa1d01aaf1ca031651013ba1780dcdc",
+      "url": "https://github.com/mozilla-mobile/firefox-ios/commit/23a430c08aa1d01aaf1ca031651013ba1780dcdc",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "7719aef8e0437a98ccbb544a0b3ebfee0aa60871",
+      "url": "https://github.com/onevcat/Kingfisher/commit/7719aef8e0437a98ccbb544a0b3ebfee0aa60871",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "iina/iina",
+      "sha": "d5e43008220be754e46dba5a0b492481027ea4bd",
+      "url": "https://github.com/iina/iina/commit/d5e43008220be754e46dba5a0b492481027ea4bd",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "vapor/vapor",
+      "sha": "26a2dce438a7c247bd9e45d0fcc9ddadc5465bf3",
+      "url": "https://github.com/vapor/vapor/commit/26a2dce438a7c247bd9e45d0fcc9ddadc5465bf3",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "vapor/vapor",
+      "sha": "7ad312af19a499f52e74e14a476f26fa32d53de7",
+      "url": "https://github.com/vapor/vapor/commit/7ad312af19a499f52e74e14a476f26fa32d53de7",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "awslabs/swift-aws-lambda-runtime",
+      "sha": "bf2385ae08e3540eda1f0067673c4aadc1b93063",
+      "url": "https://github.com/awslabs/swift-aws-lambda-runtime/commit/bf2385ae08e3540eda1f0067673c4aadc1b93063",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "vapor/vapor",
+      "sha": "ae44ef94175c15f80dfd51bd98cc6550e9f82bb7",
+      "url": "https://github.com/vapor/vapor/commit/ae44ef94175c15f80dfd51bd98cc6550e9f82bb7",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "awslabs/swift-aws-lambda-runtime",
+      "sha": "344d30b401def47ebd7ff6d8fc058738e7ecdd84",
+      "url": "https://github.com/awslabs/swift-aws-lambda-runtime/commit/344d30b401def47ebd7ff6d8fc058738e7ecdd84",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "kean/Nuke",
+      "sha": "47bc90620d18f48e54668c26a34d0d14d554777a",
+      "url": "https://github.com/kean/Nuke/commit/47bc90620d18f48e54668c26a34d0d14d554777a",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "d594e13eefe681def6aa02886487ce13962aa90e",
+      "url": "https://github.com/onevcat/Kingfisher/commit/d594e13eefe681def6aa02886487ce13962aa90e",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "onevcat/Kingfisher",
+      "sha": "9dbf90a5f35b58e2a90385f4576ad603a0825208",
+      "url": "https://github.com/onevcat/Kingfisher/commit/9dbf90a5f35b58e2a90385f4576ad603a0825208",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "vapor/vapor",
+      "sha": "e13d8b7f48577e8bd7f434dafa3b1e8486b531a1",
+      "url": "https://github.com/vapor/vapor/commit/e13d8b7f48577e8bd7f434dafa3b1e8486b531a1",
+      "verified": true
+    },
+    {
+      "kind": "commit",
+      "repository": "kean/Nuke",
+      "sha": "be75e5ff30d50ed6b7ce3fff6839d9b490678d20",
+      "url": "https://github.com/kean/Nuke/commit/be75e5ff30d50ed6b7ce3fff6839d9b490678d20",
+      "verified": true
+    }
+  ]
+}

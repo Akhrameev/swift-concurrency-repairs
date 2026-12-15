@@ -1,0 +1,22 @@
+--- a/Sources/Networking/ImageDownloader.swift
++++ b/Sources/Networking/ImageDownloader.swift
+@@ -168,19 +168,15 @@
+     func setTask(_ task: DownloadTask?) {
+         guard let task else { return }
+ 
+-        lock.lock()
+         self.task = task
+         let shouldCancel = isCancelled
+-        lock.unlock()
+ 
+         if shouldCancel { task.cancel() }
+     }
+ 
+     func cancel() {
+-        lock.lock()
+         isCancelled = true
+         let task = task
+-        lock.unlock()
+ 
+         task?.cancel()
+     }

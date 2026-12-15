@@ -1,0 +1,182 @@
+{
+  "status": "executed by Claude Code at Pavel Akhrameev's direction inside a tart VM (guest user admin) using rerun.sh; one run per label; not a hand-run by a human",
+  "vm": {
+    "image": "ghcr.io/cirruslabs/macos-tahoe-xcode:27.2",
+    "image_digest": "sha256:f8315a2f627daf64ab2c4e11d29a4d267953902a16151ee28fcdd7185927c317",
+    "tart": "2.42.0",
+    "guest_os": "macOS 26.6.2 (25G83)",
+    "toolchain": "Xcode 27.2 (27B52), Apple Swift 6.4.2",
+    "working_vm": "clone of the image, shared folder mounted for sources and logs only"
+  },
+  "redaction": "guest paths -> /RESEARCH_ROOT, /SHARED, /HOME; raw and sanitized SHA-256 both recorded",
+  "runs": [
+    {
+      "label": "nuke-faulty",
+      "log": {
+        "raw_sha256": "e03b666ec6e580dc1853c84213e5b8f1250112632ad533efaaeac0f942876e45",
+        "sanitized_sha256": "d8d996353cdb6fe4bda342d288b6e2e3b253b3c3a36f12b65f37790a929b57b7"
+      },
+      "json": {
+        "raw_sha256": "4bb95621ba5a50b38557bb78ffe77d17f236b4ec4705e57b3a826feb205ddd9c",
+        "sanitized_sha256": "d1da5eeafec482e566ee712f9ee5a33412c048ea9541a3159e28e153ee656cb3"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "be75e5ff30d50ed6b7ce3fff6839d9b490678d20",
+      "exit_code": 1,
+      "elapsed_seconds": 59.012,
+      "started_utc": "2026-12-13T04:36:22.344138+00:00",
+      "issues": 40,
+      "summary": "Test run with 2 tests in 1 suite failed after 0.126 seconds with 40 issues."
+    },
+    {
+      "label": "nuke-fixed",
+      "log": {
+        "raw_sha256": "2b9a4d80280cda7883006277effd0d635e7e659676e8b1f9d58a01d40050a1ec",
+        "sanitized_sha256": "6778a5c228e9a560c6a4727c2bde49f19bc6098904e0738d14892631ccc21d23"
+      },
+      "json": {
+        "raw_sha256": "75a0f933ab9fd52311933b5bcbf8d5a8d84b872b40d31e60b99e8787b17efef6",
+        "sanitized_sha256": "5b6818c77a74baaae229b0a94deeb1e66e81fb57004bf94ece796cbd392ea3d4"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "47bc90620d18f48e54668c26a34d0d14d554777a",
+      "exit_code": 0,
+      "elapsed_seconds": 32.711,
+      "started_utc": "2026-12-13T04:37:24.173748+00:00",
+      "issues": 0,
+      "summary": "Test run with 2 tests in 1 suite passed after 0.089 seconds."
+    },
+    {
+      "label": "kingfisher-faulty-default",
+      "log": {
+        "raw_sha256": "6b2a5a0d4574f6b68497b416371af16bcd62aba57ff8cf63edd90d04ece9cf3b",
+        "sanitized_sha256": "1875ea87af92b22961073645e294d592e4f6c3292ae927a73fbc764c4a85e8ad"
+      },
+      "json": {
+        "raw_sha256": "b3e77e988605df9d38c67c65c3a78c50a78b7a64272037a56a2a48c0437732e5",
+        "sanitized_sha256": "a6a413621ab74274a7eb0e76d39d1f0daa96ccd74bfa5a54188471a4c47c80e6"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "fcf02a9ab324e2a346aa5f82480d60e1c6a04448",
+      "exit_code": 1,
+      "elapsed_seconds": 45.124,
+      "started_utc": "2026-12-13T04:37:57.897975+00:00",
+      "issues": 100,
+      "summary": "Test run with 3 tests in 1 suite failed after 0.021 seconds with 100 issues."
+    },
+    {
+      "label": "kingfisher-faulty-complete",
+      "log": {
+        "raw_sha256": "df055dcd94b57065f561adc08c9c9873558ff9d946764f9da8806d6fc18fb7a0",
+        "sanitized_sha256": "328670c3586128e5645076e2b7e46901c399ec109e8748b03e3f8b2940717646"
+      },
+      "json": {
+        "raw_sha256": "8fccedc4e2e65a937f175d992ac3b48e06576fc4e0aadacfdce629f05281463b",
+        "sanitized_sha256": "593f642608765876a84f2d8ce894f05e47c037b3d7e243960f00957c5d7bc84d"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "fcf02a9ab324e2a346aa5f82480d60e1c6a04448",
+      "exit_code": 1,
+      "elapsed_seconds": 34.053,
+      "started_utc": "2026-12-13T04:38:44.126662+00:00",
+      "issues": 100,
+      "summary": "Test run with 3 tests in 1 suite failed after 0.018 seconds with 100 issues."
+    },
+    {
+      "label": "kingfisher-fixed-default",
+      "log": {
+        "raw_sha256": "7df841858ab708147df4bacc2ee527add9a861ef4039857c684c3cbe0d613332",
+        "sanitized_sha256": "7cc39d1444a7119d098c19cc0ec9b23f717a9e3c15b8ef710f5c1eb414ab1aab"
+      },
+      "json": {
+        "raw_sha256": "3eb581cf7dc23db9465f1cd420484ef3beeee6dd91316163435947793052c1dd",
+        "sanitized_sha256": "7f7c5446445443a37bfe4b8c215a97b1332fa5cc01e2f508a92b2052409d37f6"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "77173fa007500c701392d8376a5fa43a4aee9990",
+      "exit_code": 0,
+      "elapsed_seconds": 39.609,
+      "started_utc": "2026-12-13T04:39:19.260940+00:00",
+      "issues": 0,
+      "summary": "Test run with 3 tests in 1 suite passed after 0.006 seconds."
+    },
+    {
+      "label": "kingfisher-fixed-complete",
+      "log": {
+        "raw_sha256": "d076226b2984b4ee8f4f0f0806d432e7640b9079d40f4292ef7d2110af390962",
+        "sanitized_sha256": "96a1077375fd42b99aafda6d396ea165c5a501305d5f631b5899a5ba48de7ef9"
+      },
+      "json": {
+        "raw_sha256": "70da4105a18046691510752a5b61f0e080c5a2da9c8e9fc2876549c045f5719e",
+        "sanitized_sha256": "970ad20e6fd44413fd295c1305f01123a6307458522f0e0bd26d8dfde916e80f"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "77173fa007500c701392d8376a5fa43a4aee9990",
+      "exit_code": 0,
+      "elapsed_seconds": 45.849,
+      "started_utc": "2026-12-13T04:40:00.934017+00:00",
+      "issues": 0,
+      "summary": "Test run with 3 tests in 1 suite passed after 0.003 seconds."
+    },
+    {
+      "label": "nio-faulty",
+      "log": {
+        "raw_sha256": "5df028f9b30b1d444a6d8092222e15b1350bfdb8ac687abd913b3ab50ac6673e",
+        "sanitized_sha256": "814070d1ae6cc56f8e70f447b268db86737934bc4af84e6f94f3ba557b6b9ef2"
+      },
+      "json": {
+        "raw_sha256": "3de7f628d9afd8691764927f513c5454221336aac6b8ee1425f3021db515d2ac",
+        "sanitized_sha256": "a33b511d81be61ed3ff9b76c01ba19d833f8ebd8f8dae36f259ddc9b5a305221"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "5bf841dde54db41048f17a394061753d91fc889a",
+      "exit_code": 0,
+      "elapsed_seconds": 116.652,
+      "started_utc": "2026-12-13T04:40:49.906702+00:00",
+      "issues": 0,
+      "summary": "Executed 2 tests, with 0 failures (0 unexpected) in 0.012 (0.017) seconds"
+    },
+    {
+      "label": "nio-fixed",
+      "log": {
+        "raw_sha256": "3653d13badb1a6ce745cd54878c1fb38665d7b0342356c5a80b6bb9b8fb11997",
+        "sanitized_sha256": "c7021333c4190c6b937b63cc07409c595c696dee687e17f26e529c68d6a2995f"
+      },
+      "json": {
+        "raw_sha256": "56a0de4984bc45f778a3d7d3127278ebd0ff16408cf4a8fe550617790cfdd9c8",
+        "sanitized_sha256": "b557af32b10c9d62b34a4bb2d200d9fc9aa302d3f7b0530cf66f54023abbcf10"
+      },
+      "install.txt": {
+        "raw_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+        "sanitized_sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27"
+      },
+      "revision": "d2feeaa3631561117aa5276a5166505fe5dcfab7",
+      "exit_code": 0,
+      "elapsed_seconds": 72.726,
+      "started_utc": "2026-12-13T04:42:49.243822+00:00",
+      "issues": 0,
+      "summary": "Executed 2 tests, with 0 failures (0 unexpected) in 0.007 (0.010) seconds"
+    }
+  ]
+}

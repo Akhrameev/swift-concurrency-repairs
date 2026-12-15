@@ -1,0 +1,141 @@
+{
+  "executed_by": "human: Pavel Akhrameev, in his own terminal (scripts written by Claude Code; no AI process was running the command)",
+  "status": "reviewer rerun of reproduction/tsan-mutation/run.sh; the AI-executed run is kept in ../../results.json",
+  "base": "kingfisher 77173fa007500c701392d8376a5fa43a4aee9990",
+  "command": "reproduction/tsan-mutation/run.sh <kingfisher clone> <new scratch dir> 3",
+  "iterations_per_run": 2000,
+  "environment_file": "logs/environment.txt",
+  "environment_sha256": {
+    "raw_sha256": "9df04892a1507db745e3e16ea164f289f6e8709a13e4aadab68e000786bdf1df",
+    "sanitized_sha256": "9df04892a1507db745e3e16ea164f289f6e8709a13e4aadab68e000786bdf1df"
+  },
+  "redaction": "scratch root -> /RESEARCH_ROOT, source clones -> /RESEARCH_ROOT/src-*, home -> /HOME; raw and sanitized SHA-256 both recorded",
+  "runs": [
+    {
+      "variant": "baseline",
+      "run": "run1",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "23",
+      "copy_sha256": "5b39be42eeb5d376b454e8a6799d17b553f4cbb45375cd73023f7883969d22b9",
+      "log": {
+        "raw_sha256": "14105018e740e96d48ad21d82f96249d0c42a3726c10f4576a3fc26cb8a5f531",
+        "sanitized_sha256": "e72e0d40c01cf7fd8fcded3995d789838478573f1233cba27407da2cd0c6b1d0"
+      }
+    },
+    {
+      "variant": "baseline",
+      "run": "run2",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "18",
+      "copy_sha256": "5b39be42eeb5d376b454e8a6799d17b553f4cbb45375cd73023f7883969d22b9",
+      "log": {
+        "raw_sha256": "160e876f7f31a157836bbdcfb1236b5ebc6f3d1a290da7f47191f731b47bd321",
+        "sanitized_sha256": "1faf459019222c85d8bc66022b1d54cb5ca1a8f18324838bc058b8c434611235"
+      }
+    },
+    {
+      "variant": "baseline",
+      "run": "run3",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "11",
+      "copy_sha256": "5b39be42eeb5d376b454e8a6799d17b553f4cbb45375cd73023f7883969d22b9",
+      "log": {
+        "raw_sha256": "842f9bd5a572ade2b3a13e58cc9e3597bc2a706c908aef9a2645b89422d6c194",
+        "sanitized_sha256": "0888d8e7910da7e4f5493eaf339a37ecdb0d31027070424c154b07ce398d06f1"
+      }
+    },
+    {
+      "variant": "lock-removed",
+      "run": "run1",
+      "exit": "1",
+      "tsan_reports": "4",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "27",
+      "copy_sha256": "13e6bf8e67bfc698c789e995953533a679c545d10052e5ae6acd253de5ee024a",
+      "log": {
+        "raw_sha256": "593ce394ae5ce377544309a4eb9936e7b61c1e6380357638005bdf547b8ae4fb",
+        "sanitized_sha256": "ac484dab9f6b60fef85053e59d2c00467b21ab64f2521913a0dfca40387c71c9"
+      }
+    },
+    {
+      "variant": "lock-removed",
+      "run": "run2",
+      "exit": "1",
+      "tsan_reports": "4",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "9",
+      "copy_sha256": "13e6bf8e67bfc698c789e995953533a679c545d10052e5ae6acd253de5ee024a",
+      "log": {
+        "raw_sha256": "22fb1538b6606844ea4633f3408bc0728cca283c15b70957eff85afb09968e4b",
+        "sanitized_sha256": "9fd772876a57756c020dfcf74e3fd40e33a94db49ad6e45241965cf66f9adabe"
+      }
+    },
+    {
+      "variant": "lock-removed",
+      "run": "run3",
+      "exit": "1",
+      "tsan_reports": "2",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "9",
+      "copy_sha256": "13e6bf8e67bfc698c789e995953533a679c545d10052e5ae6acd253de5ee024a",
+      "log": {
+        "raw_sha256": "1a027045b2c8b07f19d0c4dce260d7053f8a17d84ced1ace988415a073e6fda0",
+        "sanitized_sha256": "771240034b3224d93177d67c01bb10a9dadf667166e9263a940ba1dfbe15239b"
+      }
+    },
+    {
+      "variant": "latch-removed",
+      "run": "run1",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "1997/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "25",
+      "copy_sha256": "0d79cf732abc0bf5becba99a939729d922febfc5a29c382af73f58642cc73211",
+      "log": {
+        "raw_sha256": "43dce3943af2b6bc3d3a7ae146b6283b4cbd90d0c790703410a94fef4be1bbe7",
+        "sanitized_sha256": "23b9a4d7f259e716dc9d98067d9797bf0defe363b808171d3d25681570ff89ae"
+      }
+    },
+    {
+      "variant": "latch-removed",
+      "run": "run2",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "1998/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "9",
+      "copy_sha256": "0d79cf732abc0bf5becba99a939729d922febfc5a29c382af73f58642cc73211",
+      "log": {
+        "raw_sha256": "46882b86849de3b5e0d84c5875e27f7b42c7c28d466bf9cdb66ad46492198095",
+        "sanitized_sha256": "e538aadce23010cb5b57e34a984bed31ca47c47b2035deb3e760aa81997c0719"
+      }
+    },
+    {
+      "variant": "latch-removed",
+      "run": "run3",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "1999/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "8",
+      "copy_sha256": "0d79cf732abc0bf5becba99a939729d922febfc5a29c382af73f58642cc73211",
+      "log": {
+        "raw_sha256": "c7e2807cfc9a3b32750f8d2198f3926e0cf95af559b6f4ae4cebab46b080bb72",
+        "sanitized_sha256": "63aab4b5f888f9f623c4573ee3b04b0acfddae8b1016cb9ff72574fc20242af2"
+      }
+    }
+  ]
+}

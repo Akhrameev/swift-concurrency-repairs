@@ -1,0 +1,17 @@
+warning: 'baseline': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/baseline/Sources/Info.plist
+Building for debugging...
+[1 / 4]
+Build complete! (9,76 secs)
+Test Suite 'Selected tests' started at 2026-12-13 18:46:59.356.
+Test Suite 'ResearchRepro.xctest' started at 2026-12-13 18:46:59.358.
+Test Suite 'DefectPath' started at 2026-12-13 18:46:59.358.
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' started.
+Test Case '-[ResearchRepro.DefectPath testConcurrentCancelAndAttach]' passed (0.034 seconds).
+Test Suite 'DefectPath' passed at 2026-12-13 18:46:59.393.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.034 (0.035) seconds
+Test Suite 'ResearchRepro.xctest' passed at 2026-12-13 18:46:59.393.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.034 (0.035) seconds
+Test Suite 'Selected tests' passed at 2026-12-13 18:46:59.393.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.034 (0.037) seconds
+REPLAY-DEFECT lostCancellations=0/2000

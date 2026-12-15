@@ -1,13 +1,18 @@
 cff-version: 1.2.0
-message: "Please cite the technical report when using these exploratory artifacts."
+message: "Please cite this report using the metadata below. v1.0 citation remains available at tag v1.0.0."
 title: "What Swift Concurrency Repairs Actually Guarantee"
 authors:
   - family-names: "Azish"
     given-names: "Ehsan"
-version: 1.0.0
-date-released: 2026-11-06
+  - family-names: "Akhrameev"
+    given-names: "Pavel"
+    alias: "Akhrameev"
+    affiliation: "Independent developer"
+    orcid: "https://orcid.org/0009-0008-2327-3323"
+version: "1.1"
 type: report
-doi: 10.5281/zenodo.24005436
-url: https://zenodo.org/records/24005436
 license: CC-BY-4.0
 repository-code: https://github.com/EhsanAzish80/swift-concurrency-repairs
+url: https://github.com/EhsanAzish80/swift-concurrency-repairs/tree/v1.1
+date-released: 2026-12-15
+# A v1.1 DOI will be added after archival publication.

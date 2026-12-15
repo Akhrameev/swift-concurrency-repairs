@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-12-12",
+  "method": "GitHub connector GET; commit/PR existence, separate from test execution",
+  "checks": [
+    {
+      "url": "https://github.com/kean/Nuke/commit/08e6441bb1a79393508760b6e683d12688c27132",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/onevcat/Kingfisher/commit/b9ab44839a00e22366b1a60de42e97d059961cd2",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/kean/Nuke/commit/2197bea6147a317c7719be439c194783fa45d822",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/onevcat/Kingfisher/commit/b9b2f12289da817b1548de921a38ad43a33b8973",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/onevcat/Kingfisher/commit/fcf02a9ab324e2a346aa5f82480d60e1c6a04448",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/embrace-io/embrace-apple-sdk/issues/904",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/apple/swift-nio/commit/d2feeaa3631561117aa5276a5166505fe5dcfab7",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/onevcat/Kingfisher/commit/77173fa007500c701392d8376a5fa43a4aee9990",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/apple/swift-nio/commit/5bf841dde54db41048f17a394061753d91fc889a",
+      "verified": true
+    },
+    {
+      "url": "https://github.com/embrace-io/embrace-apple-sdk/pull/905",
+      "verified": true
+    }
+  ]
+}

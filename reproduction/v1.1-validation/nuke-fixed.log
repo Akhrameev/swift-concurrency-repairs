@@ -1,0 +1,182 @@
+warning: 'nuke': found 71 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/nuke/Tests/Host/AppDelegate.swift
+    /RESEARCH_ROOT/nuke/Tests/Info.plist
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewExtensionsProgressiveDecodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewExtensionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewIntegrationTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/ImageViewLoadingOptionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeExtensionsTests/NukeExtensionsTestsHelpers.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/DataCachePeformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/FetchImagePerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageCachePerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImagePipelinePerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageProcessingPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageRequestPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/ImageViewPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/LazyImageViewPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/Measure.swift
+    /RESEARCH_ROOT/nuke/Tests/NukePerformanceTests/MiscPerformanceTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/DataCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/DataLoaderTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/DataPublisherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageCacheKeyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageContainerTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageDecoderRegistryTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageDecoderTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageDecodersEmptyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageEncoderTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageEncodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineErrorTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/DeprecatedTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/DocumentationTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineAsyncAwaitTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineCoalescingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineConfigurationTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineDataCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineDecodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineFormatsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineImageCacheTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineLoadDataTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelinePreviewPolicyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineProcessorTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineProgressiveDecodingTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelinePublisherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineResumableDataTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineTaskDelegateTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineTaskLifetimeTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePrefetcherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessingOptionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/AnonymousTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/CircleTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/CompositionTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/CoreImageFilterTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/DecompressionTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/GaussianBlurTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/ImageDownsampleTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/ImageProcessorsProtocolExtensionsTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/ResizeTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageProcessorsTests/RoundedCornersTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePublisherTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageRequestTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ImageResponseTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/LinkedListTest.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/RateLimiterTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/ResumableDataTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/TaskQueueTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeTests/TaskTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeThreadSafetyTests/ThreadSafetyTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeUITests/FetchImageTests.swift
+    /RESEARCH_ROOT/nuke/Tests/NukeUITests/LazyImageViewTests.swift
+Building for debugging...
+[Provisioning 9 / 11]
+[Planning 1 / 299]
+[Planning deferred tasks]
+[20 / 137] NukeVideo-product
+[63 / 137] Nuke_CommitValidation
+[73 / 137] Nuke_CommitValidation
+[74 / 137] Nuke_CommitValidation
+[76 / 137] Nuke_CommitValidation
+[77 / 137] Nuke_CommitValidation
+[78 / 137] Nuke_CommitValidation
+[81 / 137] Nuke_CommitValidation
+[82 / 137]
+[85 / 137]
+[86 / 138] Nuke
+[90 / 225]
+[97 / 225]
+[99 / 225]
+[103 / 225]
+[107 / 225]
+[110 / 225]
+[111 / 225]
+[115 / 225]
+[116 / 225]
+[118 / 225]
+[119 / 225]
+[121 / 225]
+[127 / 225]
+[129 / 225]
+[132 / 225]
+[133 / 225]
+[138 / 225]
+[144 / 225]
+[148 / 225]
+[149 / 225]
+[154 / 225]
+[157 / 225]
+[159 / 225]
+[160 / 225]
+[161 / 225]
+[162 / 225]
+[167 / 225] Nuke
+[170 / 225] Nuke
+[172 / 225] Nuke
+[173 / 225] Nuke
+[175 / 225] Nuke
+[177 / 225] Nuke
+[178 / 225] NukeVideo
+[178 / 225] NukeExtensions
+[179 / 225] NukeVideo
+[180 / 226] Nuke
+[182 / 226]
+[183 / 227]
+[184 / 228]
+[186 / 232] NukeVideo
+[187 / 235] NukeExtensions
+[200 / 235] NukeVideo
+[201 / 235] NukeVideo
+[202 / 235] NukeVideo-product
+[204 / 242]
+[204 / 242] NukeExtensions
+[205 / 242] NukeExtensions-product
+[206 / 242] NukeExtensions-product
+[210 / 242] NukeUI
+[211 / 242] NukeUI
+[212 / 242] NukeUI
+[213 / 242] NukeUI
+[217 / 242] NukeUI
+[219 / 242] NukeUI
+[220 / 242]
+[222 / 242] NukeUI
+[222 / 242] NukeVideo
+[227 / 242]
+[231 / 243]
+[232 / 243]
+[232 / 243] CommitValidation-product
+[233 / 256]
+[234 / 256]
+[239 / 256] CommitValidation-product
+[241 / 256] CommitValidation-product
+error: SwiftCompile normal arm64 /RESEARCH_ROOT/nuke/Tests/Helpers/NukeExtensions.swift failed with a nonzero exit code. Command line:     cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile NukeExtensions.swift
+/RESEARCH_ROOT/nuke/Tests/Helpers/NukeExtensions.swift:8:32: error: 'retroactive' attribute does not apply; 'Error' is declared in the same package
+  6 | import Nuke
+  7 | 
+  8 | extension ImagePipeline.Error: @retroactive Equatable {
+    |                                `- error: 'retroactive' attribute does not apply; 'Error' is declared in the same package
+  9 |     public static func == (lhs: ImagePipeline.Error, rhs: ImagePipeline.Error) -> Bool {
+ 10 |         switch (lhs, rhs) {
+
+/RESEARCH_ROOT/nuke/Tests/Helpers/NukeExtensions.swift:29:28: error: 'retroactive' attribute does not apply; 'Event' is declared in the same package
+ 27 | }
+ 28 | 
+ 29 | extension ImageTask.Event: @retroactive Equatable {
+    |                            `- error: 'retroactive' attribute does not apply; 'Event' is declared in the same package
+ 30 |     public static func == (lhs: ImageTask.Event, rhs: ImageTask.Event) -> Bool {
+ 31 |         switch (lhs, rhs) {
+
+/RESEARCH_ROOT/nuke/Tests/Helpers/NukeExtensions.swift:44:26: error: 'retroactive' attribute does not apply; 'ImageResponse' is declared in the same package
+ 42 | }
+ 43 | 
+ 44 | extension ImageResponse: @retroactive Equatable {
+    |                          `- error: 'retroactive' attribute does not apply; 'ImageResponse' is declared in the same package
+ 45 |     public static func == (lhs: ImageResponse, rhs: ImageResponse) -> Bool {
+ 46 |         return lhs.image === rhs.image
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/DerivedSources/resource_bundle_accessor.swift /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/DerivedSources/test_entry_point.swift /RESEARCH_ROOT/nuke/Tests/Helpers/Helpers.swift /RESEARCH_ROOT/nuke/Tests/Helpers/MockURLProtocol.swift -primary-file /RESEARCH_ROOT/nuke/Tests/Helpers/NukeExtensions.swift -primary-file /RESEARCH_ROOT/nuke/Tests/Helpers/TestExpectation.swift /RESEARCH_ROOT/nuke/Tests/Helpers/TestHelpers.swift /RESEARCH_ROOT/nuke/Tests/Mocks/ImagePipelineObserver.swift /RESEARCH_ROOT/nuke/Tests/Mocks/MockDataCache.swift /RESEARCH_ROOT/nuke/Tests/Mocks/MockDataLoader.swift /RESEARCH_ROOT/nuke/Tests/Mocks/MockImageCache.swift /RESEARCH_ROOT/nuke/Tests/Mocks/MockImageDecoder.swift /RESEARCH_ROOT/nuke/Tests/Mocks/MockImageEncoder.swift /RESEARCH_ROOT/nuke/Tests/Mocks/MockImageProcessor.swift /RESEARCH_ROOT/nuke/Tests/Mocks/MockProgressiveDataLoader.swift /RESEARCH_ROOT/nuke/Tests/NukeTests/ImagePipelineTests/ImagePipelineDelegateTests.swift -emit-dependencies-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/NukeExtensions.d -emit-const-values-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/NukeExtensions.swiftconstvalues -emit-reference-dependencies-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/NukeExtensions.swiftdeps -serialize-diagnostics-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/NukeExtensions.dia -emit-dependencies-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/TestExpectation.d -emit-const-values-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/TestExpectation.swiftconstvalues -emit-reference-dependencies-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/TestExpectation.swiftdeps -serialize-diagnostics-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/TestExpectation.dia -target arm64-apple-macos14.0 -module-can-import-version Testing 2403 0 -module-can-import-version XCTest 25435 0 -disable-cross-import-overlay-search -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/AppKit.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreGraphics.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreImage.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreTransferable.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/Foundation.swiftoverlay -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing/libTestingMacros.dylib\#\#TestingMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/CommitValidation-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -I /RESEARCH_ROOT/build-nuke/out/Products/Debug -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/build-nuke/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/build-nuke/out/Products/Debug -F /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 6 -Onone -D SWIFT_PACKAGE -D DEBUG -D SWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -D Xcode -serialize-debugging-options -enable-experimental-feature DebugDescriptionMacro -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/build-nuke/out/ModuleCache.noindex/Session.modulevalidation -disable-sandbox -Xcc -working-directory -Xcc /RESEARCH_ROOT -enable-anonymous-context-mangled-names -file-compilation-dir /RESEARCH_ROOT -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/build-nuke/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b5a7ff82d74745d5ef33555b35c4238456.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/RESEARCH_ROOT/build-nuke/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name CommitValidation -package-name nuke -const-gather-protocols-file /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/CommitValidation_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.2 -target-sdk-version 27.2 -target-sdk-name macosx27.2 -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/NukeExtensions.o -o /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/TestExpectation.o -debug-module-path /RESEARCH_ROOT/build-nuke/out/Intermediates.noindex/Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/CommitValidation.swiftmodule -index-unit-output-path /Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/NukeExtensions.o -index-unit-output-path /Nuke.build/Debug/CommitValidation-p.build/Objects-normal/arm64/TestExpectation.o -index-store-path /RESEARCH_ROOT/build-nuke/out -index-system-modules
+[242 / 256] CommitValidation-product
+error: Build failed
+error: fatalError

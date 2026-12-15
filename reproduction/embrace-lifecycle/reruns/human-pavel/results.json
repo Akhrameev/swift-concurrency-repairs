@@ -1,0 +1,216 @@
+{
+  "executed_by": "human: Pavel Akhrameev, in his own terminal (probes and script written by Claude Code; no AI process was running the command)",
+  "status": "reviewer rerun of reproduction/embrace-lifecycle/run.sh; one run per cell; counts vary between runs, compare direction only; the AI-executed run is kept in ../../results.json",
+  "command": "reproduction/embrace-lifecycle/run.sh <embrace-apple-sdk clone> <new scratch dir>",
+  "iterations": {
+    "e632 concurrent": 3000,
+    "e450 each probe": 300
+  },
+  "environment": "logs/environment.txt",
+  "redaction": "scratch root -> /RESEARCH_ROOT, source clone -> /RESEARCH_ROOT/src-embrace-apple-sdk, home -> /HOME; raw and sanitized SHA-256 recorded",
+  "results": {
+    "e632": {
+      "faulty": {
+        "pr_test_5_runs": [
+          "failed",
+          "failed",
+          "failed",
+          "failed",
+          "failed"
+        ],
+        "concurrent": {
+          "iterations": 3000,
+          "single": 588,
+          "double": 2412,
+          "lost": 0
+        },
+        "concurrent_tsan": {
+          "iterations": 3000,
+          "single": 615,
+          "double": 2385,
+          "lost": 0,
+          "tsan_reports": 0
+        }
+      },
+      "fixed": {
+        "pr_test_5_runs": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "concurrent": {
+          "iterations": 3000,
+          "single": 3000,
+          "double": 0,
+          "lost": 0
+        },
+        "concurrent_tsan": {
+          "iterations": 3000,
+          "single": 3000,
+          "double": 0,
+          "lost": 0,
+          "tsan_reports": 0
+        }
+      }
+    },
+    "e450": {
+      "parent": {
+        "revision_prefix": "8774f64d",
+        "A": {
+          "doubleUploads": 0
+        },
+        "B": {
+          "resurrected": 0
+        },
+        "C": {
+          "doubleUploads": 0
+        }
+      },
+      "repair450": {
+        "revision_prefix": "c46178f8",
+        "A": {
+          "doubleUploads": 212
+        },
+        "B": {
+          "resurrected": 125
+        },
+        "C": {
+          "doubleUploads": 172
+        }
+      },
+      "main-at-probe": {
+        "revision_prefix": "40f9fc02faa954a519c94ee8231508aaf7718b94",
+        "A": {
+          "doubleUploads": 18
+        },
+        "B": {
+          "resurrected": 29
+        },
+        "C": {
+          "doubleUploads": 219
+        },
+        "D": {
+          "iterationsWithOpenPart": 300
+        }
+      },
+      "pr905-base": {
+        "revision_prefix": "5d03206cd2e0533bfec3f73d470fce61fd78f429",
+        "A": {
+          "doubleUploads": 39
+        },
+        "B": {
+          "resurrected": 196
+        },
+        "C": {
+          "doubleUploads": 222
+        },
+        "D": {
+          "iterationsWithOpenPart": 287
+        }
+      },
+      "pr905-head": {
+        "revision_prefix": "db260368339208a0dc57d28d5e24412043f2d2f2",
+        "A": {
+          "doubleUploads": 0
+        },
+        "B": {
+          "resurrected": 0
+        },
+        "C": {
+          "doubleUploads": 0
+        },
+        "D": {
+          "iterationsWithOpenPart": 0
+        }
+      }
+    }
+  },
+  "logs": {
+    "e450-main-at-probe.log": {
+      "raw_sha256": "68fa57962fbcd7f0cd16042d3bee6627f4feeed1984e7b613ee3a09e2a669bd6",
+      "sanitized_sha256": "8421c66d84371bf4f1097b6e9e3ac8c63d9d28d360f50153ee4252716a85ec2b"
+    },
+    "e450-parent.log": {
+      "raw_sha256": "65087d902a73ac0e72344ad161f97394ecb2946234d20b47f359d2df2f63aab9",
+      "sanitized_sha256": "38a0089cef55ed27b944c69f5393a61521a1b473fd81c2fc27d6c98816c4b1c5"
+    },
+    "e450-pr905-base.log": {
+      "raw_sha256": "25fcbb8c9d7e406990b6a100b55955ec8610aee7b4b223bb31afec045889380d",
+      "sanitized_sha256": "0fc11e5debd87f0c59ec93c26df59cc3a005496014e7220eeba994482b864154"
+    },
+    "e450-pr905-head.log": {
+      "raw_sha256": "624b58ca418ff3dfc16eb2b8d7b6b9b11648aa79ee3da58666b59ffe9a89a6c7",
+      "sanitized_sha256": "2915f06e04d0a8dd02a8eb2c1df171ccc4261be12797c95d82b61d0b29f5215c"
+    },
+    "e450-repair450.log": {
+      "raw_sha256": "ea039a6f3a238ebd80199a79c635e36b53600c0fbd5525952fd2b877be821218",
+      "sanitized_sha256": "2061e0b40e758a300f154ca584c13e50fb41e24d8d92ebd7cce11147522b07eb"
+    },
+    "e632-faulty-concurrent-tsan.log": {
+      "raw_sha256": "89c8fb55f349d6c6f32f82e401756c67a459586c70f4521c412be73a9a1ac2ae",
+      "sanitized_sha256": "58fb6086cb2da9315589980b198e4b0c3c528c9718d530bd08722d63abc079ed"
+    },
+    "e632-faulty-concurrent.log": {
+      "raw_sha256": "70b7748ba75c2b268179e16cd189e2bcdcccfa00fdcc53814f6644a395c2e179",
+      "sanitized_sha256": "abe1ce28d283c1d59a06f0bee882e0e8751a0d7f58b39089d11a2c3961df5855"
+    },
+    "e632-faulty-pr-test-1.log": {
+      "raw_sha256": "757626a8663fbe25bf9679d7a18bce600b42d692caaff2f1eeff83befbcd6d08",
+      "sanitized_sha256": "e99d94c9218542802f32609355a106dff58962f68d43c04aa7ff3ebddeef4bbe"
+    },
+    "e632-faulty-pr-test-2.log": {
+      "raw_sha256": "a041fc23a808dbf7873d8cad37dfa5289bcbadee05098fccd0b99605ed79415e",
+      "sanitized_sha256": "9bfc5bea6cfe968c551483a9fd76629c95ceaca8fb74d9bd458790d11b9e0798"
+    },
+    "e632-faulty-pr-test-3.log": {
+      "raw_sha256": "cde1598843d1c2cb20cebb80464ccb97992e476071c5eeb6724184738e95286c",
+      "sanitized_sha256": "6ade2afc27f3b4a489186452fbf55aa44da289875869c02f2f357cb8e2a96d19"
+    },
+    "e632-faulty-pr-test-4.log": {
+      "raw_sha256": "c27fe3cfa5b95dcdab8871181010f1def460492b96b03474cbf957fa20971007",
+      "sanitized_sha256": "477e1495f4296a74960b393bdfacd1fe6070b6f753a88f8462fdb6c11ba65ebc"
+    },
+    "e632-faulty-pr-test-5.log": {
+      "raw_sha256": "a4437d31f321cb24df4b86c53ecaba38b34879baced867c1685fa4b5e5df0c96",
+      "sanitized_sha256": "b53cc21cd19f037d390adecbfe45c6bd04b598ee1a0a6e41a25ade016691a3fc"
+    },
+    "e632-fixed-concurrent-tsan.log": {
+      "raw_sha256": "2409c41707495a058e7ea4f403db8b6bebdc517480c923470e51654b012b3a50",
+      "sanitized_sha256": "196cd4db438bea267e6cf07699891367f6304b78615d96933d36d300488ddfdc"
+    },
+    "e632-fixed-concurrent.log": {
+      "raw_sha256": "c5f1f9b7e628ec6d34eeb2e41a359402542d450d0b6a5e24d637128212247948",
+      "sanitized_sha256": "c5f1f9b7e628ec6d34eeb2e41a359402542d450d0b6a5e24d637128212247948"
+    },
+    "e632-fixed-pr-test-1.log": {
+      "raw_sha256": "17df68376fa480444e4167261170077af6a53d18d9afcf8614485ead27d40b4a",
+      "sanitized_sha256": "5db0b374fe8f40cceea8d49726b9debf6df86dce0359a95497cd040830204b90"
+    },
+    "e632-fixed-pr-test-2.log": {
+      "raw_sha256": "c41d7c9e15097063a03a1ffe2aff19c27028d12e551aac2a2c634d4e9487d8e3",
+      "sanitized_sha256": "c41d7c9e15097063a03a1ffe2aff19c27028d12e551aac2a2c634d4e9487d8e3"
+    },
+    "e632-fixed-pr-test-3.log": {
+      "raw_sha256": "245fa06e295188dd87a267d628efe600c73db2f81d553c6d928509273e96cc5f",
+      "sanitized_sha256": "245fa06e295188dd87a267d628efe600c73db2f81d553c6d928509273e96cc5f"
+    },
+    "e632-fixed-pr-test-4.log": {
+      "raw_sha256": "827424392f4852534309f4ac59277efd2306d91b44146055082cb24e6a435288",
+      "sanitized_sha256": "827424392f4852534309f4ac59277efd2306d91b44146055082cb24e6a435288"
+    },
+    "e632-fixed-pr-test-5.log": {
+      "raw_sha256": "8439d0567cde3946019999f27db645822707f634b55fd573e553ebddf62f840b",
+      "sanitized_sha256": "8439d0567cde3946019999f27db645822707f634b55fd573e553ebddf62f840b"
+    },
+    "environment.txt": {
+      "raw_sha256": "8ce5176b98442d8c80121c1efab3038dcecfcc502c948dee9a919b58c0d503ae",
+      "sanitized_sha256": "8ce5176b98442d8c80121c1efab3038dcecfcc502c948dee9a919b58c0d503ae"
+    },
+    "summary.txt": {
+      "raw_sha256": "206b5c289ad716b9f3d978f4ac33401e6a4847a0f7ee850baa1c1c1676a9eda5",
+      "sanitized_sha256": "206b5c289ad716b9f3d978f4ac33401e6a4847a0f7ee850baa1c1c1676a9eda5"
+    }
+  }
+}

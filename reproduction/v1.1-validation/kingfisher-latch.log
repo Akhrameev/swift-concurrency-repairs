@@ -1,0 +1,111 @@
+warning: 'kingfisher': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/kingfisher/Sources/Info.plist
+Building for debugging...
+[Pre-planning 1 / 124]
+[Planning deferred tasks]
+[15 / 67] ResearchRepro-product
+[20 / 67] ResearchRepro-product
+[36 / 67] Kingfisher_Kingfisher
+[37 / 67] Kingfisher_Kingfisher
+[39 / 67] Kingfisher_Kingfisher
+[40 / 67] Kingfisher_Kingfisher
+[43 / 68] Kingfisher
+[47 / 166]
+[52 / 166]
+[54 / 166]
+[57 / 166]
+[61 / 166]
+[65 / 166]
+[67 / 166]
+[69 / 166]
+[74 / 166]
+[75 / 166]
+[76 / 166]
+[77 / 166]
+[78 / 166]
+[81 / 166]
+[86 / 166]
+[87 / 166]
+[89 / 166]
+[92 / 166]
+[93 / 166]
+[97 / 166]
+[102 / 166]
+[106 / 166]
+[110 / 166]
+[113 / 166]
+[117 / 166]
+[120 / 166]
+[122 / 166]
+[123 / 166]
+[124 / 166]
+[127 / 166]
+[129 / 166]
+[130 / 166]
+[135 / 166] Kingfisher
+/RESEARCH_ROOT/kingfisher/Sources/Image/Image.swift:348:57: warning: 'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead. [#DeprecatedDeclaration]
+346 |         let info: [String: Any] = [
+347 |             kCGImageSourceShouldCache as String: true,
+348 |             kCGImageSourceTypeIdentifierHint as String: kUTTypeGIF
+    |                                                         `- warning: 'kUTTypeGIF' was deprecated in macOS 12.0: Use UTTypeGIF or UTType.gif (swift) instead. [#DeprecatedDeclaration]
+349 |         ]
+350 |         #endif
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[138 / 166] Kingfisher
+[140 / 166] Kingfisher
+[141 / 166] Kingfisher
+[142 / 166] Kingfisher
+[144 / 166] Kingfisher
+[145 / 166] ResearchRepro-product
+[146 / 166] ResearchRepro-product
+[147 / 166]
+/RESEARCH_ROOT/kingfisher/Sources/General/ImageSource/AVAssetImageDataProvider.swift:146:79: warning: 'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead. [#DeprecatedDeclaration]
+144 |         }
+145 | #else
+146 |         guard let destination = CGImageDestinationCreateWithData(mutableData, kUTTypeJPEG, 1, nil) else {
+    |                                                                               `- warning: 'kUTTypeJPEG' was deprecated in macOS 12.0: Use UTTypeJPEG or UTType.jpeg (swift) instead. [#DeprecatedDeclaration]
+147 |             return nil
+148 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[149 / 166]
+[149 / 166] Kingfisher
+/RESEARCH_ROOT/kingfisher/Sources/General/KingfisherManager.swift:875:53: warning: 'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope [#ImplicitStrongCapture]
+ 859 |                 forcedExtension: options.forcedExtension,
+ 860 |                 callbackQueue: .untouch
+ 861 |             ) { originalImageCacheType in
+     |               |- note: 'self' implicitly strongly captured here
+     |               `- note: add 'self' as a capture list item to silence
+ 862 |                 let canAcceptDiskCache = !options.fromMemoryCacheOrRefresh
+ 863 |                 let canUseOriginalImageCache =
+     :
+ 873 |                         context: context,
+ 874 |                         options: options,
+ 875 |                         fallbackToDownload: { [weak self] in
+     |                                                     |- warning: 'weak' ownership of capture 'self' differs from implicitly-captured strong reference in outer scope [#ImplicitStrongCapture]
+     |                                                     `- note: explicitly assign the capture list item to silence
+ 876 |                             guard let self else { return }
+ 877 |                             _ = self.loadAndCacheImage(
+
+[#ImplicitStrongCapture]: <https://docs.swift.org/compiler/documentation/diagnostics/implicit-strong-capture>
+[151 / 166] Kingfisher
+[153 / 166] ResearchRepro-product
+[155 / 167] Kingfisher-product
+[155 / 167] ResearchRepro-product
+[156 / 167] ResearchRepro-product
+[157 / 171]
+[160 / 171] ResearchRepro-product
+error: SwiftCompile normal arm64 /RESEARCH_ROOT/kingfisher/ResearchRepro/ResearchRepro.swift failed with a nonzero exit code. Command line:     cd /RESEARCH_ROOT
+    builtin-SwiftPerFileCompile ResearchRepro.swift
+/RESEARCH_ROOT/kingfisher/ResearchRepro/ResearchRepro.swift:18:16: error: actor-isolated instance method 'setTask' cannot be called from outside of the actor
+16 |         await bridge.setTask(task)
+17 |         #else
+18 |         bridge.setTask(task)
+   |                `- error: actor-isolated instance method 'setTask' cannot be called from outside of the actor
+19 |         #endif
+20 |     }
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources/test_entry_point.swift -primary-file /RESEARCH_ROOT/kingfisher/ResearchRepro/ResearchRepro.swift -emit-dependencies-path /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.d -emit-const-values-path /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftconstvalues -emit-reference-dependencies-path /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftdeps -serialize-diagnostics-path /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.dia -target arm64-apple-macos14.0 -module-can-import-version Testing 2403 0 -module-can-import-version XCTest 25435 0 -disable-cross-import-overlay-search -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/AppKit.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreGraphics.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreImage.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/CoreTransferable.swiftoverlay -swift-module-cross-import Testing /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/Testing.framework/Modules/Testing.swiftcrossimport/Foundation.swiftoverlay -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing/libTestingMacros.dylib\#\#TestingMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -I /RESEARCH_ROOT/build-kingfisher/out/Products/Debug -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib -F /RESEARCH_ROOT/build-kingfisher/out/Products/Debug/PackageFrameworks -F /RESEARCH_ROOT/build-kingfisher/out/Products/Debug -F /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks -module-cache-path /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/SwiftExplicitPrecompiledModules -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 5 -Onone -D SWIFT_PACKAGE -D DEBUG -D Xcode -serialize-debugging-options -enable-experimental-feature DebugDescriptionMacro -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /RESEARCH_ROOT/build-kingfisher/out/ModuleCache.noindex/Session.modulevalidation -disable-sandbox -Xcc -working-directory -Xcc /RESEARCH_ROOT -enable-anonymous-context-mangled-names -file-compilation-dir /RESEARCH_ROOT -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /RESEARCH_ROOT/build-kingfisher/out/SDKStatCaches.noindex/macosx27.2-26B118-d56355c2f463f349a93388c94f7bc0b5a7ff82d74745d5ef33555b35c4238456.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -I/RESEARCH_ROOT/build-kingfisher/out/Products/Debug/include -Xcc -I/RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources-normal/arm64 -Xcc -I/RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources/arm64 -Xcc -I/RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name ResearchRepro -package-name kingfisher -const-gather-protocols-file /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-macos27.2 -target-sdk-version 27.2 -target-sdk-name macosx27.2 -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -parse-as-library -o /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.o -debug-module-path /RESEARCH_ROOT/build-kingfisher/out/Intermediates.noindex/Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.swiftmodule -index-unit-output-path /Kingfisher.build/Debug/ResearchRepro-p.build/Objects-normal/arm64/ResearchRepro.o -index-store-path /RESEARCH_ROOT/build-kingfisher/out -index-system-modules
+error: Build failed
+error: fatalError

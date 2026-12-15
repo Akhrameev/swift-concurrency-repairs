@@ -1,0 +1,23 @@
+{
+  "command": [
+    "swift",
+    "test",
+    "--disable-sandbox",
+    "--package-path",
+    "/RESEARCH_ROOT/nio",
+    "--cache-path",
+    "/RESEARCH_ROOT/cache",
+    "--filter",
+    "ResearchRepro",
+    "--jobs",
+    "4",
+    "-v",
+    "--sanitize=thread"
+  ],
+  "started_utc": "2026-12-13T04:59:19.983731+00:00",
+  "production_revision": "5bf841dde54db41048f17a394061753d91fc889a",
+  "timed_out": false,
+  "exit_code": 0,
+  "elapsed_seconds": 80.538,
+  "ended_utc": "2026-12-13T05:00:40.521919+00:00"
+}

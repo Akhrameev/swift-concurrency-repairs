@@ -1,0 +1,8 @@
+nuke-faulty-tsan rev=be75e5ff meta_exit=1 issues=40 􀢄  Test run with 2 tests in 1 suite failed after 0.174 seconds with 40 issues. tsan_reports=0 tsan_symbols_in_test_binary=20
+nuke-fixed-tsan rev=47bc9062 meta_exit=0 issues=0 􁁛  Test run with 2 tests in 1 suite passed after 0.177 seconds. tsan_reports=0 tsan_symbols_in_test_binary=20
+kingfisher-faulty-default-tsan rev=fcf02a9a meta_exit=1 issues=100 􀢄  Test run with 3 tests in 1 suite failed after 0.016 seconds with 100 issues. tsan_reports=0 tsan_symbols_in_test_binary=20
+kingfisher-faulty-complete-tsan rev=fcf02a9a meta_exit=1 issues=100 􀢄  Test run with 3 tests in 1 suite failed after 0.015 seconds with 100 issues. tsan_reports=0 tsan_symbols_in_test_binary=20
+kingfisher-fixed-default-tsan rev=77173fa0 meta_exit=0 issues=0 􁁛  Test run with 3 tests in 1 suite passed after 0.006 seconds. tsan_reports=0 tsan_symbols_in_test_binary=20
+kingfisher-fixed-complete-tsan rev=77173fa0 meta_exit=0 issues=0 􁁛  Test run with 3 tests in 1 suite passed after 0.006 seconds. tsan_reports=0 tsan_symbols_in_test_binary=20
+nio-faulty-tsan rev=5bf841dd meta_exit=0 issues=0  tsan_reports=0 tsan_symbols_in_test_binary=63
+nio-fixed-tsan rev=d2feeaa3 meta_exit=0 issues=0  tsan_reports=0 tsan_symbols_in_test_binary=63

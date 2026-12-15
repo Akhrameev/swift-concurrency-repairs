@@ -1,0 +1,10 @@
+date_utc=2026-12-14T01:46:22Z
+arch=arm64
+ProductName:  macOS
+ProductVersion:  26.6.2
+BuildVersion:  25G83
+swift-driver version: 1.168.6 Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+Target: arm64-apple-macosx26.0
+Xcode 27.2
+Build version 27B52
+kingfisher_base=77173fa007500c701392d8376a5fa43a4aee9990

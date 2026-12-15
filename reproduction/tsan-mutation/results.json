@@ -1,0 +1,140 @@
+{
+  "status": "executed by Claude Code at Pavel Akhrameev's direction on his machine; verified by a hand rerun of the same script by the reviewer in his own terminal (reruns/human-pavel/), which matched on every outcome",
+  "base": "kingfisher 77173fa007500c701392d8376a5fa43a4aee9990",
+  "component": "CancellationDownloadTask in Sources/Networking/ImageDownloader.swift",
+  "command": "reproduction/tsan-mutation/run.sh <kingfisher clone> <scratch> 3 (swift test --disable-sandbox --scratch-path --cache-path --sanitize=thread --filter DefectPath)",
+  "iterations_per_run": 2000,
+  "invariant": "underlying task is cancelled after cancel() and setTask() both return",
+  "runs": [
+    {
+      "variant": "baseline",
+      "run": "run1",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "22",
+      "copy_sha256": "5b39be42eeb5d376b454e8a6799d17b553f4cbb45375cd73023f7883969d22b9"
+    },
+    {
+      "variant": "baseline",
+      "run": "run2",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "13",
+      "copy_sha256": "5b39be42eeb5d376b454e8a6799d17b553f4cbb45375cd73023f7883969d22b9"
+    },
+    {
+      "variant": "baseline",
+      "run": "run3",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "8",
+      "copy_sha256": "5b39be42eeb5d376b454e8a6799d17b553f4cbb45375cd73023f7883969d22b9"
+    },
+    {
+      "variant": "lock-removed",
+      "run": "run1",
+      "exit": "1",
+      "tsan_reports": "2",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "23",
+      "copy_sha256": "13e6bf8e67bfc698c789e995953533a679c545d10052e5ae6acd253de5ee024a"
+    },
+    {
+      "variant": "lock-removed",
+      "run": "run2",
+      "exit": "1",
+      "tsan_reports": "2",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "7",
+      "copy_sha256": "13e6bf8e67bfc698c789e995953533a679c545d10052e5ae6acd253de5ee024a"
+    },
+    {
+      "variant": "lock-removed",
+      "run": "run3",
+      "exit": "1",
+      "tsan_reports": "2",
+      "lostCancellations": "0/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "7",
+      "copy_sha256": "13e6bf8e67bfc698c789e995953533a679c545d10052e5ae6acd253de5ee024a"
+    },
+    {
+      "variant": "latch-removed",
+      "run": "run1",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "2000/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "22",
+      "copy_sha256": "0d79cf732abc0bf5becba99a939729d922febfc5a29c382af73f58642cc73211"
+    },
+    {
+      "variant": "latch-removed",
+      "run": "run2",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "1999/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "8",
+      "copy_sha256": "0d79cf732abc0bf5becba99a939729d922febfc5a29c382af73f58642cc73211"
+    },
+    {
+      "variant": "latch-removed",
+      "run": "run3",
+      "exit": "0",
+      "tsan_reports": "0",
+      "lostCancellations": "1999/2000",
+      "tsan_symbols_in_test_binary": "20",
+      "seconds": "9",
+      "copy_sha256": "0d79cf732abc0bf5becba99a939729d922febfc5a29c382af73f58642cc73211"
+    }
+  ],
+  "logs": {
+    "baseline-1.log": {
+      "raw_sha256": "142fe3dbbcbb07c8acbf2e658c728fb0d2335fa9edcd394aa2854af6328c6050",
+      "sanitized_sha256": "555cbd4a0bd773c6bb260ce89d6fdf28745383ac31c39efbee1230cf5333bcf4"
+    },
+    "baseline-2.log": {
+      "raw_sha256": "eadf112b918e2386d41608b62c79652253503d0f97841d06cb0efcbbff742ac7",
+      "sanitized_sha256": "3fb96a60fa32fac3bfcea58c59399e4addd89f3aa935d83ba2c89ebd47c0162e"
+    },
+    "baseline-3.log": {
+      "raw_sha256": "34c20a56e8a477bcf2d6cf6a2dcb48a3ce8143ca2a3d1f29f6ecf360d56bf965",
+      "sanitized_sha256": "8561196e1b1ad342805ab8e83d02ee0986293377dad9c7e84ef5b61f3ae8a1bf"
+    },
+    "latch-removed-1.log": {
+      "raw_sha256": "29077d108c453e05a2cb00143ec23d4f463a89817ff987913b93c6d3cdb0d3ce",
+      "sanitized_sha256": "b327af3769c9ac250c35b4cc4bd77f3bf142e56b71a9b3b3d57054d0a6f247b6"
+    },
+    "latch-removed-2.log": {
+      "raw_sha256": "e7e5651d3462892898620b743a0d06f18cd8efc4b641027a62f89fb7fb1ec8ba",
+      "sanitized_sha256": "55cf2bb8c86f6adcbea36a2a783b0821293245c2007f59067bebd90697ee3d86"
+    },
+    "latch-removed-3.log": {
+      "raw_sha256": "9f442e62d4187cac2608514749b33b7d6fa8bfb49810483a8c264f1b3472be00",
+      "sanitized_sha256": "51bb596e0435a44e1676b4d0e19b727088a9aefa3c59d0206996a2fb55572e3d"
+    },
+    "lock-removed-1.log": {
+      "raw_sha256": "24bc401ac15f90528b6b008e04830f5d4a483329c5dc7451d02a03a2a19eec26",
+      "sanitized_sha256": "0abd946077539637b50a5d87d55c0c4d4b5674a580405996e8ab943357c097eb"
+    },
+    "lock-removed-2.log": {
+      "raw_sha256": "0c722056e789799bee61fae519215b82f993f9512d2c6c7af712da15561f64cc",
+      "sanitized_sha256": "28d0353ddd1f1c36132ca4428c417b297fa994b951fa611614e13e7830f45671"
+    },
+    "lock-removed-3.log": {
+      "raw_sha256": "701437a1c0989e402572f01b24d185cb109265e1f120d15f9304e918b2a69a3b",
+      "sanitized_sha256": "3332a066bd81192424c259bb909b103e52734f5ab7287eeb9411f683913e404e"
+    }
+  },
+  "redaction": "scratch root -> /RESEARCH_ROOT, home path -> /HOME; raw and sanitized hashes differ and are both recorded",
+  "timestamps": "run start date in logs/environment.txt; per-run seconds in runs[]"
+}

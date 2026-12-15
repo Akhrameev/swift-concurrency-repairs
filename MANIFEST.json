@@ -1,13 +1,43 @@
 [
   {
+    "file": ".gitattributes",
+    "sha256": "547f59603028195ff9f8a87d04c4651551e8bd0d68f075257dfd549cd846b25b",
+    "bytes": 13
+  },
+  {
+    "file": ".github/CODEOWNERS",
+    "sha256": "7db0c4b673371c5b627700d0a8101e59fca49655f45d55cf1e39eed35d76139f",
+    "bytes": 27
+  },
+  {
+    "file": ".gitignore",
+    "sha256": "6d391d0ee4e3451482230e5929a64f7855d9479242f8d8302c931a596cabb822",
+    "bytes": 36
+  },
+  {
+    "file": "CHANGELOG.md",
+    "sha256": "eecb2d62b9b77e716210c8922e170bc4f59fd76e121ba223528a22285053a4c6",
+    "bytes": 3012
+  },
+  {
     "file": "CITATION.cff",
-    "sha256": "f8a8260dc7c38ecd724b6ad89e76ecdb81f0667b72a7bd33036f1f7846e39f47",
-    "bytes": 440
+    "sha256": "091cce23b17c18ba29d4924decebc8834b08ad149cb87082bfa68f741b0fcde6",
+    "bytes": 692
+  },
+  {
+    "file": "CONTRIBUTING.md",
+    "sha256": "1d5fe38ed7e751fa79d094488bac1ea8edb3145a7ed0ae041edc7475e7d8367b",
+    "bytes": 3479
+  },
+  {
+    "file": "Docs/v1.1-artifact-integration.md",
+    "sha256": "a07379fadb428e5d3ea03d2a577c5f35caadf0d337505451ae4ba00c5e642d87",
+    "bytes": 7020
   },
   {
     "file": "LICENSE",
-    "sha256": "f02f9944962ba7fc9ea68f65ce0bf6e8f749ee755981eeede4c7015f284c5311",
-    "bytes": 1384
+    "sha256": "b2e625912e4928882bcc07111489008812ad2b60eff9ececd2767604da9390bf",
+    "bytes": 1657
   },
   {
     "file": "LICENSES/CC-BY-4.0.txt",
@@ -20,9 +50,29 @@
     "bytes": 1068
   },
   {
+    "file": "MAINTAINERS.md",
+    "sha256": "e19d96af515dbc5d3fcb11d07aa1af794829f10db43b3cf197a4c181b1dc2825",
+    "bytes": 703
+  },
+  {
     "file": "README.md",
-    "sha256": "2eebac0498646944c156d230b69280ff44a70ce2125452546c83686199e5ce00",
-    "bytes": 5131
+    "sha256": "917d1ac499158816dff34240a858351fa88dc568c523600bff568ccbdb05e071",
+    "bytes": 7646
+  },
+  {
+    "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
+    "sha256": "e90d9f201407832766939c5cea3d9e4daf0dc57632880273752f651d10b41a67",
+    "bytes": 11348
+  },
+  {
+    "file": "THIRD_PARTY_LICENSES/embrace-NOTICE.md",
+    "sha256": "820bd5fa043aa14e6d843052a96c7e8bc527d915f09bba1dae655d56c4111cac",
+    "bytes": 36128
+  },
+  {
+    "file": "THIRD_PARTY_LICENSES/embrace-attribution.md",
+    "sha256": "3ac8617a453bb754ea138ae8c1376db3e1b88fe38f6a453fd1945be37487c4ec",
+    "bytes": 2083
   },
   {
     "file": "THIRD_PARTY_LICENSES/kingfisher-LICENSE",
@@ -46,13 +96,33 @@
   },
   {
     "file": "data/case-ledger.json",
-    "sha256": "9b94a347fa544f63585aaaf652e6e33b32d1790245bb1c4e0b9425d933ee575f",
-    "bytes": 20608
+    "sha256": "65da3247f50c42901e9424fd834122b9a0ecd30884fead988e3369dd3aac6b5f",
+    "bytes": 20733
+  },
+  {
+    "file": "data/contributor-artifact-audit.json",
+    "sha256": "e2dd61912f2aa6762daf41eee54439a8fb40bd19ddbbd4c6b62c588a69e4e169",
+    "bytes": 48219
+  },
+  {
+    "file": "data/contributor-source-verification.json",
+    "sha256": "b010510c619fc3fe940f767008a02956dfd0209ea3eae85babd7fab73ae56786",
+    "bytes": 1905
   },
   {
     "file": "data/detection-triage.json",
-    "sha256": "0c4baa05a32fd57ebb1fb8d1854a7c9cafeeb0eb112a08e4d2be70441122b268",
-    "bytes": 49012
+    "sha256": "8bac6555367cac3754aa79cb1d20dcca3b041e8584d4fdc053d6a45318abd2e1",
+    "bytes": 52049
+  },
+  {
+    "file": "data/external-link-verification.json",
+    "sha256": "d744644d637a88aed532bd9b3dad2b04857535c55ff3f9597405f94bfb6771cb",
+    "bytes": 2300
+  },
+  {
+    "file": "data/illustrative-cases.json",
+    "sha256": "be1310a2f612e48905e6aed66658a96838150035ae0ed9713a7a18affc7378fd",
+    "bytes": 4835
   },
   {
     "file": "data/reproduction-summary.json",
@@ -60,29 +130,294 @@
     "bytes": 5251
   },
   {
+    "file": "data/supplemental-source-verification.json",
+    "sha256": "ea2f5bf42be79368c2e40d14a32ea1bd1e6b7404f5ab6e29cc8060c558f600cd",
+    "bytes": 1438
+  },
+  {
+    "file": "data/upstream-verification.json",
+    "sha256": "cf2034550993a6e33ac0dbaf8604a561a65b991c6872948be85b9b3ed022754a",
+    "bytes": 19237
+  },
+  {
     "file": "publication.json",
-    "sha256": "5749af2e744381d5c7f4aad41d657bc105eed9b08550b14f95491bed2fade893",
-    "bytes": 839
+    "sha256": "b264420565aa95ca87f925c0656e733c7e65cecbf8dd6229a914e2b171d12793",
+    "bytes": 1758
+  },
+  {
+    "file": "report/export_markdown.py",
+    "sha256": "3e4bb219ca6d739daecdefdf528f0fd3cdeab1ebac070d081a5f3861c0aa6918",
+    "bytes": 2041
   },
   {
     "file": "report/render_report.py",
-    "sha256": "1dfd5017c8173c6a596ff176e28c1dbf538018d59d5d2946cb8e32836bd5bde0",
-    "bytes": 4340
+    "sha256": "ac83b0f658e886795827332832e7d3609d62d3c57e644b5a03b01d78237317f9",
+    "bytes": 4534
   },
   {
     "file": "report/report-content.json",
-    "sha256": "1a9439ba78a22449a6e921fbfd2ec2487ace8ddc008424158bdd6fd629c840a4",
-    "bytes": 54201
+    "sha256": "fd5bac371dab75678e9de91e4e1dde7aba08e7630de314ecec6df61be89f3ff1",
+    "bytes": 79626
   },
   {
     "file": "report/report.md",
-    "sha256": "4774de6b5ff8b992478686270b3a39936106ef8e9fcdf79e07e8c48ecdcb4b00",
-    "bytes": 35214
+    "sha256": "44e70c2cf5565ab003aad1258741bb885fc77c71950a97801fe35855661d266f",
+    "bytes": 51636
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
     "sha256": "a302822eb3fcf2144022b6a03c299b52217e8def35d5d8d6c6e0368835a2585a",
     "bytes": 122219
+  },
+  {
+    "file": "report/swift-concurrency-repairs-v1.1.pdf",
+    "sha256": "83219b1fe20ae1bd513cd0b6379cb83ca5cc7d3425c8143551c7b840ce34164a",
+    "bytes": 142056
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/README.md",
+    "sha256": "09c4871f0159121b3c5d2df68e6ad629f91e59fd05e56f45ec10934da2d07f7f",
+    "bytes": 5506
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/embrace-450/SessionControllerSnapshotRaceTests.swift",
+    "sha256": "5ebab56e43c249ddd5e6a2a9341c4d85d69d2e24c9b472906533e2935db74835",
+    "bytes": 5705
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/embrace-632/EmbraceUploadOperationConcurrencyTests.swift",
+    "sha256": "481f4ca0ad38661a4d78623b7609024448d422bc92c0385276d8707ea0d725ca",
+    "bytes": 5478
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e450-main-at-probe.log",
+    "sha256": "13db0da33cf43fb40e42e16447faa2fc36885fd7240804a74c2592f359430764",
+    "bytes": 33909
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e450-parent.log",
+    "sha256": "00564ee0435850621101235945978fed114d24bc233313573e527f683b67ee9d",
+    "bytes": 20945
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e450-pr905-base.log",
+    "sha256": "411599b971152ec597348a2d5dcc8fd3e1f6f623a784598cc0b13496eb18cb17",
+    "bytes": 30203
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e450-pr905-head.log",
+    "sha256": "ced30efde1ff311c1d702d1e91edc6521309dc59114d4df1cc6a9b2de09bb043",
+    "bytes": 34923
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e450-repair450.log",
+    "sha256": "34463dada358c7af11d0c2396fb9a4d5acc01ffb0de19fcb4c91d090ff37ee37",
+    "bytes": 23153
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-faulty-concurrent-tsan.log",
+    "sha256": "8da932f55c0fccd4ee51b6904706296a151a52a61e15e266809e0deb55712642",
+    "bytes": 22711
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-faulty-concurrent.log",
+    "sha256": "12d1ba604bc702d41b29888e3c4a4d7784ee3765663b1af71cca93d190d575a6",
+    "bytes": 7728
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-faulty-pr-test-1.log",
+    "sha256": "4e539f221104b0fa318054846e172e1310b76ccc7dbd1674590796f9780196aa",
+    "bytes": 22795
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-faulty-pr-test-2.log",
+    "sha256": "1aaad8b8df8eff69c13e628e895755bb27125d66cb4aa0b82dce0578e70231c3",
+    "bytes": 7452
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-faulty-pr-test-3.log",
+    "sha256": "16636e3ebfdb394ab59a6a125575af963d879365a8a2da732113ba6a4a92329d",
+    "bytes": 7295
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-faulty-pr-test-4.log",
+    "sha256": "a3b853dda2b5956a495361f41846448bb29bc9a4e84462d880e0c46a21a53162",
+    "bytes": 7296
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-faulty-pr-test-5.log",
+    "sha256": "cf15b413416f389bb0004ac9a6656d7dab5212f148a8e5fee14a0e2625caea78",
+    "bytes": 7258
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-fixed-concurrent-tsan.log",
+    "sha256": "e4b1908b04e42532fc4d10841a63a89cf03fcb302ef84b58e4ebceb75bd0770a",
+    "bytes": 22579
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-fixed-concurrent.log",
+    "sha256": "a6244226ce02d053b862e700a1edb9e4508dc74d9184c5284bfd358836f6d0dd",
+    "bytes": 7088
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-fixed-pr-test-1.log",
+    "sha256": "f31c714c41148b7b08340066635a8058ebc823eec92198a949b7a2ae82cf7680",
+    "bytes": 23308
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-fixed-pr-test-2.log",
+    "sha256": "8aa06b6a77869ee527e9457221d8207fa401440dd9b20e78959be324ff25c056",
+    "bytes": 7026
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-fixed-pr-test-3.log",
+    "sha256": "35bfe6653d0b73f5a2e635feb2e3c90fea8ad72e005c115ea4b974992982f742",
+    "bytes": 6863
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-fixed-pr-test-4.log",
+    "sha256": "56601a74008929561e89f71cf5c544657e0f280798abb28368475be10fcbcfd9",
+    "bytes": 6885
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/e632-fixed-pr-test-5.log",
+    "sha256": "bf80114b9724b60cd636ec239c0999ca97131673fe8ef9e59ed656f083053950",
+    "bytes": 6878
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/environment.txt",
+    "sha256": "a874573aaab5f0669fa8e47c257602c36e864f029fd46a7380d8703c94e4249d",
+    "bytes": 263
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/logs/summary.txt",
+    "sha256": "bd610f1d670f5c2b0da570ebe97c8ce9a32cb1e1d6e23fba8243ffe2130d6924",
+    "bytes": 2170
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/README.md",
+    "sha256": "a22a770068a29de44023d68533ee78f0c2a94e62a4eab9c089f7843265b58145",
+    "bytes": 1957
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e450-main-at-probe.log",
+    "sha256": "8421c66d84371bf4f1097b6e9e3ac8c63d9d28d360f50153ee4252716a85ec2b",
+    "bytes": 35558
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e450-parent.log",
+    "sha256": "38a0089cef55ed27b944c69f5393a61521a1b473fd81c2fc27d6c98816c4b1c5",
+    "bytes": 24765
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e450-pr905-base.log",
+    "sha256": "0fc11e5debd87f0c59ec93c26df59cc3a005496014e7220eeba994482b864154",
+    "bytes": 29662
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e450-pr905-head.log",
+    "sha256": "2915f06e04d0a8dd02a8eb2c1df171ccc4261be12797c95d82b61d0b29f5215c",
+    "bytes": 30093
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e450-repair450.log",
+    "sha256": "2061e0b40e758a300f154ca584c13e50fb41e24d8d92ebd7cce11147522b07eb",
+    "bytes": 25188
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-faulty-concurrent-tsan.log",
+    "sha256": "58fb6086cb2da9315589980b198e4b0c3c528c9718d530bd08722d63abc079ed",
+    "bytes": 20458
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-faulty-concurrent.log",
+    "sha256": "abe1ce28d283c1d59a06f0bee882e0e8751a0d7f58b39089d11a2c3961df5855",
+    "bytes": 7511
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-faulty-pr-test-1.log",
+    "sha256": "e99d94c9218542802f32609355a106dff58962f68d43c04aa7ff3ebddeef4bbe",
+    "bytes": 20607
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-faulty-pr-test-2.log",
+    "sha256": "9bfc5bea6cfe968c551483a9fd76629c95ceaca8fb74d9bd458790d11b9e0798",
+    "bytes": 7359
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-faulty-pr-test-3.log",
+    "sha256": "6ade2afc27f3b4a489186452fbf55aa44da289875869c02f2f357cb8e2a96d19",
+    "bytes": 7205
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-faulty-pr-test-4.log",
+    "sha256": "477e1495f4296a74960b393bdfacd1fe6070b6f753a88f8462fdb6c11ba65ebc",
+    "bytes": 7212
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-faulty-pr-test-5.log",
+    "sha256": "b53cc21cd19f037d390adecbfe45c6bd04b598ee1a0a6e41a25ade016691a3fc",
+    "bytes": 7256
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-fixed-concurrent-tsan.log",
+    "sha256": "196cd4db438bea267e6cf07699891367f6304b78615d96933d36d300488ddfdc",
+    "bytes": 27375
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-fixed-concurrent.log",
+    "sha256": "c5f1f9b7e628ec6d34eeb2e41a359402542d450d0b6a5e24d637128212247948",
+    "bytes": 7136
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-fixed-pr-test-1.log",
+    "sha256": "5db0b374fe8f40cceea8d49726b9debf6df86dce0359a95497cd040830204b90",
+    "bytes": 25063
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-fixed-pr-test-2.log",
+    "sha256": "c41d7c9e15097063a03a1ffe2aff19c27028d12e551aac2a2c634d4e9487d8e3",
+    "bytes": 7225
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-fixed-pr-test-3.log",
+    "sha256": "245fa06e295188dd87a267d628efe600c73db2f81d553c6d928509273e96cc5f",
+    "bytes": 6993
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-fixed-pr-test-4.log",
+    "sha256": "827424392f4852534309f4ac59277efd2306d91b44146055082cb24e6a435288",
+    "bytes": 6996
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/e632-fixed-pr-test-5.log",
+    "sha256": "8439d0567cde3946019999f27db645822707f634b55fd573e553ebddf62f840b",
+    "bytes": 7014
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/environment.txt",
+    "sha256": "8ce5176b98442d8c80121c1efab3038dcecfcc502c948dee9a919b58c0d503ae",
+    "bytes": 263
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/logs/summary.txt",
+    "sha256": "206b5c289ad716b9f3d978f4ac33401e6a4847a0f7ee850baa1c1c1676a9eda5",
+    "bytes": 2168
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/reruns/human-pavel/results.json",
+    "sha256": "bbd51375b5fc63c8b46847f23f843bd97603379e9a5275a10c0829c3db324a06",
+    "bytes": 7820
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/results.json",
+    "sha256": "d9e5f6d35174cce73f9bb68d0b831b3dcd8e7bf1d139d3c2b57dafb62b0da3fc",
+    "bytes": 6899
+  },
+  {
+    "file": "reproduction/embrace-lifecycle/run.sh",
+    "sha256": "1e5f2c241b531e8b960586d20e43d38796b5c2a7dbf065892c278c859f82027d",
+    "bytes": 3881
   },
   {
     "file": "reproduction/fixtures/kingfisher-original-Package.swift",
@@ -193,5 +528,875 @@
     "file": "reproduction/run_test.py",
     "sha256": "d2a33dc80d717c93733db6bca8fb441e750eb25daa0b907df0d987daf48371a0",
     "bytes": 1207
+  },
+  {
+    "file": "reproduction/second-author-rerun/README.md",
+    "sha256": "827da3a8c9bfe5435071e5f3f91b03e8557fc9032eb173edf19c48dbd8111f86",
+    "bytes": 5350
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/environment.txt",
+    "sha256": "e679564e5906292c40bca9fb8b10385552e7014e8e39acea2835cb1ca26c9c4d",
+    "bytes": 263
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-faulty-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-faulty-complete.json",
+    "sha256": "147b5a06f061cb707ac040279b7ffabd2910c34a6f5744d6f7e27d249ffb29ac",
+    "bytes": 576
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-faulty-complete.log",
+    "sha256": "d61c4505d3a5a62409b7da9aaea1f9d27c3dd2e1999d3d37568903c8d51f7cb5",
+    "bytes": 111400
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-faulty-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-faulty-default.json",
+    "sha256": "c5771bbd4e010093f1a9a752f34a9ea198d9e1dd677ee747c7c4aeeeff998c14",
+    "bytes": 525
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-faulty-default.log",
+    "sha256": "9f7f6dc60a5e66d467632ba6845ce35ce0c42f12cf6069b07764cbd18f780b5d",
+    "bytes": 114901
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-fixed-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-fixed-complete.json",
+    "sha256": "3d0a94d0bb5a9b3162eb4c8bebb547824a5648f7152cf101d8a30ba1e2074b6c",
+    "bytes": 539
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-fixed-complete.log",
+    "sha256": "c1d49fa4a62f2a0f6d51080821602abe83834520a0e4de6a51e83f6579b91150",
+    "bytes": 68589
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-fixed-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-fixed-default.json",
+    "sha256": "6dd86c1495f01071f5c9c98b6eb226133dd22fe06fbabb3da8a66486515b4b76",
+    "bytes": 487
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/kingfisher-fixed-default.log",
+    "sha256": "03d2c7a5ad3283126abcc5d01bd03e8bb90d4dd2d01ae486b926ae2dd771aa61",
+    "bytes": 68321
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nio-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nio-faulty.json",
+    "sha256": "0e09e9cbbccdb2bb078499935bf26121b9429d4e3727939c0260bccbbb482767",
+    "bytes": 480
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nio-faulty.log",
+    "sha256": "e10c64a64c20bcc52714b9ffd0c84b47e231a856e549d0ab951f65d698f6d905",
+    "bytes": 1324411
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nio-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nio-fixed.json",
+    "sha256": "62315e65c4db94c38877aae4ec491d0f7cf768b8d2081e72b0250a3f64e3a990",
+    "bytes": 480
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nio-fixed.log",
+    "sha256": "739e2fb6394198ece85017eceb74d025099dc0a4ad0c3ac637f4a0b769b046c0",
+    "bytes": 1298977
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nuke-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nuke-faulty.json",
+    "sha256": "bf1d1f02609c615f6c022c7ac00fb726129de7718fba85e220d07971444bf309",
+    "bytes": 481
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nuke-faulty.log",
+    "sha256": "87f35c7720ce92ba64a2c774b073d2b4ec5580745bcd7288a94a1bfffc78b975",
+    "bytes": 123374
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nuke-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nuke-fixed.json",
+    "sha256": "58cf1206bc0561d3c79a2576eb353157eaba9193b22e5a9306158f03e179a357",
+    "bytes": 481
+  },
+  {
+    "file": "reproduction/second-author-rerun/logs/nuke-fixed.log",
+    "sha256": "f7812fa25caf6e4d2a91dc4ee193f15e1238fb2387f825c382bc6567ef138968",
+    "bytes": 108821
+  },
+  {
+    "file": "reproduction/second-author-rerun/rerun.sh",
+    "sha256": "08c4ca8bbe13c702e38d0860582555c0faa756120b64b7121d71d43167e47dec",
+    "bytes": 2915
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/README.md",
+    "sha256": "51c79bc5af23b2bcb49b5e2aa5b94f232f5f75ed719ed7aa6e8390c3bc6a8662",
+    "bytes": 1271
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/environment.txt",
+    "sha256": "b38253ed911273f4d56e58917220c991dde1184234d23db86fad7de74512a3e8",
+    "bytes": 263
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-faulty-complete-tsan.json",
+    "sha256": "399634997698878a8b443869a5134cd5468dbd42724681d9b803e33f79a143bf",
+    "bytes": 601
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-faulty-complete-tsan.log",
+    "sha256": "87d031fafebc82196439b71789146aa0dc468638e2d448f32eb05ec3675456c0",
+    "bytes": 112913
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-faulty-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-faulty-default-tsan.json",
+    "sha256": "9dc071e4cff569299f815dedab713008b0d99f09c66d7e44bda76a5299fa7275",
+    "bytes": 550
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-faulty-default-tsan.log",
+    "sha256": "7a5462d0692f2fd6f7cb7fe34b9f89a90da264eac7b56e4bbe437e61fcf6b728",
+    "bytes": 112811
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-faulty-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-fixed-complete-tsan.json",
+    "sha256": "99e2674cf4bf3eefbfab5d0dcfdeca915beaa165183eadad736b74240b3b1a7f",
+    "bytes": 564
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-fixed-complete-tsan.log",
+    "sha256": "276f64dd47e710a29d8cbd1d5a8469ac190df5d9f0da0834865120a919065eb7",
+    "bytes": 70174
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-fixed-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-fixed-default-tsan.json",
+    "sha256": "5b63991488dc4fc1e662a960572051d4106493cef28df6f22a8d769199ee86e4",
+    "bytes": 512
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-fixed-default-tsan.log",
+    "sha256": "8f30828f6d4b8390016b87d3ce688a53663a3f74865a3f0df29a29c2fee18443",
+    "bytes": 69996
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/kingfisher-fixed-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nio-faulty-tsan.json",
+    "sha256": "cebe55b334a0c19f9b00a1ae001ba8de1decbe754922b832203bf3be846d0cdb",
+    "bytes": 505
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nio-faulty-tsan.log",
+    "sha256": "bd1eee8f294514475b9370473101606af1f48946d0546be3a86c2050ef15a3df",
+    "bytes": 1310055
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nio-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nio-fixed-tsan.json",
+    "sha256": "7058c9456c375734e32abc4be85a7a9b32e67f3a11f6632223760420de5beba7",
+    "bytes": 505
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nio-fixed-tsan.log",
+    "sha256": "37dbeec6e7b26faf7ab069336484edaecbcfc14e4c73fc5306da0e4f5807d2a3",
+    "bytes": 1310586
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nio-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nuke-faulty-tsan.json",
+    "sha256": "949ff7c86ef3cc7874a3738fc05b57693d40027a1a3ab31465c98a1b7103bce5",
+    "bytes": 506
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nuke-faulty-tsan.log",
+    "sha256": "9b0ebc15c865ee4a93a180d4c299d084967db15526f67c90ac776ec10ef056de",
+    "bytes": 121921
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nuke-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nuke-fixed-tsan.json",
+    "sha256": "2a4cbcd6151c854ac4cf084d99de46f2445ab360ce350fbae6bbe847fe29934c",
+    "bytes": 506
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nuke-fixed-tsan.log",
+    "sha256": "4283ebbad1789d9c1214677d87fbdfe764504e03bd0321d54ca60da3e818208c",
+    "bytes": 110903
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/nuke-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays-tsan/logs/summary.txt",
+    "sha256": "6474148948a6cf5d0da887ed66ca63f282c7440ffd0e8a37ef809c4dc7c3b707",
+    "bytes": 1284
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/environment.txt",
+    "sha256": "422a2a05c305c6de414f9e39a5c4d576ca087a2b655e09127c1925b9f1b83524",
+    "bytes": 263
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-faulty-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-faulty-complete.json",
+    "sha256": "673cb144788b01e415b1245012e62bc83f6265d07c245c006acb8ea7b832e246",
+    "bytes": 577
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-faulty-complete.log",
+    "sha256": "23fec9fd7dfc574e51e0d5b66a83a79b30a13251ce544bd24723bb436ce2b902",
+    "bytes": 111443
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-faulty-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-faulty-default.json",
+    "sha256": "1aa9320efa5a33bfb5f00f748ea6baa57755681a4f38d6b61bc6e922bb6dd280",
+    "bytes": 525
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-faulty-default.log",
+    "sha256": "335f394f1ba96aae936ee90f5aff81cf88612b4ac8375548283650d7c107c843",
+    "bytes": 114897
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-fixed-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-fixed-complete.json",
+    "sha256": "5d762fbe6b2d463609f8f55433bc5956f9e1ce9bbca3c0c6710e5e38f9f14493",
+    "bytes": 539
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-fixed-complete.log",
+    "sha256": "2e2be12c8c7d10ad031814fa7fcf6983e16de2619a9a28c418bd7db5de49b3a0",
+    "bytes": 68678
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-fixed-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-fixed-default.json",
+    "sha256": "903f754a00bdbbfeafb0ac83c880ed8238cc4d309a7f59621f7957f4621b19f4",
+    "bytes": 487
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/kingfisher-fixed-default.log",
+    "sha256": "23f5498f9072a481118ff461f64e12ae41cfb4d79d1186a681d4af3c0ac039a2",
+    "bytes": 68415
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nio-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nio-faulty.json",
+    "sha256": "614a4fceafd0c0774cbfd18f0000950b0c6cf0c1dad0d54adada21e4e58d37f8",
+    "bytes": 480
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nio-faulty.log",
+    "sha256": "b9dae4457491922e1eaa8483da71ef1d219f79249713afc240060d283a3b344c",
+    "bytes": 1325030
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nio-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nio-fixed.json",
+    "sha256": "b8664d1d4d52a45edcd29ed0bfc66f55f77f3822c56c1681e926a9724d8d8e2c",
+    "bytes": 480
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nio-fixed.log",
+    "sha256": "576dad3637ee4b4bbaab39dffe63e7e619a456b3cd6fad93a8bca857e22e6a66",
+    "bytes": 1299199
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nuke-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nuke-faulty.json",
+    "sha256": "f970e61fd32d97d2dfbfe56d919775d29663a904a08e01f44ed7af5689a9abab",
+    "bytes": 481
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nuke-faulty.log",
+    "sha256": "457243b800732bd9798b5db12a4d6d14463e814d4b055ef8b07079483cb84b6f",
+    "bytes": 123358
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nuke-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nuke-fixed.json",
+    "sha256": "1c896d868da17e5875fed94e5d36e20eca6d779ecd208f882c635879dddc49e0",
+    "bytes": 481
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/nuke-fixed.log",
+    "sha256": "77cf493afa654fa10e88b2ba5adda34158d1cca229b8826e06d4ecf4dc493c83",
+    "bytes": 109044
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/replays/logs/summary.txt",
+    "sha256": "fd8ab60712a8f752f091be893fa3cf17a99d77a3393173365b8d9636c28bb4c9",
+    "bytes": 876
+  },
+  {
+    "file": "reproduction/second-author-rerun/reruns/human-pavel/results.json",
+    "sha256": "ad1651713f052c8187253e3bb9c9cce96d77faa0f327226f2bf7bb22188d4815",
+    "bytes": 17773
+  },
+  {
+    "file": "reproduction/second-author-rerun/results.json",
+    "sha256": "5720021beafa5ba2ed78ba32b121cd239da4e3a46dae0930348cfb30b0f60796",
+    "bytes": 10824
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/environment.txt",
+    "sha256": "ba930a5a720f66ae5574f70ff0dd20c58926e5d97c98441fb7d39f2a4dd03891",
+    "bytes": 263
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-faulty-complete-tsan.json",
+    "sha256": "490eb4444fa9f72aaf05cd932d533bdfe63d7d2006048f25bce0328031060f27",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-faulty-complete-tsan.log",
+    "sha256": "2dfbced135f096f0895c4256eaa4b78acae535e369fba0efe2dd3f5d9c0a21fe",
+    "bytes": 113195
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-faulty-default-tsan.json",
+    "sha256": "bd41289e29608660a74047d9ac30bfc888a5f12f3103bb3099c8640a4daa17c6",
+    "bytes": 550
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-faulty-default-tsan.log",
+    "sha256": "fd32d06ef364c3c80f9c2a78b268be63faf6f4db8ba2fdfe8790efd98b56763d",
+    "bytes": 116718
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-fixed-complete-tsan.json",
+    "sha256": "a048e0d1e0f5cf2f6542c08455cc1e1515dda8c01feeb810aa9f8c4e681cce41",
+    "bytes": 563
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-fixed-complete-tsan.log",
+    "sha256": "8aa26e0891ab398c44447781199dd697f41c8b19db36f55cb5ff0902ab3e6be8",
+    "bytes": 70276
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-fixed-default-tsan.json",
+    "sha256": "709b8459e26616e4df0312058a715bfae41b4716764e9f254afeed9b9d60ffa4",
+    "bytes": 512
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/kingfisher-fixed-default-tsan.log",
+    "sha256": "f6ae9c508379e14579d29bdf25cab16c63cfacbe6ec16bb7b4c6bc72e2a4a4d9",
+    "bytes": 70266
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nio-faulty-tsan.json",
+    "sha256": "abc2c3c1bd10bc821c6d9576ebb67680829c962736d04c6f6cfcc60edede56fc",
+    "bytes": 505
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nio-faulty-tsan.log",
+    "sha256": "5c998ae13373a0120669aab5207be106b95abfb47b772ea8d6f669b467bbf708",
+    "bytes": 1337766
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nio-fixed-tsan.json",
+    "sha256": "175771768dce58a3cc22fe0e1ca42fb4b1048a3b1e9db4aaa08e1dfa6fa06af4",
+    "bytes": 505
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nio-fixed-tsan.log",
+    "sha256": "80c45405bef6c37206ff6d660bcb7b311d1c9a2a42e016055912da03e12b91a3",
+    "bytes": 1312917
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nuke-faulty-tsan.json",
+    "sha256": "9b7330bfb5405d8a0b895024d9c3ec406103638965697df57f13c268c02509ff",
+    "bytes": 506
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nuke-faulty-tsan.log",
+    "sha256": "464749c20f3b5c07a40c2f57d2c17d63d88ace7b56f946634e517d216449d76a",
+    "bytes": 126020
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nuke-fixed-tsan.json",
+    "sha256": "186c854653a6d0cdfbd893d5b917496b583f01f79e831cc0a591482d68c3e6e2",
+    "bytes": 506
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/logs/nuke-fixed-tsan.log",
+    "sha256": "1a66ee41998a6359c1138873ae9bd0f501c237a98e8b878ecea8c4a8d2db42c1",
+    "bytes": 111262
+  },
+  {
+    "file": "reproduction/second-author-rerun/tsan-sequential/results.json",
+    "sha256": "ffa22fc14f4526bc87543d4068353fceb11f4617197aabde8f830c21b0648342",
+    "bytes": 9972
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/environment.txt",
+    "sha256": "33ce28195b1177dae122755a2fc567498abdea8e62f41b0a3b62459d83fb86b6",
+    "bytes": 263
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-faulty-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-faulty-complete.json",
+    "sha256": "593f642608765876a84f2d8ce894f05e47c037b3d7e243960f00957c5d7bc84d",
+    "bytes": 577
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-faulty-complete.log",
+    "sha256": "328670c3586128e5645076e2b7e46901c399ec109e8748b03e3f8b2940717646",
+    "bytes": 110124
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-faulty-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-faulty-default.json",
+    "sha256": "a6a413621ab74274a7eb0e76d39d1f0daa96ccd74bfa5a54188471a4c47c80e6",
+    "bytes": 525
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-faulty-default.log",
+    "sha256": "1875ea87af92b22961073645e294d592e4f6c3292ae927a73fbc764c4a85e8ad",
+    "bytes": 113551
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-fixed-complete.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-fixed-complete.json",
+    "sha256": "970ad20e6fd44413fd295c1305f01123a6307458522f0e0bd26d8dfde916e80f",
+    "bytes": 539
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-fixed-complete.log",
+    "sha256": "96a1077375fd42b99aafda6d396ea165c5a501305d5f631b5899a5ba48de7ef9",
+    "bytes": 68621
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-fixed-default.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-fixed-default.json",
+    "sha256": "7f7c5446445443a37bfe4b8c215a97b1332fa5cc01e2f508a92b2052409d37f6",
+    "bytes": 487
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/kingfisher-fixed-default.log",
+    "sha256": "7cc39d1444a7119d098c19cc0ec9b23f717a9e3c15b8ef710f5c1eb414ab1aab",
+    "bytes": 68316
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nio-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nio-faulty.json",
+    "sha256": "a33b511d81be61ed3ff9b76c01ba19d833f8ebd8f8dae36f259ddc9b5a305221",
+    "bytes": 481
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nio-faulty.log",
+    "sha256": "814070d1ae6cc56f8e70f447b268db86737934bc4af84e6f94f3ba557b6b9ef2",
+    "bytes": 1322497
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nio-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nio-fixed.json",
+    "sha256": "b557af32b10c9d62b34a4bb2d200d9fc9aa302d3f7b0530cf66f54023abbcf10",
+    "bytes": 480
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nio-fixed.log",
+    "sha256": "c7021333c4190c6b937b63cc07409c595c696dee687e17f26e529c68d6a2995f",
+    "bytes": 1296070
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nuke-faulty.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nuke-faulty.json",
+    "sha256": "d1da5eeafec482e566ee712f9ee5a33412c048ea9541a3159e28e153ee656cb3",
+    "bytes": 481
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nuke-faulty.log",
+    "sha256": "d8d996353cdb6fe4bda342d288b6e2e3b253b3c3a36f12b65f37790a929b57b7",
+    "bytes": 122828
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nuke-fixed.install.txt",
+    "sha256": "5dab42f4be237a50a11624157aade4440c81c8c24a8536c2a0d40daf19efcf27",
+    "bytes": 71
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nuke-fixed.json",
+    "sha256": "5b6818c77a74baaae229b0a94deeb1e66e81fb57004bf94ece796cbd392ea3d4",
+    "bytes": 481
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/logs/nuke-fixed.log",
+    "sha256": "6778a5c228e9a560c6a4727c2bde49f19bc6098904e0738d14892631ccc21d23",
+    "bytes": 108648
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/results.json",
+    "sha256": "56e943edd9a4f21af2561d46b3387723673eac12d880d6becf04e450f8f9a518",
+    "bytes": 8413
+  },
+  {
+    "file": "reproduction/second-author-rerun/vm/run-in-vm.sh",
+    "sha256": "f094d2ee78ef2a9dada11905c3a8f34995b8d0aa4933702678ef508710ed37ab",
+    "bytes": 314
+  },
+  {
+    "file": "reproduction/tsan-mutation/README.md",
+    "sha256": "9b168500c768acd9cc226071a2f134aa9adb47dceb6cbbd998f6cf04746faca5",
+    "bytes": 3818
+  },
+  {
+    "file": "reproduction/tsan-mutation/fixture/DefectPath.swift",
+    "sha256": "d9b2c160fbf505baf99acd94f406ff8bd49ffbd646255866d3eab05f2cd172e1",
+    "bytes": 1053
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/baseline-1.log",
+    "sha256": "555cbd4a0bd773c6bb260ce89d6fdf28745383ac31c39efbee1230cf5333bcf4",
+    "bytes": 5598
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/baseline-2.log",
+    "sha256": "3fb96a60fa32fac3bfcea58c59399e4addd89f3aa935d83ba2c89ebd47c0162e",
+    "bytes": 1057
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/baseline-3.log",
+    "sha256": "8561196e1b1ad342805ab8e83d02ee0986293377dad9c7e84ef5b61f3ae8a1bf",
+    "bytes": 1085
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/environment.txt",
+    "sha256": "1b39e263d69584169bf16abc99a7f19aeed4be1d2cddb86b86fd502fcbdc8b54",
+    "bytes": 320
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/latch-removed-1.log",
+    "sha256": "b327af3769c9ac250c35b4cc4bd77f3bf142e56b71a9b3b3d57054d0a6f247b6",
+    "bytes": 5653
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/latch-removed-2.log",
+    "sha256": "55cf2bb8c86f6adcbea36a2a783b0821293245c2007f59067bebd90697ee3d86",
+    "bytes": 1058
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/latch-removed-3.log",
+    "sha256": "51bb596e0435a44e1676b4d0e19b727088a9aefa3c59d0206996a2fb55572e3d",
+    "bytes": 1070
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/lock-removed-1.log",
+    "sha256": "0abd946077539637b50a5d87d55c0c4d4b5674a580405996e8ab943357c097eb",
+    "bytes": 10310
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/lock-removed-2.log",
+    "sha256": "28d0353ddd1f1c36132ca4428c417b297fa994b951fa611614e13e7830f45671",
+    "bytes": 5714
+  },
+  {
+    "file": "reproduction/tsan-mutation/logs/lock-removed-3.log",
+    "sha256": "3332a066bd81192424c259bb909b103e52734f5ab7287eeb9411f683913e404e",
+    "bytes": 5714
+  },
+  {
+    "file": "reproduction/tsan-mutation/patches/latch-removed.patch",
+    "sha256": "ca9920f3b1d9963180c3a4394b71f165b6982ef16e9394a1a326b7f32bdae099",
+    "bytes": 236
+  },
+  {
+    "file": "reproduction/tsan-mutation/patches/lock-removed.patch",
+    "sha256": "28752ce3631b61ff0b1cb6257501c9b5130eb2e5247561f6f9b9afe99a3c3780",
+    "bytes": 516
+  },
+  {
+    "file": "reproduction/tsan-mutation/patches/package-manifest.patch",
+    "sha256": "45c4cb70a8732ee42824263101e043450d165044c1200b2a74c730ecada94505",
+    "bytes": 237
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/README.md",
+    "sha256": "5aeadd1c2577da2e33f206e9faafa08da092a9fe59258845dda924bfa4ca45eb",
+    "bytes": 971
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/baseline-1.log",
+    "sha256": "e72e0d40c01cf7fd8fcded3995d789838478573f1233cba27407da2cd0c6b1d0",
+    "bytes": 5676
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/baseline-2.log",
+    "sha256": "1faf459019222c85d8bc66022b1d54cb5ca1a8f18324838bc058b8c434611235",
+    "bytes": 1057
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/baseline-3.log",
+    "sha256": "0888d8e7910da7e4f5493eaf339a37ecdb0d31027070424c154b07ce398d06f1",
+    "bytes": 1085
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/environment.txt",
+    "sha256": "9df04892a1507db745e3e16ea164f289f6e8709a13e4aadab68e000786bdf1df",
+    "bytes": 320
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/latch-removed-1.log",
+    "sha256": "23b9a4d7f259e716dc9d98067d9797bf0defe363b808171d3d25681570ff89ae",
+    "bytes": 5767
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/latch-removed-2.log",
+    "sha256": "e538aadce23010cb5b57e34a984bed31ca47c47b2035deb3e760aa81997c0719",
+    "bytes": 1070
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/latch-removed-3.log",
+    "sha256": "63aab4b5f888f9f623c4573ee3b04b0acfddae8b1016cb9ff72574fc20242af2",
+    "bytes": 1070
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/lock-removed-1.log",
+    "sha256": "ac484dab9f6b60fef85053e59d2c00467b21ab64f2521913a0dfca40387c71c9",
+    "bytes": 14592
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/lock-removed-2.log",
+    "sha256": "9fd772876a57756c020dfcf74e3fd40e33a94db49ad6e45241965cf66f9adabe",
+    "bytes": 10002
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/logs/lock-removed-3.log",
+    "sha256": "771240034b3224d93177d67c01bb10a9dadf667166e9263a940ba1dfbe15239b",
+    "bytes": 5708
+  },
+  {
+    "file": "reproduction/tsan-mutation/reruns/human-pavel/results.json",
+    "sha256": "636f82d7c50512ee812fb1e776fbffcfe16c38a5be6691e40e3acc34dd229f31",
+    "bytes": 5468
+  },
+  {
+    "file": "reproduction/tsan-mutation/results.json",
+    "sha256": "ee968cc5a14c900fb8e03811c0101a7de5ee4f20e8c72d7f6fb99abd3426bbe0",
+    "bytes": 5577
+  },
+  {
+    "file": "reproduction/tsan-mutation/run.sh",
+    "sha256": "8d1aa5415419029fa3cd1c797fcf8018a8f57750f7ac3981f2204c1664609f67",
+    "bytes": 2388
+  },
+  {
+    "file": "reproduction/v1.1-validation/README.md",
+    "sha256": "f8ca51bbc88a763c0abe70facd050848cf4043568cf97e6e4b2412ee90baa159",
+    "bytes": 3908
+  },
+  {
+    "file": "reproduction/v1.1-validation/kingfisher-actor-fixture.swift",
+    "sha256": "6770c6f0c0502665282770579f82977b4cbd136c84b1bb9070ee6bf55dffb53a",
+    "bytes": 1926
+  },
+  {
+    "file": "reproduction/v1.1-validation/kingfisher-fixed-adapter.patch",
+    "sha256": "a25485bdf6044271ad413b02f93239a0497a335df75843584d9522720ffe1c4c",
+    "bytes": 332
+  },
+  {
+    "file": "reproduction/v1.1-validation/kingfisher-latch-retry.log",
+    "sha256": "ec5dedc230d3d4cb5436a02862d346f6e496d3062ea39cd11fb0a0dedb5fd4cb",
+    "bytes": 1164
+  },
+  {
+    "file": "reproduction/v1.1-validation/kingfisher-latch.log",
+    "sha256": "27d0d06ff7a8205ad897d60979f0717c43ef8fb507957e94d6659f8b64747259",
+    "bytes": 12107
+  },
+  {
+    "file": "reproduction/v1.1-validation/kingfisher-parent-adapter.patch",
+    "sha256": "a25485bdf6044271ad413b02f93239a0497a335df75843584d9522720ffe1c4c",
+    "bytes": 332
+  },
+  {
+    "file": "reproduction/v1.1-validation/kingfisher-parent.log",
+    "sha256": "30493c6f7a345cf571a4ace2d78564948e5b8c6eaa74bdbbdce8178bb02b6af2",
+    "bytes": 39369
+  },
+  {
+    "file": "reproduction/v1.1-validation/nuke-fixed-adapter.patch",
+    "sha256": "96f87456fcc1d720e041cae355077c8ec648ff2d44eff7411da14b367b07ab31",
+    "bytes": 2127
+  },
+  {
+    "file": "reproduction/v1.1-validation/nuke-fixed-retry.log",
+    "sha256": "63498b13f2a48e4a3b0fdff1abcb69303b18bc84663ecd89115528389be2a643",
+    "bytes": 7009
+  },
+  {
+    "file": "reproduction/v1.1-validation/nuke-fixed.log",
+    "sha256": "01e14e28b365aed500bbd60992d5f277f398dbb248ab29111c38bd09c0429a53",
+    "bytes": 18122
+  },
+  {
+    "file": "reproduction/v1.1-validation/nuke-parent-adapter.patch",
+    "sha256": "08e9021572c4765c944e1bcd0b438259a96985d86c13a64e4a1cefc49d75da74",
+    "bytes": 6293
+  },
+  {
+    "file": "reproduction/v1.1-validation/nuke-parent.log",
+    "sha256": "4c5fcb1800b04993325a1b19459f2097590012abc1392996d44e5df6a5c61b05",
+    "bytes": 8417
+  },
+  {
+    "file": "reproduction/v1.1-validation/results.json",
+    "sha256": "5d84a76f495b6fdc696ab2a3b4e32f660146c9b586dc1cc5ebfc463110145383",
+    "bytes": 8317
+  },
+  {
+    "file": "tools/audit_contributor_artifacts.py",
+    "sha256": "99e52a645a5b3ae3537b04c23bd040ee478f5d04083cc40ca4264ca3563d72f1",
+    "bytes": 9142
+  },
+  {
+    "file": "tools/release_checks.py",
+    "sha256": "044bee2b330384e728ca5f676ac491e16e8de014e44da42c54d531a7cbbc9661",
+    "bytes": 3425
+  },
+  {
+    "file": "tools/test_release_checks.py",
+    "sha256": "5ef231dd397e98eb81bab8614a9b618e2865ccda5d755efd0fb58e8dc61468e1",
+    "bytes": 3452
+  },
+  {
+    "file": "tools/update_manifest.py",
+    "sha256": "795d4dd99971d90bafe197753d4969912f08ce53b1f4816a78e88a4d2b0237f8",
+    "bytes": 796
+  },
+  {
+    "file": "tools/validate_artifacts.py",
+    "sha256": "17aa4f607e485cd383794191c69ee1f1411cb3fe85cd1625f461780fe21b9d1d",
+    "bytes": 3144
   }
 ]
