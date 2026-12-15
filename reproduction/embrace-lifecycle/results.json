@@ -1,0 +1,173 @@
+{
+  "status": "executed by Claude Code at Pavel Akhrameev's direction; reviewer-written probes; one run per cell; counts vary between runs; verified by a hand rerun of the same script by the reviewer in his own terminal (reruns/human-pavel/), which matched in direction on every probe with different counts",
+  "environment": "logs/environment.txt",
+  "redaction": "scratch root -> /RESEARCH_ROOT, home -> /HOME; raw and sanitized SHA-256 recorded",
+  "results": {
+    "e632": {
+      "faulty": {
+        "pr_test_5_runs": [
+          "failed",
+          "failed",
+          "failed",
+          "failed",
+          "failed"
+        ],
+        "concurrent": {
+          "iterations": 3000,
+          "single": 558,
+          "double": 2442,
+          "lost": 0
+        },
+        "concurrent_tsan": {
+          "iterations": 3000,
+          "single": 549,
+          "double": 2451,
+          "lost": 0,
+          "tsan_reports": 0
+        }
+      },
+      "fixed": {
+        "pr_test_5_runs": [
+          "passed",
+          "passed",
+          "passed",
+          "passed",
+          "passed"
+        ],
+        "concurrent": {
+          "iterations": 3000,
+          "single": 3000,
+          "double": 0,
+          "lost": 0
+        },
+        "concurrent_tsan": {
+          "iterations": 3000,
+          "single": 3000,
+          "double": 0,
+          "lost": 0,
+          "tsan_reports": 0
+        }
+      }
+    },
+    "e450": {
+      "parent": {
+        "revision": "8774f64d",
+        "iterations": 300,
+        "A_double_uploads": 0,
+        "B_resurrected": 0,
+        "C_double_uploads": 0,
+        "D_iterations_with_open_part": null
+      },
+      "repair450": {
+        "revision": "c46178f8",
+        "iterations": 300,
+        "A_double_uploads": 299,
+        "B_resurrected": 271,
+        "C_double_uploads": 237,
+        "D_iterations_with_open_part": null
+      },
+      "main-at-probe": {
+        "revision": "40f9fc02faa954a519c94ee8231508aaf7718b94",
+        "iterations": 300,
+        "A_double_uploads": 197,
+        "B_resurrected": 177,
+        "C_double_uploads": 171,
+        "D_iterations_with_open_part": 300
+      },
+      "pr905-base": {
+        "revision": "5d03206cd2e0533bfec3f73d470fce61fd78f429",
+        "iterations": 300,
+        "A_double_uploads": 143,
+        "B_resurrected": 199,
+        "C_double_uploads": 277,
+        "D_iterations_with_open_part": 232
+      },
+      "pr905-head": {
+        "revision": "db260368339208a0dc57d28d5e24412043f2d2f2",
+        "iterations": 300,
+        "A_double_uploads": 0,
+        "B_resurrected": 0,
+        "C_double_uploads": 0,
+        "D_iterations_with_open_part": 0
+      }
+    }
+  },
+  "logs": {
+    "e450-main-at-probe.log": {
+      "raw_sha256": "f028550d281188665db7987d7b1a759a23deccc08941802506b6fed3a2175570",
+      "sanitized_sha256": "13db0da33cf43fb40e42e16447faa2fc36885fd7240804a74c2592f359430764"
+    },
+    "e450-parent.log": {
+      "raw_sha256": "91126d445e0b47dae5a628eb7cbc06eb7b6e8fadca2bc1f67c08e61b6a9ce53b",
+      "sanitized_sha256": "00564ee0435850621101235945978fed114d24bc233313573e527f683b67ee9d"
+    },
+    "e450-pr905-base.log": {
+      "raw_sha256": "ba64c031eeb1ec933eae48e169f6f9795f4016d69e7991f39f7ae053b1a094f6",
+      "sanitized_sha256": "411599b971152ec597348a2d5dcc8fd3e1f6f623a784598cc0b13496eb18cb17"
+    },
+    "e450-pr905-head.log": {
+      "raw_sha256": "159a476575617acfd971daa7482f9349cf8e97f87e1a52c2742cef63b0347aa6",
+      "sanitized_sha256": "ced30efde1ff311c1d702d1e91edc6521309dc59114d4df1cc6a9b2de09bb043"
+    },
+    "e450-repair450.log": {
+      "raw_sha256": "ea990265bd9af75270cc45d4334e8d413a77092f5d15625a2f146277921188af",
+      "sanitized_sha256": "34463dada358c7af11d0c2396fb9a4d5acc01ffb0de19fcb4c91d090ff37ee37"
+    },
+    "e632-faulty-concurrent-tsan.log": {
+      "raw_sha256": "3dca552e362cfd8046decf35d4388958d2b0c80a815ac18a6e1f5e8e14cc2041",
+      "sanitized_sha256": "8da932f55c0fccd4ee51b6904706296a151a52a61e15e266809e0deb55712642"
+    },
+    "e632-faulty-concurrent.log": {
+      "raw_sha256": "57d68eb6216a44d7ff00df8ffc8bcb411afa631ac15f3c009c3f981cd574868b",
+      "sanitized_sha256": "12d1ba604bc702d41b29888e3c4a4d7784ee3765663b1af71cca93d190d575a6"
+    },
+    "e632-faulty-pr-test-1.log": {
+      "raw_sha256": "1f5b7f5705a2f084e6ba727d760178e9727883bea0c57ce54fb35f8766c21453",
+      "sanitized_sha256": "4e539f221104b0fa318054846e172e1310b76ccc7dbd1674590796f9780196aa"
+    },
+    "e632-faulty-pr-test-2.log": {
+      "raw_sha256": "902df8fe7a6b89134f154de0262512592b9631d7fdac9b90b2e0d6b585c96d5c",
+      "sanitized_sha256": "1aaad8b8df8eff69c13e628e895755bb27125d66cb4aa0b82dce0578e70231c3"
+    },
+    "e632-faulty-pr-test-3.log": {
+      "raw_sha256": "6262a461c8759f0969f8a05c5fc390be4e26d09952c4ad314b5bbf5ab8e6341b",
+      "sanitized_sha256": "16636e3ebfdb394ab59a6a125575af963d879365a8a2da732113ba6a4a92329d"
+    },
+    "e632-faulty-pr-test-4.log": {
+      "raw_sha256": "b258facee86d6e3e079e01f9adb5f47b90275fd27408f515c08e568d53cae22b",
+      "sanitized_sha256": "a3b853dda2b5956a495361f41846448bb29bc9a4e84462d880e0c46a21a53162"
+    },
+    "e632-faulty-pr-test-5.log": {
+      "raw_sha256": "11fe9abd707f9c92ea6e678cb61e3c27d39a7e36576d7247d4be73661566a868",
+      "sanitized_sha256": "cf15b413416f389bb0004ac9a6656d7dab5212f148a8e5fee14a0e2625caea78"
+    },
+    "e632-fixed-concurrent-tsan.log": {
+      "raw_sha256": "761a3eee84608fbb192650ffbe81f9e1e8527c28f0f6cfc3069a3c1b46dad137",
+      "sanitized_sha256": "e4b1908b04e42532fc4d10841a63a89cf03fcb302ef84b58e4ebceb75bd0770a"
+    },
+    "e632-fixed-concurrent.log": {
+      "raw_sha256": "a6244226ce02d053b862e700a1edb9e4508dc74d9184c5284bfd358836f6d0dd",
+      "sanitized_sha256": "a6244226ce02d053b862e700a1edb9e4508dc74d9184c5284bfd358836f6d0dd"
+    },
+    "e632-fixed-pr-test-1.log": {
+      "raw_sha256": "00fb0a599c981ad10ec42f0aaa2dc1688458738969d3ba36e5759b51affe421f",
+      "sanitized_sha256": "f31c714c41148b7b08340066635a8058ebc823eec92198a949b7a2ae82cf7680"
+    },
+    "e632-fixed-pr-test-2.log": {
+      "raw_sha256": "8aa06b6a77869ee527e9457221d8207fa401440dd9b20e78959be324ff25c056",
+      "sanitized_sha256": "8aa06b6a77869ee527e9457221d8207fa401440dd9b20e78959be324ff25c056"
+    },
+    "e632-fixed-pr-test-3.log": {
+      "raw_sha256": "35bfe6653d0b73f5a2e635feb2e3c90fea8ad72e005c115ea4b974992982f742",
+      "sanitized_sha256": "35bfe6653d0b73f5a2e635feb2e3c90fea8ad72e005c115ea4b974992982f742"
+    },
+    "e632-fixed-pr-test-4.log": {
+      "raw_sha256": "56601a74008929561e89f71cf5c544657e0f280798abb28368475be10fcbcfd9",
+      "sanitized_sha256": "56601a74008929561e89f71cf5c544657e0f280798abb28368475be10fcbcfd9"
+    },
+    "e632-fixed-pr-test-5.log": {
+      "raw_sha256": "bf80114b9724b60cd636ec239c0999ca97131673fe8ef9e59ed656f083053950",
+      "sanitized_sha256": "bf80114b9724b60cd636ec239c0999ca97131673fe8ef9e59ed656f083053950"
+    }
+  }
+}
