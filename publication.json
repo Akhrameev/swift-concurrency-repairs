@@ -18,7 +18,7 @@
     "scripts_and_original_fixtures": "MIT",
     "third_party": "original licenses preserved"
   },
-  "status": "review preparation; not released",
+  "status": "released",
   "previous_version": {
     "version": "1.0",
     "zenodo": "https://doi.org/10.5281/zenodo.24005436",
@@ -42,6 +42,7 @@
     "pr": "https://github.com/EhsanAzish80/swift-concurrency-repairs/pull/2",
     "reviewed_head": "d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7",
     "integration_required_before_release": true,
-    "audit": "data/contributor-artifact-audit.json"
+    "audit": "data/contributor-artifact-audit.json",
+    "integration_commit": "bff84036a39a51dda868bbe110d9d79716920911"
   }
 }

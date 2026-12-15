@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1 - review preparation, 12 December 2026
+## 1.1 - 15 December 2026
 
 Corrections to public v1.0 claims and presentation, credited to Pavel Akhrameev's review:
 
@@ -9,7 +9,7 @@ Corrections to public v1.0 claims and presentation, credited to Pavel Akhrameev'
 - Correct P30 / Kingfisher #2497: no check after background decode. Remaining consequences are wasted decode and a memory-cache entry, not a stale image on screen. Recode the ledger, appendix and review guidance accordingly.
 - Correct rate-like framing: lead with matched repaired/control outcomes, identify constructed deterministic ordering, and keep repetition counts in tables with an explicit forced-ordering caveat.
 - Add Nuke `08e6441b` actor reentrancy and its upstream gated regression test; cite the full SHA and source lines, with before/after verification recorded separately.
-- Keep this Nuke example, Embrace #905 / #904 and pending other Embrace lifecycle leads outside the targeted sample and its 29-family denominator. Record current PR status and disclose that the proposed Embrace fix author is a report co-author. The #632 and #450 references and revision pairs are now verified, with bounded contributor probe evidence.
+- Keep this Nuke example, Embrace #905 / #904 and the other Embrace lifecycle cases outside the targeted sample and its 29-family denominator. Record current PR status and disclose that the proposed Embrace fix author is a report co-author. The #632 and #450 references and revision pairs are now verified, with bounded contributor probe evidence.
 - Add the reported independent second-author reruns of Nuke #916, Kingfisher #2526 and disputed NIO #3453, preserving the NIO negative result. Contributor logs support the matching outcomes, on a different recorded OS; the VM uses the same OS as the contributor host.
 - Correct authorship/disclosure: add Pavel Akhrameev as co-author and maintainer, his confirmed CRediT roles Investigation and Validation, and distinguish human responsibility from AI-assisted coding. The ledger labels remain single-author AI-assisted first-pass coding, without blind second coding or an agreement score.
 - Update v1.1 citation/publication/report metadata, add maintainer ownership and contribution rules, export consistent Markdown from canonical JSON, regenerate and visually inspect the v1.1 PDF, and record URL/commit checks and unresolved items.

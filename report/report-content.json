@@ -178,7 +178,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Pavel Akhrameev supplied replay and mutation artifacts in repository PR #2. Sanitized logs, metadata and hashes were audited at the immutable snapshot [A1]; no new execution by the preparation agent is claimed. Integration of PR #2 is required before release.",
+          "text": "Pavel Akhrameev supplied replay and mutation artifacts in repository PR #2. Sanitized logs, metadata and hashes were audited at the immutable snapshot [A1]; no new execution by the preparation agent is claimed. PR #2 is integrated into v1.1; release validation checks its reviewed artifact hashes.",
           "style": "body"
         },
         {
@@ -1200,7 +1200,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "The original completed observations were recorded on a Mac Studio (Mac13,1), Apple M1 Max, 32 GB, macOS 27.2 build 26B123, Apple Swift 6.4.2 (swiftlang-6.4.2.1.9), Xcode 27.2 build 27B52 and the macOS 27.2 SDK. These identifiers are copied from the frozen execution record; historical sources were not tested on historical runtimes. For v1.1, the second author supplied reruns with matching outcomes on a different recorded OS. See Appendix D for human/AI provenance, the same-OS VM limit and the unmerged evidence dependency. NIO still did not reproduce and remains disputed.",
+          "text": "The original completed observations were recorded on a Mac Studio (Mac13,1), Apple M1 Max, 32 GB, macOS 27.2 build 26B123, Apple Swift 6.4.2 (swiftlang-6.4.2.1.9), Xcode 27.2 build 27B52 and the macOS 27.2 SDK. These identifiers are copied from the frozen execution record; historical sources were not tested on historical runtimes. For v1.1, the second author supplied reruns with matching outcomes on a different recorded OS. See Appendix D for human/AI provenance, the same-OS VM limit and integrated evidence audit. NIO still did not reproduce and remains disputed.",
           "style": "body"
         },
         {
@@ -1250,7 +1250,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; v1.1 is not released. Contributor evidence is cited at the immutable PR #2 snapshot [A1] pending integration. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).",
+          "text": "The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; v1.1 has no archival DOI yet. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).",
           "style": "body"
         },
         {
@@ -1360,7 +1360,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Repository PR #2 was reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7. This preparation updates v1.1 before integrating that PR, so evidence is cited at an immutable fork snapshot [A1]. Release validation requires the reviewed evidence files and hashes. Neither PR is merged by this work.",
+          "text": "Repository PR #2 was reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7 and merged into v1.1 at bff84036a39a51dda868bbe110d9d79716920911. Evidence remains cited at its immutable fork snapshot [A1]. Release validation checks the integrated evidence files against their reviewed hashes.",
           "style": "body"
         },
         {
@@ -1430,7 +1430,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Review and integrate PR #2, preserve its evidence and regenerate the combined manifest. The Embrace licence question is answered by THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are recorded in CITATION.cff. Recheck upstream status, finish author review, inspect the final PDF and pass default validation before tagging or publishing.",
+          "text": "PR #2 is integrated and the combined manifest is regenerated. Embrace attribution is in THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are in CITATION.cff. Final validation precedes tagging and publication; PR #1 remains subject to merge review.",
           "style": "body"
         }
       ]
@@ -1555,7 +1555,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<b>[A1]</b> Pavel Akhrameev: contributor artifacts reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; repository PR #2 is not yet integrated into this preparation. <link href=\"https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction\" color=\"#126678\">Source</link>.",
+          "text": "<b>[A1]</b> Pavel Akhrameev: contributor artifacts reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; repository PR #2 is integrated into v1.1. <link href=\"https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction\" color=\"#126678\">Source</link>.",
           "style": "small"
         },
         {
@@ -1566,5 +1566,5 @@
       ]
     }
   ],
-  "release_stage": "preparation"
+  "release_stage": "released"
 }

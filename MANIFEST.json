@@ -16,12 +16,12 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "f820700d9614ebe2ce7e94b7013072b1cc28c131c387378f406cfe9b0188cf96",
-    "bytes": 3036
+    "sha256": "eecb2d62b9b77e716210c8922e170bc4f59fd76e121ba223528a22285053a4c6",
+    "bytes": 3012
   },
   {
     "file": "CITATION.cff",
-    "sha256": "b3a81a98c2ee09700e017e7956dfe200f09286f5341f51bd3d89f8c3f1fcf801",
+    "sha256": "091cce23b17c18ba29d4924decebc8834b08ad149cb87082bfa68f741b0fcde6",
     "bytes": 692
   },
   {
@@ -56,8 +56,8 @@
   },
   {
     "file": "README.md",
-    "sha256": "7bb6ffc9748d79f94221d96a571e3d09090a82db7dd0af52548dd19de03f150b",
-    "bytes": 7676
+    "sha256": "917d1ac499158816dff34240a858351fa88dc568c523600bff568ccbdb05e071",
+    "bytes": 7646
   },
   {
     "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
@@ -141,8 +141,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "4c271d0bf4844f40bd07001c392ac8d57f9e5034e1eae319fdb25d2ea5ae3e2f",
-    "bytes": 1712
+    "sha256": "b264420565aa95ca87f925c0656e733c7e65cecbf8dd6229a914e2b171d12793",
+    "bytes": 1758
   },
   {
     "file": "report/export_markdown.py",
@@ -156,13 +156,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "fb87bb1ee6317b83c0fbe2ae356d2a9265c8bb1613c6ed49ca7e6fc104ebdf0b",
-    "bytes": 79715
+    "sha256": "fd5bac371dab75678e9de91e4e1dde7aba08e7630de314ecec6df61be89f3ff1",
+    "bytes": 79626
   },
   {
     "file": "report/report.md",
-    "sha256": "6b88f8c83ae8ad72fb8a9d5af3e0e22d823bc4de75e935344a2f08412d04be7b",
-    "bytes": 51743
+    "sha256": "44e70c2cf5565ab003aad1258741bb885fc77c71950a97801fe35855661d266f",
+    "bytes": 51636
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -171,8 +171,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.1.pdf",
-    "sha256": "340b374f8bbfae42a202d051e294335c04afd81533026d5baabdad1a1adde4c0",
-    "bytes": 142084
+    "sha256": "83219b1fe20ae1bd513cd0b6379cb83ca5cc7d3425c8143551c7b840ce34164a",
+    "bytes": 142056
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",

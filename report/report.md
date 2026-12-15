@@ -6,7 +6,7 @@ Ehsan Azish | Independent developer
 
 Pavel Akhrameev | Independent developer
 
-Technical report, version 1.1 (review preparation) | 15 December 2026
+Technical report, version 1.1 | 15 December 2026
 
 TECHNICAL REPORT - NOT PEER REVIEWED
 
@@ -53,7 +53,7 @@ The broader A majority is exploratory and definition-sensitive. Two Nuke and two
 
 # 2. Thread Sanitizer and lifecycle obligations
 
-Pavel Akhrameev supplied replay and mutation artifacts in repository PR #2. Sanitized logs, metadata and hashes were audited at the immutable snapshot [A1]; no new execution by the preparation agent is claimed. Integration of PR #2 is required before release.
+Pavel Akhrameev supplied replay and mutation artifacts in repository PR #2. Sanitized logs, metadata and hashes were audited at the immutable snapshot [A1]; no new execution by the preparation agent is claimed. PR #2 is integrated into v1.1; release validation checks its reviewed artifact hashes.
 
 ## Sequential replays under TSan
 
@@ -377,7 +377,7 @@ P07 links the original #2398 family; its completed local observation is the late
 
 # Appendix B. Reproduction and artifact provenance
 
-The original completed observations were recorded on a Mac Studio (Mac13,1), Apple M1 Max, 32 GB, macOS 27.2 build 26B123, Apple Swift 6.4.2 (swiftlang-6.4.2.1.9), Xcode 27.2 build 27B52 and the macOS 27.2 SDK. These identifiers are copied from the frozen execution record; historical sources were not tested on historical runtimes. For v1.1, the second author supplied reruns with matching outcomes on a different recorded OS. See Appendix D for human/AI provenance, the same-OS VM limit and the unmerged evidence dependency. NIO still did not reproduce and remains disputed.
+The original completed observations were recorded on a Mac Studio (Mac13,1), Apple M1 Max, 32 GB, macOS 27.2 build 26B123, Apple Swift 6.4.2 (swiftlang-6.4.2.1.9), Xcode 27.2 build 27B52 and the macOS 27.2 SDK. These identifiers are copied from the frozen execution record; historical sources were not tested on historical runtimes. For v1.1, the second author supplied reruns with matching outcomes on a different recorded OS. See Appendix D for human/AI provenance, the same-OS VM limit and integrated evidence audit. NIO still did not reproduce and remains disputed.
 
 ## Kingfisher #2526
 
@@ -403,7 +403,7 @@ Nuke and Kingfisher add research test targets; NIO isolates the research target 
 
 ## What the retained record contains
 
-The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; v1.1 is not released. Contributor evidence is cited at the immutable PR #2 snapshot [A1] pending integration. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
+The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; v1.1 has no archival DOI yet. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
 
 Some initial whole-command times were not captured; logs retain test durations. Later runs record timing, but cache-dependent build time is not human adjudication time. Per-case coding time was unmeasured. The 29-family diagnostic matrix remains source triage, not an executed benchmark.
 
@@ -436,7 +436,7 @@ reproduction/v1.1-validation/results.json records exact commands, revision SHAs,
 
 # Appendix D. Contributor evidence and dependency
 
-Repository PR #2 was reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7. This preparation updates v1.1 before integrating that PR, so evidence is cited at an immutable fork snapshot [A1]. Release validation requires the reviewed evidence files and hashes. Neither PR is merged by this work.
+Repository PR #2 was reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7 and merged into v1.1 at bff84036a39a51dda868bbe110d9d79716920911. Evidence remains cited at its immutable fork snapshot [A1]. Release validation checks the integrated evidence files against their reviewed hashes.
 
 ## What was supplied and audited
 
@@ -457,7 +457,7 @@ Supplied raw-log hashes are provenance declarations; the audit verifies only pub
 
 ## Remaining release work
 
-Review and integrate PR #2, preserve its evidence and regenerate the combined manifest. The Embrace licence question is answered by THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are recorded in CITATION.cff. Recheck upstream status, finish author review, inspect the final PDF and pass default validation before tagging or publishing.
+PR #2 is integrated and the combined manifest is regenerated. Embrace attribution is in THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are in CITATION.cff. Final validation precedes tagging and publication; PR #1 remains subject to merge review.
 
 # References and source links
 
@@ -507,6 +507,6 @@ Review and integrate PR #2, preserve its evidence and regenerate the combined ma
 
 **[E4]** Embrace #450, merged: deadlock-oriented SessionController refactor, c46178f882b145f1f9075237473215f06adecba4. [Source](https://github.com/embrace-io/embrace-apple-sdk/pull/450).
 
-**[A1]** Pavel Akhrameev: contributor artifacts reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; repository PR #2 is not yet integrated into this preparation. [Source](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction).
+**[A1]** Pavel Akhrameev: contributor artifacts reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; repository PR #2 is integrated into v1.1. [Source](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction).
 
 All case PR links in Appendix A are additional primary source references. Reference metadata and inspected sections were checked in the preceding literature review. No claim of exhaustive literature coverage is made.
