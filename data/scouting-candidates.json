@@ -1,0 +1,783 @@
+{
+  "schema_version": 1,
+  "scouted_on": "2026-12-24",
+  "branch": "v1.2-scouting",
+  "base_branch": "v1.2",
+  "base_commit": "09f7d46fa1f1fdac2638dcc581ef72daf39adb1c",
+  "purpose": "Candidate discovery only; no inclusion in the report or 29-family counts",
+  "criteria": {
+    "minimum_stars": 500,
+    "minimum_merged_date": "2024-01-01",
+    "maximum_merged_date": "2026-12-24",
+    "changed_bug_exercising_test_required": true,
+    "warning_only_and_sendable_annotation_only_excluded": true,
+    "excluded_existing_sources": [
+      "data/case-ledger.json",
+      "data/illustrative-cases.json"
+    ],
+    "exclusion_traversal": "nested records, source URLs and full SHAs"
+  },
+  "themes": {
+    "a": "Swift 6.2 isolation semantics/defaults",
+    "b": "Continuation lifecycle misuse",
+    "c": "Stream termination/buffering or TaskGroup cancellation",
+    "d": "Post-await actor state/reentrancy",
+    "e": "Application repositories"
+  },
+  "ranking": "First reserve one strong representative per theme; prefer lower cost and clearer tests within that coverage pass. Additional cases follow, ordered by cost and clarity; new subtheme coverage breaks comparable ties.",
+  "verification_scope": "Read-only gh api search/issues and search/commits, PR diffs, parent objects, pinned tests and manifests. No build, replay, clone or upstream write.",
+  "candidates": [
+    {
+      "id": "S01",
+      "rank": 1,
+      "repo": "supabase/supabase-swift",
+      "repository_kind": "library",
+      "repo_stars": 1315,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/supabase/supabase-swift/pull/1428",
+      "pr_number": 1428,
+      "commit_url": "https://github.com/supabase/supabase-swift/commit/eca66a265c38b97a37e3101f6166d4f019b5e156",
+      "merged_at": "2026-10-05T11:42:41Z",
+      "parent_sha": "ede22108bae44575efe8ab1e8b881a2a80837f89",
+      "repair_sha": "eca66a265c38b97a37e3101f6166d4f019b5e156",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "path": "Tests/AuthTests/AuthClientTests.swift",
+          "line": 71,
+          "blob_sha": "ad8d8849111bc08294cdaee60b807af336c54705",
+          "source_url": "https://github.com/supabase/supabase-swift/blob/eca66a265c38b97a37e3101f6166d4f019b5e156/Tests/AuthTests/AuthClientTests.swift#L71",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "c",
+      "title": "AsyncStream listener cleanup",
+      "mechanism": "An unstructured registration Task installs onTermination after the stream can already terminate, leaking an auth listener; attach and install cleanup before returning.",
+      "build_system": "SwiftPM",
+      "build_evidence": "https://github.com/supabase/supabase-swift/blob/eca66a265c38b97a37e3101f6166d4f019b5e156/Package.swift",
+      "swift_tools_version": "// swift-tools-version:6.4",
+      "expected_replay_cost": "low",
+      "cost_is_estimate": true,
+      "build_preflight": "Swift 6.4 manifest; focused mocked AuthTests, not IntegrationTests.",
+      "suggested_future_filter_command": "swift test --filter authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+      "command_executed": false,
+      "oracle": "Assert listenerCount is 1 synchronously after stream creation, cancel its consumer, then assert 0 after yielding on a controlled serial executor.",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "Backport the new read-only listenerCount test hook without changing the faulty registration order.",
+        "Task.megaYield is scheduling support, not proof over every ordering."
+      ],
+      "fix_author": "grdsdev",
+      "fix_author_public_name": "Guilherme Souza",
+      "repair_commit_author": "grdsdev",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "Best first replay for actual AsyncStream termination ownership: the added test asserts both registration and removal counts rather than inferring cleanup from process exit. The production diff moves listener attachment and onTermination out of an unstructured Task, directly targeting the early-cancellation window. SwiftPM and mocked auth avoid a Supabase service. The parent needs the new read-only listener-count hook as test support; preserve its faulty registration order.",
+      "replay_status": "not run"
+    },
+    {
+      "id": "S02",
+      "rank": 2,
+      "repo": "supabase/supabase-swift",
+      "repository_kind": "library",
+      "repo_stars": 1315,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/supabase/supabase-swift/pull/1578",
+      "pr_number": 1578,
+      "commit_url": "https://github.com/supabase/supabase-swift/commit/79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+      "merged_at": "2026-10-20T10:01:50Z",
+      "parent_sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+      "repair_sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "path": "Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift",
+          "line": 265,
+          "blob_sha": "8595ddb8d5ed201f644bbe44e5940293913f9f3e",
+          "source_url": "https://github.com/supabase/supabase-swift/blob/79e5cd07af6af15296b2dd4400cd9eef00b442d5/Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift#L265",
+          "change": "added by this fix"
+        },
+        {
+          "name": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "path": "Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift",
+          "line": 298,
+          "blob_sha": "8595ddb8d5ed201f644bbe44e5940293913f9f3e",
+          "source_url": "https://github.com/supabase/supabase-swift/blob/79e5cd07af6af15296b2dd4400cd9eef00b442d5/Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift#L298",
+          "change": "added by this fix"
+        },
+        {
+          "name": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "path": "Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift",
+          "line": 329,
+          "blob_sha": "8595ddb8d5ed201f644bbe44e5940293913f9f3e",
+          "source_url": "https://github.com/supabase/supabase-swift/blob/79e5cd07af6af15296b2dd4400cd9eef00b442d5/Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift#L329",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "d",
+      "title": "Stale subscribe overwrites replacement",
+      "mechanism": "A failed subscribe resumes after reconnect and clears state belonging to its replacement; compare attempt task identity and recheck cancellation after awaited client calls.",
+      "build_system": "SwiftPM",
+      "build_evidence": "https://github.com/supabase/supabase-swift/blob/79e5cd07af6af15296b2dd4400cd9eef00b442d5/Package.swift",
+      "swift_tools_version": "// swift-tools-version:6.4",
+      "expected_replay_cost": "low",
+      "cost_is_estimate": true,
+      "build_preflight": "Swift 6.4 manifest; an in-memory transport and SignalingTestClock.",
+      "suggested_future_filter_command": "swift test --filter RealtimeChannelSubscriptionTests",
+      "command_executed": false,
+      "oracle": "Gate the first join, reset/reconnect and start a replacement, then release the stale attempt; assert replacement subscription and the intended typed error.",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "Backport Gate and harness hooks without changing their suspension points.",
+        "The PR body uses an older ChannelStateManager name; the merged diff uses RealtimeChannel and RealtimeChannelSubscriptionTests."
+      ],
+      "fix_author": "AndroidPoet",
+      "fix_author_public_name": "Ranbir Singh",
+      "repair_commit_author": "AndroidPoet",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "This is the strongest new actor-reentrancy story: actor serialization does not prevent an older suspended operation from resuming into a newer operation’s state. The fix checks task identity in catch and cancellation after awaited lookups. Added tests park the old attempt while a replacement starts. The in-memory socket and test clock keep expected replay cost low. Use the merged test names, because the PR description retains an older state-manager name.",
+      "replay_status": "not run"
+    },
+    {
+      "id": "S03",
+      "rank": 3,
+      "repo": "supabase/supabase-swift",
+      "repository_kind": "library",
+      "repo_stars": 1315,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/supabase/supabase-swift/pull/1988",
+      "pr_number": 1988,
+      "commit_url": "https://github.com/supabase/supabase-swift/commit/ddb3bfdd477e25c891d24ed1b0b80a61b73d267f",
+      "merged_at": "2026-12-21T19:22:09Z",
+      "parent_sha": "c309d0a818cccbbd93231bcf1efa8a46b36b0ae2",
+      "repair_sha": "ddb3bfdd477e25c891d24ed1b0b80a61b73d267f",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "handshakeThrowsOnceAndCancelsTaskThatOpensAfterFailing",
+          "path": "Tests/RealtimeTests/WebSocketTests.swift",
+          "line": 288,
+          "blob_sha": "9fc9a983fb900fee4f2ccf357666f82c72932f3f",
+          "source_url": "https://github.com/supabase/supabase-swift/blob/ddb3bfdd477e25c891d24ed1b0b80a61b73d267f/Tests/RealtimeTests/WebSocketTests.swift#L288",
+          "change": "added by this fix"
+        },
+        {
+          "name": "handshakeReturnsOnceWhenTaskOpensTwice",
+          "path": "Tests/RealtimeTests/WebSocketTests.swift",
+          "line": 319,
+          "blob_sha": "9fc9a983fb900fee4f2ccf357666f82c72932f3f",
+          "source_url": "https://github.com/supabase/supabase-swift/blob/ddb3bfdd477e25c891d24ed1b0b80a61b73d267f/Tests/RealtimeTests/WebSocketTests.swift#L319",
+          "change": "added by this fix"
+        },
+        {
+          "name": "handshakeThrowsWhenTaskCompletesWithoutErrorBeforeOpening",
+          "path": "Tests/RealtimeTests/WebSocketTests.swift",
+          "line": 307,
+          "blob_sha": "9fc9a983fb900fee4f2ccf357666f82c72932f3f",
+          "source_url": "https://github.com/supabase/supabase-swift/blob/ddb3bfdd477e25c891d24ed1b0b80a61b73d267f/Tests/RealtimeTests/WebSocketTests.swift#L307",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "b",
+      "title": "WebSocket handshake resumes twice",
+      "mechanism": "Completion and open delegate callbacks both consume one checked continuation; take and clear it under a lock, then resume after unlocking.",
+      "build_system": "SwiftPM",
+      "build_evidence": "https://github.com/supabase/supabase-swift/blob/ddb3bfdd477e25c891d24ed1b0b80a61b73d267f/Package.swift",
+      "swift_tools_version": "// swift-tools-version:6.1",
+      "expected_replay_cost": "low",
+      "cost_is_estimate": true,
+      "build_preflight": "Swift 6.1 manifest; filter handshake tests, avoiding unrelated WebSocket integration/certificate paths.",
+      "suggested_future_filter_command": "swift test --filter handshake",
+      "command_executed": false,
+      "oracle": "Invoke complete-then-open and open-twice on an idle WebSocket task; expect one terminal result, first protocol retained and late socket cancellation.",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "Handshake is introduced by the fix. Parent tests will not compile unchanged; a reviewed test-only adapter to the original delegate path is needed.",
+        "The idle task never starts; no live server or real callback-frequency claim."
+      ],
+      "fix_author": "grdsdev",
+      "fix_author_public_name": "Guilherme Souza",
+      "repair_commit_author": "grdsdev",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "A direct exactly-once checked-continuation case complements I04’s missing completion. Tests deliver callback orders explicitly through an idle URLSession task, so no live server is needed and the repair has concrete assertions. Its main disadvantage is parent portability: Handshake is new in the repair. A test-only adapter must reach the original delegate callbacks without importing the fix. No paired replay outcome is claimed yet.",
+      "replay_status": "not run"
+    },
+    {
+      "id": "S04",
+      "rank": 4,
+      "repo": "pointfreeco/swift-dependencies",
+      "repository_kind": "library",
+      "repo_stars": 2207,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/pointfreeco/swift-dependencies/pull/476",
+      "pr_number": 476,
+      "commit_url": "https://github.com/pointfreeco/swift-dependencies/commit/6172b108e6930c5329fb6081a8f869ed161f7b73",
+      "merged_at": "2026-12-22T01:33:50Z",
+      "parent_sha": "2f83b70a6fbf45795dd40ccaa907bad3c8d93fe1",
+      "repair_sha": "6172b108e6930c5329fb6081a8f869ed161f7b73",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "testNonisolatedNonsending",
+          "path": "Tests/DependenciesMacrosPluginTests/DependencyEndpointMacroTests.swift",
+          "line": 445,
+          "blob_sha": "2290123b92e3494b968fe3174674d515ae07c5bc",
+          "source_url": "https://github.com/pointfreeco/swift-dependencies/blob/6172b108e6930c5329fb6081a8f869ed161f7b73/Tests/DependenciesMacrosPluginTests/DependencyEndpointMacroTests.swift#L445",
+          "change": "added by this fix"
+        },
+        {
+          "name": "testNonisolatedNonsending_MethodName",
+          "path": "Tests/DependenciesMacrosPluginTests/DependencyEndpointMacroTests.swift",
+          "line": 478,
+          "blob_sha": "2290123b92e3494b968fe3174674d515ae07c5bc",
+          "source_url": "https://github.com/pointfreeco/swift-dependencies/blob/6172b108e6930c5329fb6081a8f869ed161f7b73/Tests/DependenciesMacrosPluginTests/DependencyEndpointMacroTests.swift#L478",
+          "change": "added by this fix"
+        },
+        {
+          "name": "testNonisolatedNonsending_Throwing",
+          "path": "Tests/DependenciesMacrosPluginTests/DependencyEndpointMacroTests.swift",
+          "line": 510,
+          "blob_sha": "2290123b92e3494b968fe3174674d515ae07c5bc",
+          "source_url": "https://github.com/pointfreeco/swift-dependencies/blob/6172b108e6930c5329fb6081a8f869ed161f7b73/Tests/DependenciesMacrosPluginTests/DependencyEndpointMacroTests.swift#L510",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "a",
+      "title": "Lost nonisolated(nonsending) in macro",
+      "mechanism": "DependencyEndpoint forwards a nonisolated(nonsending) closure through a generated plain async method, losing caller-actor execution semantics.",
+      "build_system": "SwiftPM",
+      "build_evidence": "https://github.com/pointfreeco/swift-dependencies/blob/6172b108e6930c5329fb6081a8f869ed161f7b73/Package.swift",
+      "swift_tools_version": "// swift-tools-version: 6.4",
+      "expected_replay_cost": "low",
+      "cost_is_estimate": true,
+      "build_preflight": "Swift 6.4 and a SwiftSyntax resolution exposing SwiftSyntax602; initial macro compilation may be substantial.",
+      "suggested_future_filter_command": "swift test --filter DependencyEndpointMacroTests.testNonisolatedNonsending",
+      "command_executed": false,
+      "oracle": "Macro-expansion snapshots require labelled, renamed and throwing forwarding methods to retain nonisolated(nonsending).",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "Structural macro oracle, not a runtime executor trace or reproduction of the race reported in the PR.",
+        "Tests require canImport(SwiftSyntax602); verify discovery rather than accepting silent skipping.",
+        "Pinned manifest requires Swift 6.4 despite the feature originating in Swift 6.2."
+      ],
+      "fix_author": "ibrahimkteish",
+      "fix_author_public_name": "Ibrahim Koteish",
+      "repair_commit_author": "ibrahimkteish",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "This fills the Swift 6.2 semantics theme without counting a warning cleanup or a Sendable-only patch. The macro dropped the execution-isolation specifier from forwarding methods; three new expansion snapshots directly detect that loss. Keep the claim narrow: code-generation tests do not trace runtime actor scheduling. The canImport guard is a replay trap, and the pinned manifest needs Swift 6.4 even though nonsending originated in 6.2.",
+      "replay_status": "not run"
+    },
+    {
+      "id": "S05",
+      "rank": 5,
+      "repo": "mozilla-mobile/firefox-ios",
+      "repository_kind": "application",
+      "repo_stars": 13093,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/mozilla-mobile/firefox-ios/pull/33666",
+      "pr_number": 33666,
+      "commit_url": "https://github.com/mozilla-mobile/firefox-ios/commit/d4f374db664ab3ccc95b01317196c34263ed0be1",
+      "merged_at": "2026-05-26T10:03:10Z",
+      "parent_sha": "21d40e2a5262f37033e61423e4d57e10fad5bf12",
+      "repair_sha": "d4f374db664ab3ccc95b01317196c34263ed0be1",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "test_background_withInFlightTranslation_reloadsForAutoRetranslate",
+          "path": "firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift",
+          "line": 1673,
+          "blob_sha": "0d233c1c754d747a53389ddc76d609801dcbc40e",
+          "source_url": "https://github.com/mozilla-mobile/firefox-ios/blob/d4f374db664ab3ccc95b01317196c34263ed0be1/firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift#L1673",
+          "change": "added by this fix"
+        },
+        {
+          "name": "test_foreground_afterLongBackground_withActiveTranslation_autoRetranslates",
+          "path": "firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift",
+          "line": 1725,
+          "blob_sha": "0d233c1c754d747a53389ddc76d609801dcbc40e",
+          "source_url": "https://github.com/mozilla-mobile/firefox-ios/blob/d4f374db664ab3ccc95b01317196c34263ed0be1/firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift#L1725",
+          "change": "added by this fix"
+        },
+        {
+          "name": "test_background_cancelledTranslation_doesNotDispatchCompletion",
+          "path": "firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift",
+          "line": 1754,
+          "blob_sha": "0d233c1c754d747a53389ddc76d609801dcbc40e",
+          "source_url": "https://github.com/mozilla-mobile/firefox-ios/blob/d4f374db664ab3ccc95b01317196c34263ed0be1/firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift#L1754",
+          "change": "added by this fix"
+        },
+        {
+          "name": "test_background_cancelledTranslation_doesNotDispatchError",
+          "path": "firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift",
+          "line": 1798,
+          "blob_sha": "0d233c1c754d747a53389ddc76d609801dcbc40e",
+          "source_url": "https://github.com/mozilla-mobile/firefox-ios/blob/d4f374db664ab3ccc95b01317196c34263ed0be1/firefox-ios/firefox-ios-tests/Tests/ClientTests/TranslationsTests/TranslationsMiddlewareTests.swift#L1798",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "e",
+      "title": "Backgrounded translation recovery",
+      "mechanism": "An untracked translation Task leaves loading state across backgrounding; own/cancel tasks, guard post-await publication and recover visible state.",
+      "build_system": "Xcode",
+      "build_evidence": "https://github.com/mozilla-mobile/firefox-ios/blob/d4f374db664ab3ccc95b01317196c34263ed0be1/firefox-ios/Client.xcodeproj/project.pbxproj",
+      "swift_tools_version": null,
+      "expected_replay_cost": "medium",
+      "cost_is_estimate": true,
+      "build_preflight": "firefox-ios/Client.xcodeproj, TranslationsMiddlewareIntegrationTests; simulator and app test bootstrap. Root Package.swift is not the app-test entry point.",
+      "suggested_future_filter_command": null,
+      "command_executed": false,
+      "oracle": "Stall a translation, post a mocked background notification and assert the expected loading/reload actions; a positive foreground test asserts recovery after a long background.",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "Mocked lifecycle fixture, not proof of actual iOS process suspension.",
+        "Inverted completion/error expectations can pass if the parked path never resumes; use positive recovery assertions as the primary oracle.",
+        "The fix adds notification injection and backgroundTimestamp; parent tests need compatibility work.",
+        "Scheme/test-plan selection and app bootstrap dependencies are untested."
+      ],
+      "fix_author": "razvanlitianu",
+      "fix_author_public_name": "Litianu Razvan",
+      "repair_commit_author": "razvanlitianu",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "This earns app coverage rather than adding another library-only stream example. The positive regression starts a stalled translation, simulates backgrounding and checks concrete reload/loading actions; another checks foreground recovery. The implementation owns and cancels the translation task and suppresses post-await completion/error publication after cancellation. Expect a simulator build. Inverted-expectation tests are companions, not standalone sufficient oracles, and mocked notifications are not real OS-suspension evidence.",
+      "replay_status": "not run"
+    },
+    {
+      "id": "S06",
+      "rank": 6,
+      "repo": "swift-server/swift-service-lifecycle",
+      "repository_kind": "library",
+      "repo_stars": 549,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/swift-server/swift-service-lifecycle/pull/177",
+      "pr_number": 177,
+      "commit_url": "https://github.com/swift-server/swift-service-lifecycle/commit/d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+      "merged_at": "2024-02-22T11:43:51Z",
+      "parent_sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+      "repair_sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "testCancelOnGracefulShutdownSurvivesCancellation",
+          "path": "Tests/ServiceLifecycleTests/GracefulShutdownTests.swift",
+          "line": 357,
+          "blob_sha": "d71892beba94b9c6bb0b42ddf4e6b5cc48e38124",
+          "source_url": "https://github.com/swift-server/swift-service-lifecycle/blob/d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift#L357",
+          "change": "added by this fix"
+        },
+        {
+          "name": "testCancelOnGracefulShutdownSurvivesErrorThrown",
+          "path": "Tests/ServiceLifecycleTests/GracefulShutdownTests.swift",
+          "line": 377,
+          "blob_sha": "d71892beba94b9c6bb0b42ddf4e6b5cc48e38124",
+          "source_url": "https://github.com/swift-server/swift-service-lifecycle/blob/d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift#L377",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "c",
+      "title": "TaskGroup shutdown loses result/error",
+      "mechanism": "A shutdown-watcher branch throws cancellation while the operation finishes later, causing a hang or hiding its error; distinguish shutdown reasons and await the operation outcome.",
+      "build_system": "SwiftPM",
+      "build_evidence": "https://github.com/swift-server/swift-service-lifecycle/blob/d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7/Package.swift",
+      "swift_tools_version": "// swift-tools-version:5.7",
+      "expected_replay_cost": "low",
+      "cost_is_estimate": true,
+      "build_preflight": "Swift 5.7 manifest; focused ServiceLifecycleTests, no external service.",
+      "suggested_future_filter_command": "swift test --filter GracefulShutdownTests.testCancelOnGracefulShutdownSurvives",
+      "command_executed": false,
+      "oracle": "Cancel a group whose operation observes cancellation but finishes after an uncancellable delay; require completion and preservation of MyError.",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "Intentional 500 ms delay; use an external timeout for any later replay because the faulty side may hang.",
+        "No execution of the selected parent is claimed."
+      ],
+      "fix_author": "fabianfett",
+      "fix_author_public_name": "Fabian Fett",
+      "repair_commit_author": "fabianfett",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "Adds structured-concurrency coverage after the first theme pass: task-group cancellation must not discard an operation’s eventual result or replace its error with the watcher’s cancellation. Both added tests have clear completion/error outcomes and use a short uncancellable delay. This is a low-cost SwiftPM candidate with a simpler toolchain than the newer streaming package. Bound any later replay externally because a pre-fix hang is an expected possibility.",
+      "replay_status": "not run"
+    },
+    {
+      "id": "S07",
+      "rank": 7,
+      "repo": "apple/swift-async-algorithms",
+      "repository_kind": "library",
+      "repo_stars": 3722,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/apple/swift-async-algorithms/pull/449",
+      "pr_number": 449,
+      "commit_url": "https://github.com/apple/swift-async-algorithms/commit/11645b8feb9081ecf0f27b6f4d0821bd550fed01",
+      "merged_at": "2026-09-03T08:53:08Z",
+      "parent_sha": "a5195afbd5dd3abab4bb0c67569d718c03030b6b",
+      "repair_sha": "11645b8feb9081ecf0f27b6f4d0821bd550fed01",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "readThrowsCancellationWhenTaskStartsCancelled",
+          "path": "Tests/AsyncStreamingTests/MultiProducerSingleConsumerChannel/MultiProducerSingleConsumerAsyncChannelTests.swift",
+          "line": 80,
+          "blob_sha": "0e381ef6a8a9bceb819a77a8205479478b7754f1",
+          "source_url": "https://github.com/apple/swift-async-algorithms/blob/11645b8feb9081ecf0f27b6f4d0821bd550fed01/Tests/AsyncStreamingTests/MultiProducerSingleConsumerChannel/MultiProducerSingleConsumerAsyncChannelTests.swift#L80",
+          "change": "added by this fix"
+        },
+        {
+          "name": "readDoesNotThrowCancellationWhenSourceFinishes",
+          "path": "Tests/AsyncStreamingTests/MultiProducerSingleConsumerChannel/MultiProducerSingleConsumerAsyncChannelTests.swift",
+          "line": 111,
+          "blob_sha": "0e381ef6a8a9bceb819a77a8205479478b7754f1",
+          "source_url": "https://github.com/apple/swift-async-algorithms/blob/11645b8feb9081ecf0f27b6f4d0821bd550fed01/Tests/AsyncStreamingTests/MultiProducerSingleConsumerChannel/MultiProducerSingleConsumerAsyncChannelTests.swift#L111",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "c",
+      "title": "Already-cancelled child reaches late reader",
+      "mechanism": "Cancellation finishes a channel before reader-continuation installation, but the late reader resumes as success and may spin; retain cancellation cause for late readers.",
+      "build_system": "SwiftPM",
+      "build_evidence": "https://github.com/apple/swift-async-algorithms/blob/11645b8feb9081ecf0f27b6f4d0821bd550fed01/Package.swift",
+      "swift_tools_version": "// swift-tools-version: 6.2",
+      "expected_replay_cost": "low",
+      "cost_is_estimate": true,
+      "build_preflight": "SwiftPM AsyncStreamingTests; modern compatible toolchain with lifetime features and OS availability.",
+      "suggested_future_filter_command": "swift test --filter MultiProducerSingleConsumerAsyncChannelTests.readThrowsCancellationWhenTaskStartsCancelled",
+      "command_executed": false,
+      "oracle": "Cancel a TaskGroup before adding a child; its first read must throw CancellationError without running the read body, while ordinary finish remains non-error.",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "AsyncStreaming channel, not stdlib AsyncStream; relevance is TaskGroup cancellation reaching a late reader.",
+        "Manifest says Swift 6.2 but uses experimental lifetime features; no compatible toolchain is execution-verified. PR author reports Swift 6.4.",
+        "Focused tests have macOS 15/iOS 18 availability."
+      ],
+      "fix_author": "thliu21",
+      "fix_author_public_name": "Tianhao Liu",
+      "repair_commit_author": "thliu21",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "The cancellation ordering is explicit: a child added to an already-cancelled TaskGroup starts cancelled before it installs its read continuation. The new test rejects execution of the read body and requires CancellationError; a control checks normal source completion. This covers TaskGroup-to-reader cancellation rather than another onTermination listener. SwiftPM keeps nominal cost low, but experimental lifetime features and OS requirements need checking before replay.",
+      "replay_status": "not run"
+    },
+    {
+      "id": "S08",
+      "rank": 8,
+      "repo": "Alamofire/Alamofire",
+      "repository_kind": "library",
+      "repo_stars": 42394,
+      "stars_checked_on": "2026-12-24",
+      "repository_language": "Swift",
+      "pr_url": "https://github.com/Alamofire/Alamofire/pull/3999",
+      "pr_number": 3999,
+      "commit_url": "https://github.com/Alamofire/Alamofire/commit/b2d6f41fd37f4cd25e4996f89fc46bb6d2b2857e",
+      "merged_at": "2026-01-31T07:42:39Z",
+      "parent_sha": "7be73f6c2b5cd90e40798b06ebd5da8f9f79cf88",
+      "repair_sha": "b2d6f41fd37f4cd25e4996f89fc46bb6d2b2857e",
+      "parent_selection": "first parent of verified repair commit, not PR base ref",
+      "tests": [
+        {
+          "name": "testThatDataTaskCanBeCancelledConcurrently",
+          "path": "Tests/ConcurrencyTests.swift",
+          "line": 45,
+          "blob_sha": "b843e403db879179f06c2da50b6f4ce5a4fc29c9",
+          "source_url": "https://github.com/Alamofire/Alamofire/blob/b2d6f41fd37f4cd25e4996f89fc46bb6d2b2857e/Tests/ConcurrencyTests.swift#L45",
+          "change": "added by this fix"
+        }
+      ],
+      "theme": "b",
+      "title": "Concurrent cancellation duplicates serializer",
+      "mechanism": "Concurrent cancellation paths enqueue the same serializer and call its completion twice, double-resuming the async response continuation; track an in-flight serializer.",
+      "build_system": "SwiftPM",
+      "build_evidence": "https://github.com/Alamofire/Alamofire/blob/b2d6f41fd37f4cd25e4996f89fc46bb6d2b2857e/Package.swift",
+      "swift_tools_version": "// swift-tools-version: 6.2",
+      "expected_replay_cost": "high",
+      "cost_is_estimate": true,
+      "build_preflight": "Swift 6.2 manifest, AlamofireTests; plan for the repository HTTP fixture until verified unnecessary.",
+      "suggested_future_filter_command": "swift test --filter DataRequestConcurrencyTests.testThatDataTaskCanBeCancelledConcurrently",
+      "command_executed": false,
+      "oracle": "Attach two serializing DataTasks to one request, cancel both concurrently for 100 iterations, await responses without continuation misuse.",
+      "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
+      "parent_test_portability_and_limits": [
+        "Stress oracle, not a forced ordering or production failure rate.",
+        "Conservative high cost: shared Endpoint defaults to localhost:8080. Whether this cancellation-only test avoids a running server is unverified.",
+        "PR includes unrelated changes; isolate this test and the serializer-ownership delta.",
+        "Distinct from P11/Alamofire #3641 retry-loop cancellation."
+      ],
+      "fix_author": "jshier",
+      "fix_author_public_name": "Jon Shier",
+      "repair_commit_author": "jshier",
+      "fix_author_is_ehsan_or_akhrameev": false,
+      "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
+      "rationale": "Adds an independent checked-continuation crash caused by callback ownership. The test attaches two async serializers to one request and cancels both concurrently, exercising the serializer queue rather than a newly extracted facade. It ranks last because the oracle is stress-based and the shared endpoint helper defaults to a local HTTP fixture. Service-free execution might work for this path, but has not been tested. This differs from the ledger’s older retry-loop cancellation fix.",
+      "replay_status": "not run"
+    }
+  ],
+  "screened_out": [
+    {
+      "url": "https://github.com/pointfreeco/swift-concurrency-extras/pull/78",
+      "reason": "497 stars; below 500 despite a regression test."
+    },
+    {
+      "url": "https://github.com/duckduckgo/apple-browsers/pull/6267",
+      "reason": "287 stars; below 500 despite regression tests."
+    },
+    {
+      "url": "https://github.com/iina/iina/pull/5259",
+      "reason": "No changed test; manual reproduction is not an oracle."
+    },
+    {
+      "url": "https://github.com/signalapp/Signal-iOS/commit/a41621b76baa4b4a77f186061c6ec1e898af6060",
+      "reason": "Ensure-resume fix changes only production source."
+    },
+    {
+      "url": "https://github.com/Ranchero-Software/NetNewsWire/commit/60edd4b96ea81c76227b635deed7f1c890f83a7e",
+      "reason": "Feedly refresh fix changes only production source."
+    },
+    {
+      "url": "https://github.com/Ranchero-Software/NetNewsWire/commit/5c01af6f0ab177c836a6abe9f7b352ea55d7272a",
+      "reason": "In-flight sync-state fix changes only production source."
+    },
+    {
+      "url": "https://github.com/Dimillian/IceCubesApp/pull/2422",
+      "reason": "MainActor migration has no changed regression test; a list of test runs is insufficient."
+    },
+    {
+      "url": "https://github.com/groue/GRDB.swift/pull/1797",
+      "reason": "Cancellation-race fix changes no test."
+    },
+    {
+      "url": "https://github.com/apple/swift-async-algorithms/pull/357",
+      "reason": "New share feature, not a bug fix."
+    },
+    {
+      "url": "https://github.com/apple/swift-async-algorithms/pull/387",
+      "reason": "Share-buffering analogue, outside strict AsyncStream/AsyncThrowingStream/TaskGroup themes."
+    },
+    {
+      "url": "https://github.com/apple/swift-nio/pull/3044",
+      "reason": "Reserve outside strict checked-continuation/AsyncStream themes; blocking test has a FIXME about thread-progress hangs."
+    }
+  ],
+  "search_log": [
+    {
+      "query": "repo:swiftlang/swift-async-algorithms termination is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": null,
+      "error": "gh: Validation Failed (HTTP 422)\n"
+    },
+    {
+      "query": "repo:apple/swift-async-algorithms termination is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 2,
+      "error": null
+    },
+    {
+      "query": "repo:pointfreeco/swift-composable-architecture continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 1,
+      "error": null
+    },
+    {
+      "query": "repo:pointfreeco/swift-concurrency-extras fix is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 9,
+      "error": null
+    },
+    {
+      "query": "repo:groue/GRDB.swift cancellation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 7,
+      "error": null
+    },
+    {
+      "query": "repo:swift-server/async-http-client cancellation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 3,
+      "error": null
+    },
+    {
+      "query": "repo:mozilla-mobile/firefox-ios continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 32,
+      "error": null
+    },
+    {
+      "query": "repo:signalapp/Signal-iOS continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:dagronf/DSFQuickActionBar continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:dimillian/IceCubesApp cancellation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:Ranchero-Software/NetNewsWire async is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:iina/iina async is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 9,
+      "error": null
+    },
+    {
+      "query": "repo:apple/swift-nio continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 12,
+      "error": null
+    },
+    {
+      "query": "repo:apple/swift-async-algorithms fix is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 33,
+      "error": null
+    },
+    {
+      "query": "repo:supabase/supabase-swift continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 38,
+      "error": null
+    },
+    {
+      "query": "repo:Alamofire/Alamofire continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 2,
+      "error": null
+    },
+    {
+      "query": "repo:swift-server/swift-service-lifecycle cancellation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 5,
+      "error": null
+    },
+    {
+      "query": "repo:mozilla-mobile/firefox-ios reentrancy is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:mozilla-mobile/firefox-ios \"never resumed\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 1,
+      "error": null
+    },
+    {
+      "query": "repo:pointfreeco/swift-composable-architecture \"AsyncStream\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 2,
+      "error": null
+    },
+    {
+      "query": "repo:swiftlang/swift \"nonisolated(nonsending)\" crash is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 14,
+      "error": null
+    },
+    {
+      "query": "repo:groue/GRDB.swift \"AsyncStream\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:duckduckgo/apple-browsers \"continuation\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 86,
+      "error": null
+    },
+    {
+      "query": "repo:dimillian/IceCubesApp \"Task\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 23,
+      "error": null
+    },
+    {
+      "query": "repo:mozilla-mobile/firefox-ios \"race\" \"async\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 18,
+      "error": null
+    },
+    {
+      "query": "repo:mozilla-mobile/firefox-ios \"cancellation\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 11,
+      "error": null
+    },
+    {
+      "query": "repo:mozilla-mobile/firefox-ios \"continuation\" \"resume\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 10,
+      "error": null
+    },
+    {
+      "query": "repo:signalapp/Signal-iOS \"race\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:Ranchero-Software/NetNewsWire \"race\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:Dimillian/IceCubesApp \"race\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:pointfreeco/swift-sharing \"concurrent\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 4,
+      "error": null
+    },
+    {
+      "query": "repo:kean/Nuke \"reentrancy\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:getsentry/sentry-cocoa \"continuation\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 8,
+      "error": null
+    },
+    {
+      "query": "repo:realm/realm-swift \"AsyncStream\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:alamofire/alamofire \"cancel\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 6,
+      "error": null
+    },
+    {
+      "query": "repo:pointfreeco/swift-clocks cancellation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 0,
+      "error": null
+    },
+    {
+      "query": "repo:pointfreeco/swift-clocks continuation is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 1,
+      "error": null
+    },
+    {
+      "query": "repo:pointfreeco/swift-dependencies \"concurrent\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 4,
+      "error": null
+    },
+    {
+      "query": "repo:supabase/supabase-swift \"never\" \"continuation\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 34,
+      "error": null
+    },
+    {
+      "query": "repo:swift-server/swift-service-lifecycle \"177\" is:pr is:merged merged:2024-01-01..2026-12-24",
+      "total_results": 1,
+      "error": null
+    }
+  ],
+  "coverage_limits": [
+    "Theme a is a macro-expansion oracle; no qualifying runtime-oracle @concurrent/default-MainActor fix was established.",
+    "Firefox supplies the selected app case; inspected IINA, Signal, NetNewsWire and Ice Cubes leads failed the changed-test gate.",
+    "Replay outcomes and costs are prospective. Parent-compatible test support has not been designed or executed."
+  ],
+  "commit_searches": [
+    "repo:signalapp/Signal-iOS continuation committer-date:>=2024-01-01",
+    "repo:Ranchero-Software/NetNewsWire concurrency committer-date:>=2024-01-01",
+    "repo:Dimillian/IceCubesApp reentrancy committer-date:>=2024-01-01"
+  ]
+}

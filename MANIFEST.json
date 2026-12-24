@@ -60,6 +60,11 @@
     "bytes": 7967
   },
   {
+    "file": "SCOUTING.md",
+    "sha256": "ecdd8f4d9bdde09c19d4e26b138f60baa4b24e2b8df1a6e4278da16ea23e7336",
+    "bytes": 12128
+  },
+  {
     "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
     "sha256": "e90d9f201407832766939c5cea3d9e4daf0dc57632880273752f651d10b41a67",
     "bytes": 11348
@@ -133,6 +138,11 @@
     "file": "data/reproduction-summary.json",
     "sha256": "628c5fd527f72f32119204302143d9d8ac048b78aedeb9e98c3b5038525039c6",
     "bytes": 5251
+  },
+  {
+    "file": "data/scouting-candidates.json",
+    "sha256": "59fd8d768326a9a7ff2e6ebc026ee8dd07e0b96c86d384fa3f3a9749580a32f7",
+    "bytes": 44255
   },
   {
     "file": "data/supplemental-source-verification.json",
