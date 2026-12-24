@@ -1,0 +1,475 @@
+{
+  "case": "supabase-1578",
+  "pr_url": "https://github.com/supabase/supabase-swift/pull/1578",
+  "executor": "Ehsan Azish, by hand",
+  "runs_per_revision": 5,
+  "test_timeout_s": 180,
+  "revisions": [
+    {
+      "name": "faulty",
+      "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+      "note": "Parent sources unchanged. Only this test file differs between parent and repair under Tests/RealtimeTests; its new Gate and harness hooks use the accessToken option and wsTransport closure, both present on the parent. On the parent the access-token lookup happens inside performJoin, after joinRef is written; the repair moved it before a cancellation check. So the gate parks at a different point in the parent, which is part of what the fix changed.",
+      "setup": {
+        "overlays": [
+          {
+            "path": "Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift",
+            "from_sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+            "sha256": "7b3e4b875b0818bd3e61b43b83e00865390ce755a0cfa024f8155661b4028f1b"
+          }
+        ],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 92.77,
+        "timed_out": false,
+        "resolved": "automatic"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 11.97,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() recorded an issue at RealtimeChannelSubscriptionTests.swift:285:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() failed after 0.016 seconds with 1 issue.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.017 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 1,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 4.96,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:315:23: Expectation failed: expected error of type RealtimeError, but \"CancellationError()\" was thrown instead",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:316:5: Expectation failed: error?.kind == .channelClosedByServer",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:318:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() failed after 0.014 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.014 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.015 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 1,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.28,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:355:5: Expectation failed: h.sent(ChannelEvent.join).count == 1",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:356:5: Expectation failed: await channel.joinRef == join.ref",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:357:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() failed after 0.028 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.029 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.029 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 2,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.29,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() recorded an issue at RealtimeChannelSubscriptionTests.swift:285:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() failed after 0.015 seconds with 1 issue.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.016 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 2,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.07,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:315:23: Expectation failed: expected error of type RealtimeError, but \"CancellationError()\" was thrown instead",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:316:5: Expectation failed: error?.kind == .channelClosedByServer",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:318:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() failed after 0.016 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.016 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 2,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.32,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:355:5: Expectation failed: h.sent(ChannelEvent.join).count == 1",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:356:5: Expectation failed: await channel.joinRef == join.ref",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:357:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() failed after 0.028 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.028 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.028 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 3,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.43,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() recorded an issue at RealtimeChannelSubscriptionTests.swift:285:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() failed after 0.015 seconds with 1 issue.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.016 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 3,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.45,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:315:23: Expectation failed: expected error of type RealtimeError, but \"CancellationError()\" was thrown instead",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:316:5: Expectation failed: error?.kind == .channelClosedByServer",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:318:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() failed after 0.017 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.017 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.017 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 3,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.36,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:355:5: Expectation failed: h.sent(ChannelEvent.join).count == 1",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:356:5: Expectation failed: await channel.joinRef == join.ref",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:357:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() failed after 0.025 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.025 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.025 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 4,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.2,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() recorded an issue at RealtimeChannelSubscriptionTests.swift:285:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() failed after 0.015 seconds with 1 issue.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.016 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 4,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.15,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:315:23: Expectation failed: expected error of type RealtimeError, but \"CancellationError()\" was thrown instead",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:316:5: Expectation failed: error?.kind == .channelClosedByServer",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:318:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() failed after 0.016 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.016 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 4,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 4.99,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:355:5: Expectation failed: h.sent(ChannelEvent.join).count == 1",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:356:5: Expectation failed: await channel.joinRef == join.ref",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:357:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() failed after 0.028 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.028 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.028 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 5,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.16,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() recorded an issue at RealtimeChannelSubscriptionTests.swift:285:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() failed after 0.015 seconds with 1 issue.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.016 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 5,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.26,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:315:23: Expectation failed: expected error of type RealtimeError, but \"CancellationError()\" was thrown instead",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:316:5: Expectation failed: error?.kind == .channelClosedByServer",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() recorded an issue at RealtimeChannelSubscriptionTests.swift:318:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test serverCloseDuringStaleSubscribeStillSurfacesTypedError() failed after 0.014 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.015 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.015 seconds with 3 issues."
+          ]
+        },
+        {
+          "run": 5,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 5.08,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:355:5: Expectation failed: h.sent(ChannelEvent.join).count == 1",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:356:5: Expectation failed: await channel.joinRef == join.ref",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:357:9: Expectation failed: await channel.status == .subscribing",
+            "\udbc2\udc84  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() failed after 0.028 seconds with 3 issues.",
+            "\udbc2\udc84  Suite RealtimeChannelSubscriptionTests failed after 0.028 seconds with 3 issues.",
+            "\udbc2\udc84  Test run with 1 test in 1 suite failed after 0.028 seconds with 3 issues."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "repair",
+      "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+      "note": "",
+      "setup": {
+        "overlays": [],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 87.94,
+        "timed_out": false,
+        "resolved": "automatic"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 11.99,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.18,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.0,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.98,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.91,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.84,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.87,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.11,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.95,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.07,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.09,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.08,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "stale-failure-leaves-replacement",
+          "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.5,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "server-close-typed-error",
+          "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.7,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "cancelled-stale-never-joins",
+          "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 5.19,
+          "tests_executed": 1,
+          "issue_lines": []
+        }
+      ]
+    }
+  ],
+  "main_note": "Not run on upstream main: none of the three test names exist on main f8dc2936 (2026-12-24)."
+}

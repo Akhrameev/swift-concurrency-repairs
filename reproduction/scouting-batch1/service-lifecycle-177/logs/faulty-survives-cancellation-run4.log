@@ -1,0 +1,4 @@
+$ swift test --skip-build --filter GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$
+
+[exit=-9 timed_out=True seconds=120.01]
+

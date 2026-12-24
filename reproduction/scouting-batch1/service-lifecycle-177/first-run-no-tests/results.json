@@ -1,0 +1,396 @@
+{
+  "case": "service-lifecycle-177",
+  "pr_url": "https://github.com/swift-server/swift-service-lifecycle/pull/177",
+  "executor": "Ehsan Azish, by hand",
+  "runs_per_revision": 5,
+  "test_timeout_s": 120,
+  "revisions": [
+    {
+      "name": "faulty",
+      "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+      "note": "Parent sources unchanged. Test file taken from the repair; the repair only appends the two tests and their test-local helpers (uncancellable, OnlyCancellationWaiter), all against public API that exists on the parent.",
+      "setup": {
+        "overlays": [
+          {
+            "path": "Tests/ServiceLifecycleTests/GracefulShutdownTests.swift",
+            "from_sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+            "sha256": "a4e303ef044be4b5aff53d3518703813dcc6511fcba3aec8367e4435de2779b7"
+          }
+        ],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 46.55,
+        "timed_out": false,
+        "resolved": "automatic"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.34,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.64,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.6,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.63,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.66,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.65,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.67,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.61,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.66,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.66,
+          "tests_executed": 0,
+          "issue_lines": []
+        }
+      ]
+    },
+    {
+      "name": "repair",
+      "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+      "note": "",
+      "setup": {
+        "overlays": [],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 27.82,
+        "timed_out": false,
+        "resolved": "automatic"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.12,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.63,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.65,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.63,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.65,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.6,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.63,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.69,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.63,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.63,
+          "tests_executed": 0,
+          "issue_lines": []
+        }
+      ]
+    },
+    {
+      "name": "main",
+      "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+      "note": "Upstream main on 2026-12-24. The tests were renamed to testCancelWhenGracefulShutdownSurvives* by #181; the filter matches both names.",
+      "setup": {
+        "overlays": [],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 23.21,
+        "timed_out": false,
+        "resolved": "automatic"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.92,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.65,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.64,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.6,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.61,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.66,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.65,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.62,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.69,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "no test ran",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 1.62,
+          "tests_executed": 0,
+          "issue_lines": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "case": "service-lifecycle-177",
+  "pr_url": "https://github.com/swift-server/swift-service-lifecycle/pull/177",
+  "executor": "Ehsan Azish, by hand",
+  "runs_per_revision": 5,
+  "test_timeout_s": 120,
+  "revisions": [
+    {
+      "name": "faulty",
+      "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+      "note": "Parent sources unchanged. Test file taken from the repair; the repair only appends the two tests and their test-local helpers (uncancellable, OnlyCancellationWaiter), all against public API that exists on the parent.",
+      "setup": {
+        "overlays": [
+          {
+            "path": "Tests/ServiceLifecycleTests/GracefulShutdownTests.swift",
+            "from_sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+            "sha256": "a4e303ef044be4b5aff53d3518703813dcc6511fcba3aec8367e4435de2779b7"
+          }
+        ],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 29.88,
+        "timed_out": false,
+        "resolved": "automatic (no Package.resolved)"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "timeout",
+          "exit_code": -9,
+          "timed_out": true,
+          "wall_seconds": 120.02,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 7.69,
+          "tests_executed": 1,
+          "issue_lines": [
+            "/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:398: error: -[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown] : XCTAssertEqual failed: (\"nil\") is not equal to (\"Optional(ServiceLifecycleTests.GracefulShutdownTests.(unknown context at $10a785068).(unknown context at $10a785074).MyError())\")",
+            "Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown]' failed (5.651 seconds)."
+          ]
+        },
+        {
+          "run": 2,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "timeout",
+          "exit_code": -9,
+          "timed_out": true,
+          "wall_seconds": 120.02,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 10.14,
+          "tests_executed": 1,
+          "issue_lines": [
+            "/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:398: error: -[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown] : XCTAssertEqual failed: (\"nil\") is not equal to (\"Optional(ServiceLifecycleTests.GracefulShutdownTests.(unknown context at $109b55068).(unknown context at $109b55074).MyError())\")",
+            "Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown]' failed (5.114 seconds)."
+          ]
+        },
+        {
+          "run": 3,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "timeout",
+          "exit_code": -9,
+          "timed_out": true,
+          "wall_seconds": 120.02,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 6.94,
+          "tests_executed": 1,
+          "issue_lines": [
+            "/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:398: error: -[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown] : XCTAssertEqual failed: (\"nil\") is not equal to (\"Optional(ServiceLifecycleTests.GracefulShutdownTests.(unknown context at $10b9e9068).(unknown context at $10b9e9074).MyError())\")",
+            "Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown]' failed (4.904 seconds)."
+          ]
+        },
+        {
+          "run": 4,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "timeout",
+          "exit_code": -9,
+          "timed_out": true,
+          "wall_seconds": 120.01,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 7.01,
+          "tests_executed": 1,
+          "issue_lines": [
+            "/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:398: error: -[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown] : XCTAssertEqual failed: (\"nil\") is not equal to (\"Optional(ServiceLifecycleTests.GracefulShutdownTests.(unknown context at $10965d068).(unknown context at $10965d074).MyError())\")",
+            "Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown]' failed (5.067 seconds)."
+          ]
+        },
+        {
+          "run": 5,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "timeout",
+          "exit_code": -9,
+          "timed_out": true,
+          "wall_seconds": 120.01,
+          "tests_executed": 0,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 7.0,
+          "tests_executed": 1,
+          "issue_lines": [
+            "/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:398: error: -[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown] : XCTAssertEqual failed: (\"nil\") is not equal to (\"Optional(ServiceLifecycleTests.GracefulShutdownTests.(unknown context at $10ba9d068).(unknown context at $10ba9d074).MyError())\")",
+            "Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown]' failed (5.035 seconds)."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "repair",
+      "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+      "note": "",
+      "setup": {
+        "overlays": [],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 359.26,
+        "timed_out": false,
+        "resolved": "automatic (no Package.resolved)"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 3.29,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.41,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.38,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.46,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.55,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.57,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.59,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.53,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.87,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.45,
+          "tests_executed": 1,
+          "issue_lines": []
+        }
+      ]
+    },
+    {
+      "name": "main",
+      "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+      "note": "Upstream main on 2026-12-24. The tests were renamed to testCancelWhenGracefulShutdownSurvives* by #181; the filter matches both names.",
+      "setup": {
+        "overlays": [],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 36.35,
+        "timed_out": false,
+        "resolved": "automatic (no Package.resolved)"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 3.1,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 1,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.44,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.45,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.45,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 3.07,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.46,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.41,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.46,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-cancellation",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 2.37,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "survives-error",
+          "filter": "GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 3.42,
+          "tests_executed": 1,
+          "issue_lines": []
+        }
+      ]
+    }
+  ]
+}

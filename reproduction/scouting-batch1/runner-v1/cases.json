@@ -1,0 +1,100 @@
+{
+  "batch": "v1.2 scouting batch 1",
+  "prepared": "2026-12-24",
+  "runs_per_revision": 5,
+  "cases": [
+    {
+      "id": "service-lifecycle-177",
+      "scouting_id": "S06",
+      "theme": "c",
+      "repo_url": "https://github.com/swift-server/swift-service-lifecycle.git",
+      "pr_url": "https://github.com/swift-server/swift-service-lifecycle/pull/177",
+      "test_timeout_s": 120,
+      "revisions": [
+        {
+          "name": "faulty",
+          "sha": "3a186eae18cc7349cc33f5b67a08ad0826136561",
+          "overlay_from_sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+          "overlay_paths": ["Tests/ServiceLifecycleTests/GracefulShutdownTests.swift"],
+          "patches": [],
+          "note": "Parent sources unchanged. Test file taken from the repair; the repair only appends the two tests and their test-local helpers (uncancellable, OnlyCancellationWaiter), all against public API that exists on the parent."
+        },
+        {
+          "name": "repair",
+          "sha": "d7fe0e731499a8dcce53bf4cbbc812c8e565d3a7",
+          "overlay_paths": [],
+          "patches": []
+        },
+        {
+          "name": "main",
+          "sha": "41bfb86163f6f159a1865ec14b34c66016713fdb",
+          "overlay_paths": [],
+          "patches": [],
+          "note": "Upstream main on 2026-12-24. The tests were renamed to testCancelWhenGracefulShutdownSurvives* by #181; the filter matches both names."
+        }
+      ],
+      "tests": [
+        {"label": "survives-cancellation", "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesCancellation$"},
+        {"label": "survives-error", "filter": "GracefulShutdownTests\\.testCancel(On|When)GracefulShutdownSurvivesErrorThrown$"}
+      ]
+    },
+    {
+      "id": "supabase-1578",
+      "scouting_id": "S02",
+      "theme": "d",
+      "repo_url": "https://github.com/supabase/supabase-swift.git",
+      "pr_url": "https://github.com/supabase/supabase-swift/pull/1578",
+      "test_timeout_s": 180,
+      "revisions": [
+        {
+          "name": "faulty",
+          "sha": "ce2f5c89b724f2f96ccd316c6517c59b29a5e693",
+          "overlay_from_sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+          "overlay_paths": ["Tests/RealtimeTests/RealtimeChannelSubscriptionTests.swift"],
+          "patches": [],
+          "note": "Parent sources unchanged. Only this test file differs between parent and repair under Tests/RealtimeTests; its new Gate and harness hooks use the accessToken option and wsTransport closure, both present on the parent. On the parent the access-token lookup happens inside performJoin, after joinRef is written; the repair moved it before a cancellation check. So the gate parks at a different point in the parent, which is part of what the fix changed."
+        },
+        {
+          "name": "repair",
+          "sha": "79e5cd07af6af15296b2dd4400cd9eef00b442d5",
+          "overlay_paths": [],
+          "patches": []
+        }
+      ],
+      "tests": [
+        {"label": "stale-failure-leaves-replacement", "filter": "staleSubscribeFailureLeavesReplacementSubscribeUntouched"},
+        {"label": "server-close-typed-error", "filter": "serverCloseDuringStaleSubscribeStillSurfacesTypedError"},
+        {"label": "cancelled-stale-never-joins", "filter": "cancelledStaleSubscribeNeverJoinsAfterReconnect"}
+      ],
+      "main_note": "Not run on upstream main: none of the three test names exist on main f8dc2936 (2026-12-24)."
+    },
+    {
+      "id": "supabase-1428",
+      "scouting_id": "S01",
+      "theme": "c",
+      "repo_url": "https://github.com/supabase/supabase-swift.git",
+      "pr_url": "https://github.com/supabase/supabase-swift/pull/1428",
+      "test_timeout_s": 180,
+      "revisions": [
+        {
+          "name": "faulty",
+          "sha": "ede22108bae44575efe8ab1e8b881a2a80837f89",
+          "overlay_from_sha": "eca66a265c38b97a37e3101f6166d4f019b5e156",
+          "overlay_paths": ["Tests/AuthTests/AuthClientTests.swift"],
+          "patches": ["patches/supabase-1428-parent-listenerCount-observational.patch"],
+          "note": "Production behaviour unchanged. The patch adds the repair's read-only listenerCount accessor (EventEmitter, 4 lines, byte-identical to the repair hunk). The test's FIRST expectation (count == 1 right after creating the stream) fails on the parent by construction, because registration is deferred to a Task. The leak itself is shown only by the SECOND expectation (count == 0 after cancel). Read which expectation failed, not just pass/fail."
+        },
+        {
+          "name": "repair",
+          "sha": "eca66a265c38b97a37e3101f6166d4f019b5e156",
+          "overlay_paths": [],
+          "patches": []
+        }
+      ],
+      "tests": [
+        {"label": "removes-listener-when-cancelled-early", "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns"}
+      ],
+      "main_note": "Not run on upstream main: the test name does not exist on main f8dc2936 (2026-12-24)."
+    }
+  ]
+}

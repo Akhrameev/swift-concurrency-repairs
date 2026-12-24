@@ -62,7 +62,7 @@
       "cost_is_estimate": true,
       "build_preflight": "Swift 6.4 manifest; focused mocked AuthTests, not IntegrationTests.",
       "suggested_future_filter_command": "swift test --filter authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
-      "command_executed": false,
+      "command_executed": true,
       "oracle": "Assert listenerCount is 1 synchronously after stream creation, cancel its consumer, then assert 0 after yielding on a controlled serial executor.",
       "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
       "parent_test_portability_and_limits": [
@@ -75,7 +75,19 @@
       "fix_author_is_ehsan_or_akhrameev": false,
       "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
       "rationale": "Best first replay for actual AsyncStream termination ownership: the added test asserts both registration and removal counts rather than inferring cleanup from process exit. The production diff moves listener attachment and onTermination out of an unstructured Task, directly targeting the early-cancellation window. SwiftPM and mocked auth avoid a Supabase service. The parent needs the new read-only listener-count hook as test support; preserve its faulty registration order.",
-      "replay_status": "not run"
+      "replay_status": "leak not reproduced",
+      "replay": {
+        "date": "2026-12-24",
+        "executor": "Ehsan Azish, by hand",
+        "environment": "Mac13,1 (Apple M1 Max), macOS 27.3 (26C62), Xcode 27.3 (27C47), Apple Swift 6.4.4",
+        "artifacts": "reproduction/scouting-batch1/supabase-1428/",
+        "runs_per_revision": 5,
+        "faulty_parent": "failed 5/5, only at line 81 (synchronous-registration precondition, fails by construction); leak check at line 90 passed 5/5",
+        "repair": "passed 5/5",
+        "upstream_main": "not run: test name absent on main f8dc2936",
+        "parent_changes": "repair test file + repair's read-only listenerCount accessor (byte-identical hunk)",
+        "conclusion": "test demonstrates the registration-timing change, not the described leak; not an illustrative case"
+      }
     },
     {
       "id": "S02",
@@ -128,7 +140,7 @@
       "cost_is_estimate": true,
       "build_preflight": "Swift 6.4 manifest; an in-memory transport and SignalingTestClock.",
       "suggested_future_filter_command": "swift test --filter RealtimeChannelSubscriptionTests",
-      "command_executed": false,
+      "command_executed": true,
       "oracle": "Gate the first join, reset/reconnect and start a replacement, then release the stale attempt; assert replacement subscription and the intended typed error.",
       "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
       "parent_test_portability_and_limits": [
@@ -141,7 +153,20 @@
       "fix_author_is_ehsan_or_akhrameev": false,
       "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
       "rationale": "This is the strongest new actor-reentrancy story: actor serialization does not prevent an older suspended operation from resuming into a newer operation’s state. The fix checks task identity in catch and cancellation after awaited lookups. Added tests park the old attempt while a replacement starts. The in-memory socket and test clock keep expected replay cost low. Use the merged test names, because the PR description retains an older state-manager name.",
-      "replay_status": "not run"
+      "replay_status": "reproduced",
+      "replay": {
+        "date": "2026-12-24",
+        "executor": "Ehsan Azish, by hand",
+        "environment": "Mac13,1 (Apple M1 Max), macOS 27.3 (26C62), Xcode 27.3 (27C47), Apple Swift 6.4.4",
+        "artifacts": "reproduction/scouting-batch1/supabase-1578/",
+        "runs_per_revision": 5,
+        "faulty_parent": "all three added tests failed 5/5 at the same expectations (lines 285; 315, 316, 318; 355, 356, 357)",
+        "repair": "all three tests passed 5/5",
+        "upstream_main": "not run: test names absent on main f8dc2936",
+        "parent_changes": "repair test file only; production source unchanged",
+        "proposed_case_id": "I05",
+        "promotion": "pending second-author review on v1.2"
+      }
     },
     {
       "id": "S03",
@@ -274,7 +299,8 @@
       "fix_author_is_ehsan_or_akhrameev": false,
       "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
       "rationale": "This fills the Swift 6.2 semantics theme without counting a warning cleanup or a Sendable-only patch. The macro dropped the execution-isolation specifier from forwarding methods; three new expansion snapshots directly detect that loss. Keep the claim narrow: code-generation tests do not trace runtime actor scheduling. The canImport guard is a replay trap, and the pinned manifest needs Swift 6.4 even though nonsending originated in 6.2.",
-      "replay_status": "not run"
+      "replay_status": "deprioritized",
+      "deprioritized_reason": "macro-expansion snapshot oracle; no runtime behaviour to replay"
     },
     {
       "id": "S05",
@@ -395,7 +421,7 @@
       "cost_is_estimate": true,
       "build_preflight": "Swift 5.7 manifest; focused ServiceLifecycleTests, no external service.",
       "suggested_future_filter_command": "swift test --filter GracefulShutdownTests.testCancelOnGracefulShutdownSurvives",
-      "command_executed": false,
+      "command_executed": true,
       "oracle": "Cancel a group whose operation observes cancellation but finishes after an uncancellable delay; require completion and preservation of MyError.",
       "oracle_evidence": "changed test diff and pinned repair source inspected; replay not executed",
       "parent_test_portability_and_limits": [
@@ -408,7 +434,21 @@
       "fix_author_is_ehsan_or_akhrameev": false,
       "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
       "rationale": "Adds structured-concurrency coverage after the first theme pass: task-group cancellation must not discard an operation’s eventual result or replace its error with the watcher’s cancellation. Both added tests have clear completion/error outcomes and use a short uncancellable delay. This is a low-cost SwiftPM candidate with a simpler toolchain than the newer streaming package. Bound any later replay externally because a pre-fix hang is an expected possibility.",
-      "replay_status": "not run"
+      "replay_status": "reproduced",
+      "replay": {
+        "date": "2026-12-24",
+        "executor": "Ehsan Azish, by hand",
+        "environment": "Mac13,1 (Apple M1 Max), macOS 27.3 (26C62), Xcode 27.3 (27C47), Apple Swift 6.4.4",
+        "artifacts": "reproduction/scouting-batch1/service-lifecycle-177/",
+        "runs_per_revision": 5,
+        "faulty_parent": "survives-cancellation hung 5/5 (killed at 120 s); survives-error failed 5/5 (thrown error not MyError, line 398)",
+        "repair": "both tests passed 5/5",
+        "upstream_main": "41bfb861: both tests (renamed testCancelWhen...) passed 5/5",
+        "parent_changes": "repair test file only; production source unchanged",
+        "first_attempt": "filter used '.' separator; no test ran in 30 invocations; recorded as 'no test ran'; filter corrected and rerun",
+        "proposed_case_id": "I06",
+        "promotion": "pending second-author review on v1.2"
+      }
     },
     {
       "id": "S07",
@@ -519,7 +559,8 @@
       "fix_author_is_ehsan_or_akhrameev": false,
       "coauthor_check_scope": "PR author, linked repair author and public author profile; no alternate identities inferred",
       "rationale": "Adds an independent checked-continuation crash caused by callback ownership. The test attaches two async serializers to one request and cancels both concurrently, exercising the serializer queue rather than a newly extracted facade. It ranks last because the oracle is stress-based and the shared endpoint helper defaults to a local HTTP fixture. Service-free execution might work for this path, but has not been tested. This differs from the ledger’s older retry-loop cancellation fix.",
-      "replay_status": "not run"
+      "replay_status": "deprioritized",
+      "deprioritized_reason": "stress-based oracle with possible local HTTP fixture; high cost for weak signal"
     }
   ],
   "screened_out": [

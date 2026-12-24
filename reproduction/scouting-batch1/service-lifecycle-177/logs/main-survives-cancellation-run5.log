@@ -1,0 +1,21 @@
+$ swift test --skip-build --filter GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesCancellation$
+Test Suite 'Selected tests' started at 2026-12-24 11:24:29.591.
+Test Suite 'UnixSignalsTests.xctest' started at 2026-12-24 11:24:29.592.
+Test Suite 'UnixSignalsTests.xctest' passed at 2026-12-24 11:24:29.592.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 11:24:29.592.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.002) seconds
+Test Suite 'Selected tests' started at 2026-12-24 11:24:29.708.
+Test Suite 'ServiceLifecycleTests.xctest' started at 2026-12-24 11:24:29.709.
+Test Suite 'GracefulShutdownTests' started at 2026-12-24 11:24:29.709.
+Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelWhenGracefulShutdownSurvivesCancellation]' started.
+Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelWhenGracefulShutdownSurvivesCancellation]' passed (0.517 seconds).
+Test Suite 'GracefulShutdownTests' passed at 2026-12-24 11:24:30.227.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.517 (0.517) seconds
+Test Suite 'ServiceLifecycleTests.xctest' passed at 2026-12-24 11:24:30.227.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.517 (0.518) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 11:24:30.227.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.517 (0.519) seconds
+
+[exit=0 timed_out=False seconds=2.37]
+

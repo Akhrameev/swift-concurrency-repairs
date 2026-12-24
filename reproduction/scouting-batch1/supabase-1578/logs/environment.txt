@@ -1,0 +1,9 @@
+date_utc: 2026-12-24T07:46:33Z
+sw_vers: ProductName:		macOS | ProductVersion:		27.3 | BuildVersion:		26C62
+xcodebuild: Xcode 27.3 | Build version 27C47
+swift: swift-driver version: 1.168.6 Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3) | Target: arm64-apple-macosx27.3.0
+uname: Darwin 27.3.0 arm64
+hw.model: Mac13,1
+cpu: Apple M1 Max
+hw.memsize: 34359738368
+git: git version 2.54.0 (Apple Git-157)

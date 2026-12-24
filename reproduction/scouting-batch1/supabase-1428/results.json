@@ -1,0 +1,193 @@
+{
+  "case": "supabase-1428",
+  "pr_url": "https://github.com/supabase/supabase-swift/pull/1428",
+  "executor": "Ehsan Azish, by hand",
+  "runs_per_revision": 5,
+  "test_timeout_s": 180,
+  "revisions": [
+    {
+      "name": "faulty",
+      "sha": "ede22108bae44575efe8ab1e8b881a2a80837f89",
+      "note": "Production behaviour unchanged. The patch adds the repair's read-only listenerCount accessor (EventEmitter, 4 lines, byte-identical to the repair hunk). The test's FIRST expectation (count == 1 right after creating the stream) fails on the parent by construction, because registration is deferred to a Task. The leak itself is shown only by the SECOND expectation (count == 0 after cancel). Read which expectation failed, not just pass/fail.",
+      "setup": {
+        "overlays": [
+          {
+            "path": "Tests/AuthTests/AuthClientTests.swift",
+            "from_sha": "eca66a265c38b97a37e3101f6166d4f019b5e156",
+            "sha256": "86a2b6bdad36b43b0466a0e651cb375ba1294a0d972ea1e8b8fba064ed6fbeab"
+          }
+        ],
+        "patches": [
+          {
+            "patch": "patches/supabase-1428-parent-listenerCount-observational.patch",
+            "sha256": "9ba35a0f6ef78faae52810ec172b37672f270bcefdc33d1308392c2fd594eddf"
+          }
+        ]
+      },
+      "build": {
+        "ok": true,
+        "seconds": 85.0,
+        "resolved": "forced from Package.resolved"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 9.52,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() recorded an issue at AuthClientTests.swift:81:27: Issue recorded",
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() failed after 0.096 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthClientTests failed after 0.096 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthMockerTests failed after 0.096 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 2 suites failed after 0.097 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 2,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 4.27,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() recorded an issue at AuthClientTests.swift:81:27: Issue recorded",
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() failed after 0.010 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthClientTests failed after 0.010 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthMockerTests failed after 0.010 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 2 suites failed after 0.010 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 3,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 4.19,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() recorded an issue at AuthClientTests.swift:81:27: Issue recorded",
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() failed after 0.009 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthClientTests failed after 0.009 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthMockerTests failed after 0.009 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 2 suites failed after 0.010 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 4,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 4.21,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() recorded an issue at AuthClientTests.swift:81:27: Issue recorded",
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() failed after 0.009 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthClientTests failed after 0.009 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthMockerTests failed after 0.009 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 2 suites failed after 0.009 seconds with 1 issue."
+          ]
+        },
+        {
+          "run": 5,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "failed",
+          "exit_code": 1,
+          "timed_out": false,
+          "wall_seconds": 4.32,
+          "tests_executed": 1,
+          "issue_lines": [
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() recorded an issue at AuthClientTests.swift:81:27: Issue recorded",
+            "\udbc2\udc84  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() failed after 0.011 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthClientTests failed after 0.012 seconds with 1 issue.",
+            "\udbc2\udc84  Suite AuthMockerTests failed after 0.012 seconds with 1 issue.",
+            "\udbc2\udc84  Test run with 1 test in 2 suites failed after 0.012 seconds with 1 issue."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "repair",
+      "sha": "eca66a265c38b97a37e3101f6166d4f019b5e156",
+      "note": "",
+      "setup": {
+        "overlays": [],
+        "patches": []
+      },
+      "build": {
+        "ok": true,
+        "seconds": 86.88,
+        "resolved": "forced from Package.resolved"
+      },
+      "runs": [
+        {
+          "run": 1,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 9.44,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 2,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.65,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 3,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.69,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 4,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.44,
+          "tests_executed": 1,
+          "issue_lines": []
+        },
+        {
+          "run": 5,
+          "test": "removes-listener-when-cancelled-early",
+          "filter": "authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns",
+          "status": "passed",
+          "exit_code": 0,
+          "timed_out": false,
+          "wall_seconds": 4.26,
+          "tests_executed": 1,
+          "issue_lines": []
+        }
+      ]
+    }
+  ],
+  "main_note": "Not run on upstream main: the test name does not exist on main f8dc2936 (2026-12-24)."
+}

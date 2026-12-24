@@ -1,0 +1,999 @@
+$ swift build --force-resolved-versions --build-tests
+Fetching https://github.com/pointfreeco/swift-custom-dump
+Fetching https://github.com/apple/swift-log.git from cache
+Fetching https://github.com/pointfreeco/xctest-dynamic-overlay
+Fetching https://github.com/apple/swift-http-types
+Fetching https://github.com/pointfreeco/swift-clocks
+Fetching https://github.com/21-DOT-DEV/swift-secp256k1.git
+Fetching https://github.com/apple/swift-crypto.git
+Fetched https://github.com/apple/swift-log.git from cache (0.07s)
+Fetching https://github.com/apple/swift-asn1.git
+[1/1857] Fetching swift-clocks
+[150/7545] Fetching swift-clocks, swift-custom-dump
+[915/26895] Fetching swift-clocks, swift-custom-dump, swift-crypto
+[972/29622] Fetching swift-clocks, swift-custom-dump, swift-crypto, xctest-dynamic-overlay
+[2140/42709] Fetching swift-clocks, swift-custom-dump, swift-crypto, xctest-dynamic-overlay, swift-secp256k1
+[4267/44896] Fetching swift-clocks, swift-custom-dump, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-asn1
+[10182/46952] Fetching swift-clocks, swift-custom-dump, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-asn1, swift-http-types
+Fetched https://github.com/pointfreeco/swift-custom-dump (1.28s)
+[6062/41264] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-asn1, swift-http-types
+Fetching https://github.com/pointfreeco/swift-macro-testing
+Fetched https://github.com/apple/swift-http-types (1.49s)
+[11120/39208] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-asn1
+Fetched https://github.com/apple/swift-asn1.git (1.40s)
+[10225/37021] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1
+Fetching https://github.com/pointfreeco/swift-concurrency-extras
+Fetching https://github.com/WeTransfer/Mocker
+[30741/38023] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-macro-testing
+[33444/39156] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-macro-testing, swift-concurrency-extras
+Fetched https://github.com/pointfreeco/swift-macro-testing (1.19s)
+[35752/38154] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-concurrency-extras
+[36328/40067] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, swift-concurrency-extras, mocker
+Fetching https://github.com/pointfreeco/swift-snapshot-testing
+Fetched https://github.com/pointfreeco/swift-concurrency-extras (1.20s)
+[38016/38934] Fetching swift-clocks, swift-crypto, xctest-dynamic-overlay, swift-secp256k1, mocker
+Fetched https://github.com/21-DOT-DEV/swift-secp256k1.git (2.77s)
+Fetched https://github.com/apple/swift-crypto.git (2.77s)
+Fetched https://github.com/pointfreeco/xctest-dynamic-overlay (2.77s)
+Fetched https://github.com/pointfreeco/swift-clocks (2.77s)
+Fetching https://github.com/swiftlang/swift-syntax
+Fetched https://github.com/WeTransfer/Mocker (1.25s)
+[1/16661] Fetching swift-snapshot-testing
+[2/99509] Fetching swift-snapshot-testing, swift-syntax
+Fetched https://github.com/pointfreeco/swift-snapshot-testing (4.37s)
+Fetched https://github.com/swiftlang/swift-syntax (4.37s)
+Creating working copy for https://github.com/pointfreeco/swift-clocks
+Creating working copy for https://github.com/apple/swift-crypto.git
+Creating working copy for https://github.com/21-DOT-DEV/swift-secp256k1.git
+Creating working copy for https://github.com/apple/swift-log.git
+Creating working copy for https://github.com/pointfreeco/swift-concurrency-extras
+Creating working copy for https://github.com/pointfreeco/xctest-dynamic-overlay
+Creating working copy for https://github.com/pointfreeco/swift-custom-dump
+Creating working copy for https://github.com/apple/swift-asn1.git
+Creating working copy for https://github.com/pointfreeco/swift-macro-testing
+Working copy of https://github.com/pointfreeco/swift-clocks resolved at 1.1.1
+Creating working copy for https://github.com/apple/swift-http-types
+Working copy of https://github.com/pointfreeco/swift-concurrency-extras resolved at 1.4.3
+Creating working copy for https://github.com/WeTransfer/Mocker
+Working copy of https://github.com/pointfreeco/xctest-dynamic-overlay resolved at 1.13.1
+Creating working copy for https://github.com/pointfreeco/swift-snapshot-testing
+Working copy of https://github.com/pointfreeco/swift-custom-dump resolved at 1.7.3
+Working copy of https://github.com/apple/swift-log.git resolved at 1.16.1
+Creating working copy for https://github.com/swiftlang/swift-syntax
+Working copy of https://github.com/pointfreeco/swift-macro-testing resolved at 0.7.0
+Working copy of https://github.com/apple/swift-asn1.git resolved at 1.3.1
+Working copy of https://github.com/apple/swift-http-types resolved at 1.3.1
+Working copy of https://github.com/pointfreeco/swift-snapshot-testing resolved at 1.19.6
+Working copy of https://github.com/apple/swift-crypto.git resolved at 5.0.1
+Working copy of https://github.com/swiftlang/swift-syntax resolved at 604.0.0
+Working copy of https://github.com/21-DOT-DEV/swift-secp256k1.git resolved at 0.23.2
+Working copy of https://github.com/WeTransfer/Mocker resolved at 3.0.2
+error: an out-of-date resolved file was detected at /RESEARCH_ROOT/trees/supabase-1578/faulty/Package.resolved, which is not allowed when automatic dependency resolution is disabled; please make sure to update the file to reflect the changes in dependencies. Running resolver because the following dependencies were added: 'swift-issue-reporting' (https://github.com/pointfreeco/swift-issue-reporting)
+
+[exit=1 timed_out=False seconds=21.43]
+
+$ swift build --build-tests
+Updating https://github.com/WeTransfer/Mocker
+Updating https://github.com/apple/swift-http-types
+Updating https://github.com/pointfreeco/swift-clocks
+Updating https://github.com/apple/swift-asn1.git
+Updating https://github.com/pointfreeco/swift-snapshot-testing
+Updating https://github.com/apple/swift-crypto.git
+Updating https://github.com/apple/swift-log.git
+Updated https://github.com/apple/swift-crypto.git (0.76s)
+Updated https://github.com/apple/swift-log.git (0.78s)
+Updating https://github.com/21-DOT-DEV/swift-secp256k1.git
+Updating https://github.com/pointfreeco/swift-custom-dump
+Updated https://github.com/apple/swift-http-types (0.93s)
+Updated https://github.com/apple/swift-asn1.git (0.95s)
+Updated https://github.com/pointfreeco/swift-snapshot-testing (0.95s)
+Updated https://github.com/pointfreeco/swift-clocks (0.95s)
+Updated https://github.com/WeTransfer/Mocker (0.95s)
+Updating https://github.com/pointfreeco/swift-concurrency-extras
+Fetching https://github.com/pointfreeco/swift-issue-reporting
+Updating https://github.com/swiftlang/swift-syntax
+Updating https://github.com/pointfreeco/swift-macro-testing
+Updated https://github.com/pointfreeco/swift-custom-dump (0.74s)
+Updated https://github.com/pointfreeco/swift-concurrency-extras (0.61s)
+Updated https://github.com/21-DOT-DEV/swift-secp256k1.git (0.83s)
+[1/6183] Fetching swift-issue-reporting
+Updated https://github.com/pointfreeco/swift-macro-testing (2.03s)
+Updated https://github.com/swiftlang/swift-syntax (2.03s)
+Fetched https://github.com/pointfreeco/swift-issue-reporting (2.04s)
+Computing version for https://github.com/21-DOT-DEV/swift-secp256k1.git
+Computed https://github.com/21-DOT-DEV/swift-secp256k1.git at 0.23.2 (3.85s)
+Computing version for https://github.com/WeTransfer/Mocker
+Computed https://github.com/WeTransfer/Mocker at 3.0.2 (0.73s)
+Computing version for https://github.com/pointfreeco/swift-snapshot-testing
+Computed https://github.com/pointfreeco/swift-snapshot-testing at 1.19.6 (0.63s)
+Computing version for https://github.com/pointfreeco/swift-macro-testing
+Computed https://github.com/pointfreeco/swift-macro-testing at 0.7.0 (0.63s)
+Computing version for https://github.com/pointfreeco/swift-custom-dump
+Computed https://github.com/pointfreeco/swift-custom-dump at 1.7.3 (0.68s)
+Computing version for https://github.com/pointfreeco/swift-concurrency-extras
+Computed https://github.com/pointfreeco/swift-concurrency-extras at 1.4.3 (0.59s)
+Computing version for https://github.com/pointfreeco/swift-clocks
+Computed https://github.com/pointfreeco/swift-clocks at 1.1.1 (0.59s)
+Computing version for https://github.com/apple/swift-log.git
+Computed https://github.com/apple/swift-log.git at 1.16.1 (0.59s)
+Computing version for https://github.com/swiftlang/swift-syntax
+Computed https://github.com/swiftlang/swift-syntax at 604.0.0 (0.82s)
+Computing version for https://github.com/apple/swift-http-types.git
+Computed https://github.com/apple/swift-http-types.git at 1.3.1 (0.72s)
+Computing version for https://github.com/apple/swift-crypto.git
+Computed https://github.com/apple/swift-crypto.git at 5.0.1 (0.81s)
+Computing version for https://github.com/apple/swift-asn1.git
+Computed https://github.com/apple/swift-asn1.git at 1.3.1 (0.69s)
+Computing version for https://github.com/pointfreeco/swift-issue-reporting
+Computed https://github.com/pointfreeco/swift-issue-reporting at 2.1.2 (0.76s)
+Removing https://github.com/pointfreeco/xctest-dynamic-overlay
+Creating working copy for https://github.com/pointfreeco/swift-issue-reporting
+Working copy of https://github.com/pointfreeco/swift-issue-reporting resolved at 2.1.2
+warning: 'faulty': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/IntegrationTests/supabase-secure-email-change/supabase/config.toml
+Building for debugging...
+[Computing dependencies]
+[Provisioning 3 / 99]
+[Pre-planning 1 / 2314]
+[Planning 1679 / 2314]
+[Planning deferred tasks]
+[Constructing 1516 / 5160]
+[31 / 1150] TestHelpers
+[432 / 1150] Crypto
+[517 / 1150] Supabase_Helpers
+[521 / 1150]
+[537 / 1179] Mocker
+[543 / 1195]
+[545 / 1195]
+[547 / 1208] SwiftSyntax604
+[549 / 1208] _SwiftSyntaxGenericTestSupport
+[563 / 1235] Logging
+[565 / 1258] SwiftSyntax603
+[599 / 1258]
+[611 / 1300]
+[621 / 1324]
+[632 / 1324]
+[635 / 1324]
+[641 / 1381]
+[645 / 1381]
+[657 / 1411]
+[671 / 1411] SwiftSyntax604
+[684 / 1411]
+[692 / 1412]
+[694 / 1412] libsecp256k1
+[695 / 1412]
+[696 / 1414] SwiftSyntax
+[697 / 1424]
+[698 / 1424]
+[705 / 1424] HTTPTypes
+[712 / 1424]
+[718 / 1424] HTTPTypes
+[728 / 1424]
+[731 / 1424] Logging
+[738 / 1424]
+[741 / 1424] SwiftSyntax
+[743 / 1424]
+[746 / 1424]
+[747 / 1424]
+[750 / 1424]
+[753 / 1424]
+[755 / 1424]
+[757 / 1424]
+[759 / 1424]
+[762 / 1424]
+[765 / 1424] Logging
+[767 / 1424]
+[770 / 1424] Logging
+[772 / 1424] Logging-product
+[783 / 1424] SwiftSyntax-product
+[786 / 1424] HTTPTypes
+[788 / 1424] Logging
+[791 / 1424] HTTPTypes
+[794 / 1424] ConcurrencyExtras
+[796 / 1424]
+[798 / 1424] ConcurrencyExtras
+[809 / 1424]
+[812 / 1424] IssueReporting
+[820 / 1424]
+[823 / 1424] P256K
+[832 / 1424] P256K
+[835 / 1424] P256K
+[838 / 1424]
+[841 / 1424] Crypto
+[847 / 1424]
+[850 / 1424] P256K
+[851 / 1424]
+[851 / 1424] P256K
+[858 / 1424] IssueReporting
+[859 / 1424]
+[861 / 1424]
+[863 / 1424]
+[865 / 1424]
+[867 / 1424] IssueReporting-product
+[871 / 1424] IssueReporting
+[875 / 1424]
+[883 / 1424] Crypto-product
+[885 / 1424] Crypto-product
+[889 / 1424] Mocker
+[893 / 1424] SnapshotTesting
+[896 / 1424] SnapshotTesting
+[897 / 1424] SnapshotTesting
+[898 / 1424] Mocker
+[909 / 1424] Mocker
+[911 / 1424] SnapshotTesting-product
+[912 / 1424] Mocker
+[914 / 1424] SnapshotTesting-product
+[920 / 1424] Mocker-product
+[923 / 1424] ConcurrencyExtras
+[924 / 1424] ConcurrencyExtras-product
+[930 / 1424] Mocker
+[937 / 1425] Logging
+[940 / 1426] ConcurrencyExtras
+[949 / 1430] SwiftDiagnostics
+[956 / 1452] SwiftParser
+[957 / 1459] SwiftBasicFormat
+[962 / 1459] HTTPTypesFoundation
+[965 / 1465] SwiftDiagnostics
+[972 / 1465] SwiftBasicFormat
+[979 / 1504] HTTPTypesFoundation
+[980 / 1504] SwiftParser
+[996 / 1504]
+[1004 / 1504]
+[1006 / 1504] SwiftParser-product
+[1014 / 1535]
+[1018 / 1535]
+[1021 / 1535]
+[1025 / 1535]
+[1027 / 1535] SwiftIDEUtils
+[1032 / 1535]
+[1037 / 1535] SwiftBasicFormat
+[1045 / 1535] SwiftBasicFormat
+[1049 / 1535] HTTPTypesFoundation
+[1056 / 1535] SwiftParser
+[1060 / 1537] SwiftParser
+[1063 / 1539] HTTPTypesFoundation
+[1065 / 1539] SwiftParserDiagnostics
+[1073 / 1570] SwiftIDEUtils
+[1076 / 1570] SwiftOperators
+[1087 / 1581] SwiftParserDiagnostics
+[1104 / 1581] SwiftOperators
+[1109 / 1581] SwiftOperators
+[1113 / 1581] Clocks
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Sources/Helpers/Logger/OSLogHandler.swift:12:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m10 |[0;0m   import OSLog
+[0;36m11 |[0;0m 
+[0;36m12 |[0;0m   struct OSLogHandler: LogHandler {
+   [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m13 |[0;0m     private let osLogger: os.Logger
+[0;36m14 |[0;0m 
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1129 / 1581] SwiftIDEUtils
+[1134 / 1581] SwiftParserDiagnostics
+[1138 / 1581] SwiftIDEUtils
+[1146 / 1581] CustomDump
+[1152 / 1581] Helpers
+[1156 / 1581] CustomDump
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Sources/Helpers/Logger/OSLogHandler.swift:12:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m10 |[0;0m   import OSLog
+[0;36m11 |[0;0m 
+[0;36m12 |[0;0m   struct OSLogHandler: LogHandler {
+   [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m13 |[0;0m     private let osLogger: os.Logger
+[0;36m14 |[0;0m 
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1161 / 1581] CustomDump-product
+[1163 / 1581] SnapshotTestingCustomDump
+[1166 / 1581] Clocks
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Sources/Helpers/HTTP/ClientTransport.swift:8:9: [1;33mwarning: [1;39mpackage import of 'Foundation' was not used in package declarations[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+ [0;36m6 |[0;0m //
+ [0;36m7 |[0;0m 
+ [0;36m8 |[0;0m package import Foundation
+   [0;36m|[0;0m         `- [1;33mwarning: [1;39mpackage import of 'Foundation' was not used in package declarations[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+ [0;36m9 |[0;0m public import HTTPTypes
+[0;36m10 |[0;0m 
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1168 / 1581] Helpers
+[1175 / 1581] SwiftIDEUtils
+[1178 / 1583]
+[1183 / 1588] SwiftSyntaxBuilder
+[1187 / 1599] SwiftSyntaxBuilder
+[1188 / 1599] SwiftSyntaxBuilder
+[1197 / 1621] Functions
+[1198 / 1632] SwiftSyntaxBuilder
+[1200 / 1643] SwiftSyntaxBuilder-product
+[1210 / 1643] SwiftSyntaxBuilder
+[1214 / 1655] PostgREST
+[1223 / 1676] Storage
+[1234 / 1676] SwiftIfConfig
+[1245 / 1676] Storage-product
+[1249 / 1676] Storage-product
+[1253 / 1676]
+[1258 / 1676] Realtime
+[1267 / 1676] Realtime
+[1270 / 1676] Realtime-product
+[1272 / 1676] Realtime
+[1274 / 1676] Realtime
+[1275 / 1676] PostgREST
+[1278 / 1676]
+[1280 / 1676] PostgREST
+[1284 / 1676] SnapshotTestingCustomDump
+[1285 / 1676] SnapshotTestingCustomDump
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Sources/Realtime/RealtimeJoinConfig.swift:8:9: [1;33mwarning: [1;39mpackage import of 'Foundation' was not used in package declarations[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m6 |[0;0m //
+  [0;36m7 |[0;0m 
+  [0;36m8 |[0;0m package import Foundation
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39mpackage import of 'Foundation' was not used in package declarations[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m9 |[0;0m 
+ [0;36m10 |[0;0m struct RealtimeJoinPayload: Encodable {
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1289 / 1676] PostgREST-product
+[1298 / 1676] SnapshotTestingCustomDump
+[1303 / 1676] Functions
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Sources/Functions/FunctionsError.swift:8:8: [1;33mwarning: [1;39mpublic import of 'Foundation' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m6 |[0;0m //
+  [0;36m7 |[0;0m 
+  [0;36m8 |[0;0m public import Foundation
+    [0;36m|[0;0m        `- [1;33mwarning: [1;39mpublic import of 'Foundation' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m9 |[0;0m public import Helpers
+ [0;36m10 |[0;0m 
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1306 / 1676] Realtime
+[1315 / 1676] Supabase
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Sources/Functions/FunctionResponse.swift:10:8: [1;33mwarning: [1;39mpublic import of 'Helpers' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+ [0;36m8 |[0;0m public import Foundation
+ [0;36m9 |[0;0m public import HTTPTypes
+[0;36m10 |[0;0m public import Helpers
+   [0;36m|[0;0m        `- [1;33mwarning: [1;39mpublic import of 'Helpers' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+[0;36m11 |[0;0m 
+[0;36m12 |[0;0m /// The buffered answer to an invocation: the status, every header and the body.
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1319 / 1676] Functions
+[1323 / 1676] Functions
+[1327 / 1676] PostgREST
+[1330 / 1678]
+[1334 / 1679]
+[1336 / 1679] SnapshotTestingCustomDump
+[1336 / 1679] Auth
+[1343 / 1690] SwiftIfConfig
+[1344 / 1690] SwiftIfConfig
+[1349 / 1690] SwiftIfConfig
+[1358 / 1698] Supabase
+[1362 / 1698] SwiftIfConfig
+[1364 / 1702] SwiftSyntaxMacros
+[1372 / 1713] Supabase
+[1381 / 1713] SwiftSyntaxMacros
+[1392 / 1714]
+[1403 / 1715] SwiftSyntaxMacros
+[1403 / 1715] SwiftSyntaxMacroExpansion
+[1412 / 1725] SwiftSyntaxMacroExpansion
+[1415 / 1725] SwiftSyntaxMacroExpansion
+[1425 / 1727] Auth-product
+[1433 / 1728]
+[1433 / 1728] SwiftSyntaxMacroExpansion
+[1435 / 1730] SwiftCompilerPluginMessageHandling
+[1443 / 1769] SwiftSyntaxMacrosGenericTestSupport
+[1445 / 1769] SwiftSyntaxMacrosGenericTestSupport
+[1456 / 1769] SwiftSyntaxMacrosGenericTestSupport
+[1469 / 1774] SwiftCompilerPluginMessageHandling
+[1472 / 1774]
+[1474 / 1774]
+[1478 / 1774] SwiftCompilerPlugin
+[1486 / 1776]
+[1494 / 1778] TestHelpers
+[1503 / 1778] SwiftCompilerPlugin
+[1510 / 1778] TestHelpers
+[1513 / 1782] TestHelpers
+[1524 / 1783]
+[1546 / 1784]
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Sources/TestHelpers/FakeRealtimeServer.swift:247:9: [1;33mwarning: [1;39munstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task\NoUseUnstructuredThrowingTask]8;;\]
+[0;36m245 |[0;0m       guard let reply else { return }
+[0;36m246 |[0;0m       if delay > .zero {
+[0;36m247 |[0;0m         Task {
+    [0;36m|[0;0m         |- [1;33mwarning: [1;39munstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task\NoUseUnstructuredThrowingTask]8;;\]
+    [0;36m|[0;0m         `- [1;39mnote: [1;39mto silence this warning, handle the error inside the task, or store/discard the task value explicitly[0;0m
+[0;36m248 |[0;0m           try await clock.sleep(for: delay)
+[0;36m249 |[0;0m           push(reply)
+
+[#NoUseUnstructuredThrowingTask]: <https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task>
+[1547 / 1784] TestHelpers
+[1555 / 1793] TestHelpers
+[1561 / 1802] TestHelpers
+[1572 / 1802] PostgrestMacrosPlugin
+[1578 / 1802]
+[1602 / 1806] SwiftSyntaxMacrosTestSupport
+[1628 / 1809] AuthTests-product
+[1630 / 1810] PostgrestMacrosPlugin
+[1632 / 1810] PostgrestMacrosPlugin
+[1633 / 1811] PostgrestMacros
+[1635 / 1813] MacroTesting
+[1639 / 1857] PostgrestMacros
+[1650 / 1857] PostgrestMacros
+[1652 / 1868] SupabaseTypegenPostgrestTypegenOutputTests-product
+[1670 / 1901] SupabaseTypegenOutputTests-product
+[1686 / 1903]
+[1692 / 1905] IntegrationTests-product
+[1696 / 1905] PostgRESTTests-product
+[1698 / 1905] FunctionsTests-product
+[1699 / 1905] AuthTests-product
+[1700 / 1908] SupabaseTypegenHostileOutputTests-product
+[1701 / 1908] SupabaseTests-product
+[1705 / 1916] SupabaseTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/FunctionsTests/FunctionsClientLoggerTests.swift:22:18: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m20 |[0;0m   }
+[0;36m21 |[0;0m 
+[0;36m22 |[0;0m   private struct CapturingLogHandler: LogHandler {
+   [0;36m|[0;0m                  `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m23 |[0;0m     let capture: MetadataCapture
+[0;36m24 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1709 / 1916] IntegrationTests-product
+[1713 / 1927] SupabaseTypegenHostileOutputTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/SupabaseTypegenHostileOutputTests/Generated.swift:2:15: [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenHostileOutputTests' can't be guaranteed[0;0m
+  [0;36m1 |[0;0m public import Foundation
+  [0;36m2 |[0;0m public import PostgrestMacros
+    [0;36m|[0;0m               `- [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenHostileOutputTests' can't be guaranteed[0;0m
+  [0;36m3 |[0;0m 
+  [0;36m4 |[0;0m public enum DateSchema: _PostgrestSchema {
+[1716 / 1927] HelpersTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/HelpersTests/LoggerInterceptorTests.swift:31:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m29 |[0;0m   }
+ [0;36m30 |[0;0m 
+ [0;36m31 |[0;0m   struct CapturingLogHandler: LogHandler {
+    [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m32 |[0;0m     let capture: LogCapture
+ [0;36m33 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1722 / 1927] StorageTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/SupabaseTypegenOutputTests/Generated.swift:2:15: [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m1 |[0;0m public import Foundation
+  [0;36m2 |[0;0m public import PostgrestMacros
+    [0;36m|[0;0m               `- [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m3 |[0;0m 
+  [0;36m4 |[0;0m public enum UserStatus: String, Codable, Hashable, Sendable, PostgrestFilterValue {
+[1734 / 1927] SupabaseTypegenOutputTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/SupabaseTypegenPostgrestTypegenOutputTests/Generated.swift:2:15: [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenPostgrestTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m1 |[0;0m public import Foundation
+  [0;36m2 |[0;0m public import PostgrestMacros
+    [0;36m|[0;0m               `- [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenPostgrestTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m3 |[0;0m 
+  [0;36m4 |[0;0m public enum Inventory: _PostgrestSchema {
+[1744 / 1927] SupabaseTypegenHostileOutputTests-product
+[1746 / 1927] SupabaseTypegenHostileOutputTests-product
+[1755 / 1927] AuthTests-product
+[1756 / 1927] RealtimeTests-product
+[1758 / 1927] SupabaseTypegenPostgrestTypegenOutputTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/SupabaseTypegenPostgrestTypegenOutputTests/Generated.swift:2:15: [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenPostgrestTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m1 |[0;0m public import Foundation
+  [0;36m2 |[0;0m public import PostgrestMacros
+    [0;36m|[0;0m               `- [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenPostgrestTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m3 |[0;0m 
+  [0;36m4 |[0;0m public enum Inventory: _PostgrestSchema {
+[1771 / 1927] SupabaseTypegenPostgrestTypegenOutputTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/SupabaseTypegenHostileOutputTests/Generated.swift:2:15: [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenHostileOutputTests' can't be guaranteed[0;0m
+  [0;36m1 |[0;0m public import Foundation
+  [0;36m2 |[0;0m public import PostgrestMacros
+    [0;36m|[0;0m               `- [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenHostileOutputTests' can't be guaranteed[0;0m
+  [0;36m3 |[0;0m 
+  [0;36m4 |[0;0m public enum DateSchema: _PostgrestSchema {
+[1775 / 1927] SupabaseTypegenOutputTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/SupabaseTypegenOutputTests/Generated.swift:2:15: [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m1 |[0;0m public import Foundation
+  [0;36m2 |[0;0m public import PostgrestMacros
+    [0;36m|[0;0m               `- [1;33mwarning: [1;39mmodule 'PostgrestMacros' was not compiled with library evolution support; using it means binary compatibility for 'SupabaseTypegenOutputTests' can't be guaranteed[0;0m
+  [0;36m3 |[0;0m 
+  [0;36m4 |[0;0m public enum UserStatus: String, Codable, Hashable, Sendable, PostgrestFilterValue {
+[1778 / 1927] SupabaseTests-product
+[1780 / 1927] StorageTests-product
+[1781 / 1927] SupabaseTypegenPostgrestTypegenOutputTests-product
+[1783 / 1927] IntegrationTests-product
+[1784 / 1927] StorageTests-product
+[1790 / 1927] RealtimeTests-product
+[1791 / 1927] RealtimeTests-product
+[1792 / 1927] RealtimeTests-product
+[1793 / 1927] SupabaseTests-product
+[1795 / 1927] SupabaseTests-product
+[1796 / 1927] RealtimeTests-product
+[1797 / 1927] RealtimeTests-product
+[1799 / 1927] SupabaseTests-product
+[1801 / 1927] RealtimeTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/RealtimeTests.swift:93:5: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+  [0;36m91 |[0;0m   @Test
+  [0;36m92 |[0;0m   func behavior() async throws {
+  [0;36m93 |[0;0m     try await withMainSerialExecutor {
+     [0;36m|[0;0m     `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+  [0;36m94 |[0;0m       let channel = await sut.channel("public:messages")
+  [0;36m95 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/RealtimeTests.swift:231:7: [1;33mwarning: [1;39munstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task\NoUseUnstructuredThrowingTask]8;;\]
+ [0;36m229 |[0;0m       await testClock.advance(by: heartbeatInterval)
+ [0;36m230 |[0;0m 
+ [0;36m231 |[0;0m       Task {
+     [0;36m|[0;0m       |- [1;33mwarning: [1;39munstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task\NoUseUnstructuredThrowingTask]8;;\]
+     [0;36m|[0;0m       `- [1;39mnote: [1;39mto silence this warning, handle the error inside the task, or store/discard the task value explicitly[0;0m
+ [0;36m232 |[0;0m         try await channel.subscribe()
+ [0;36m233 |[0;0m       }
+
+[#NoUseUnstructuredThrowingTask]: <https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task>
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[1802 / 1927] PostgRESTTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/RealtimeLifecycleTests.swift:218:34: [1;33mwarning: [1;39mresult of call to 'withValue' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m216 |[0;0m                 )
+[0;36m217 |[0;0m               } else {
+[0;36m218 |[0;0m                 rejoinJoinTopics.withValue [4;39m{ $0.insert(msg.topic) }[0;0m
+    [0;36m|[0;0m                                  `- [1;33mwarning: [1;39mresult of call to 'withValue' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m219 |[0;0m               }
+[0;36m220 |[0;0m             }
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[1803 / 1927] PostgRESTTests-product
+[1805 / 1927] PostgRESTTests-product
+[1806 / 1927] PostgRESTTests-product
+macro expansion #require:1:32: [1;33mwarning: [1;39m'SecKeychainCopyDefault' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+`- /RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/WebSocketTests.swift:235:73: [1;39mnote: [1;39mexpanded code originates here[0;0m
+[0;36m233 |[0;0m         defer { cleanup() }
+[0;36m234 |[0;0m         var keychain: SecKeychain?
+[0;36m235 |[0;0m         try [4;39m#require(SecKeychainCopyDefault(&keychain) == errSecSuccess)[0;0m
+    [0;36m|[0;0m             `- [1;39mnote: [1;39min expansion of macro 'require' here[0;0m
+[0;36m    +--- [0;0mmacro expansion #require [0;36m--------------------------------------[0;0m
+[0;36m    |[0;0m[0;36m1 |[0;0m Testing.__checkBinaryOperation(SecKeychainCopyDefault(&keychain),{ $0 == $1() },errSecSuccess,expression: .__fromBinaryOperation(.__fromSyntaxNode("SecKeychainCopyDefault(&keychain)"),"==",.__fromSyntaxNode("errSecSuccess")),comments: [],isRequired: true,sourceLocation: Testing.SourceLocation.__here()).__required()
+[0;36m    |[0;0m  [0;36m|[0;0m                                `- [1;33mwarning: [1;39m'SecKeychainCopyDefault' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m    +-----------------------------[0;0m[0;36m--------------------------------------[0;0m
+[0;36m236 |[0;0m         let defaultKeychain = try #require(keychain)
+[0;36m237 |[0;0m         var result: CFTypeRef?
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/WebSocketTests.swift:235:22: [1;33mwarning: [1;39m'SecKeychainCopyDefault' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m233 |[0;0m         defer { cleanup() }
+[0;36m234 |[0;0m         var keychain: SecKeychain?
+[0;36m235 |[0;0m         try #require(SecKeychainCopyDefault(&keychain) == errSecSuccess)
+    [0;36m|[0;0m                      `- [1;33mwarning: [1;39m'SecKeychainCopyDefault' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m236 |[0;0m         let defaultKeychain = try #require(keychain)
+[0;36m237 |[0;0m         var result: CFTypeRef?
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/WebSocketTests.swift:496:36: [1;33mwarning: [1;39m'SecKeychainDelete' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m494 |[0;0m       var temporaryKeychain: SecKeychain?
+[0;36m495 |[0;0m       let cleanup = {
+[0;36m496 |[0;0m         if let temporaryKeychain { SecKeychainDelete(temporaryKeychain) }
+    [0;36m|[0;0m                                    `- [1;33mwarning: [1;39m'SecKeychainDelete' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m497 |[0;0m         try? FileManager.default.removeItem(at: tmpDir)
+[0;36m498 |[0;0m       }
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/WebSocketTests.swift:534:11: [1;33mwarning: [1;39m'SecKeychainCreate' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m532 |[0;0m         let path = tmpDir.appendingPathComponent("test.keychain").path
+[0;36m533 |[0;0m         let status = password.withCString {
+[0;36m534 |[0;0m           SecKeychainCreate(path, UInt32(password.utf8.count), $0, false, nil, &temporaryKeychain)
+    [0;36m|[0;0m           `- [1;33mwarning: [1;39m'SecKeychainCreate' was deprecated in macOS 10.10: SecKeychain is deprecated[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m535 |[0;0m         }
+[0;36m536 |[0;0m         guard status == errSecSuccess, let temporaryKeychain else {
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1807 / 1927] PostgRESTTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/StorageTests/StorageBucketPathTests.swift:198:9: [1;33mwarning: [1;39minitialization of immutable value 'bodies' was never used; consider replacing with assignment to '_' or removing it[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m196 |[0;0m   func bucketIdIsEncodedAsOneSegment() async throws {
+[0;36m197 |[0;0m     let requests = LockIsolated<[HTTPRequest]>([])
+[0;36m198 |[0;0m     let bodies = LockIsolated<[Data]>([])
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39minitialization of immutable value 'bodies' was never used; consider replacing with assignment to '_' or removing it[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m199 |[0;0m     let bucket = StorageClient(
+[0;36m200 |[0;0m       configuration: StorageClientConfiguration(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/StorageTests/StorageBucketTests.swift:1274:23: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1272 |[0;0m       let storage = makeSUT()
+[0;36m1273 |[0;0m 
+[0;36m1274 |[0;0m       let publicURL = try storage.from("bucket")
+     [0;36m|[0;0m                       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1275 |[0;0m         .publicURL(path: "image.png", transform: ImageTransform())
+[0;36m1276 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/StorageTests/StorageBucketTests.swift:1291:23: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1289 |[0;0m       let storage = makeSUT()
+[0;36m1290 |[0;0m 
+[0;36m1291 |[0;0m       let publicURL = try storage.from("bucket")
+     [0;36m|[0;0m                       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1292 |[0;0m         .publicURL(path: "image.png", transform: ImageTransform(width: 200))
+[0;36m1293 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/StorageTests/StorageBucketTests.swift:1304:23: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1302 |[0;0m       let storage = makeSUT()
+[0;36m1303 |[0;0m 
+[0;36m1304 |[0;0m       let publicURL = try storage.from("bucket")
+     [0;36m|[0;0m                       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1305 |[0;0m         .publicURL(path: "/folder/image.png")
+[0;36m1306 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/StorageTests/StorageBucketTests.swift:1344:23: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1342 |[0;0m       let storage = makeSUT()
+[0;36m1343 |[0;0m 
+[0;36m1344 |[0;0m       let publicURL = try storage.from("bucket")
+     [0;36m|[0;0m                       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m1345 |[0;0m         .publicURL(path: "folder//image.png/")
+[0;36m1346 |[0;0m 
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[1807 / 1927] RealtimeTests-product
+[1810 / 1927] StorageTests-product
+macro expansion #expect:1:22: [1;33mwarning: [1;39mno 'async' operations occur within 'await' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+`- /RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/RealtimeTests/RealtimeChannelBroadcastTests.swift:262:52: [1;39mnote: [1;39mexpanded code originates here[0;0m
+[0;36m260 |[0;0m 
+[0;36m261 |[0;0m     let channel = await sut.channel("test")
+[0;36m262 |[0;0m     [4;39m#expect(await channel.topic == "realtime:test")[0;0m
+    [0;36m|[0;0m     `- [1;39mnote: [1;39min expansion of macro 'expect' here[0;0m
+[0;36m    +--- [0;0mmacro expansion #expect [0;36m---------------------------------------[0;0m
+[0;36m    |[0;0m[0;36m1 |[0;0m Testing.__checkValue(await channel.topic == "realtime:test",expression: .__fromSyntaxNode(#"await channel.topic == "realtime:test""#),comments: [],isRequired: false,sourceLocation: Testing.SourceLocation.__here()).__expected()
+[0;36m    |[0;0m  [0;36m|[0;0m                      `- [1;33mwarning: [1;39mno 'async' operations occur within 'await' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m    +----------------------------[0;0m[0;36m---------------------------------------[0;0m
+[0;36m263 |[0;0m 
+[0;36m264 |[0;0m     try await channel.httpSend(
+
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[1811 / 1927] PostgRESTTests-product
+[1812 / 1927] PostgRESTTests-product
+[1815 / 1927] RealtimeTests-product
+[1816 / 1927] MacroTesting
+[1818 / 1927] MacroTesting
+[1820 / 1927] IntegrationTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/TypedUntypedParityTests.swift:236:10: [1;33mwarning: [1;39m'fts(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m234 |[0;0m       _ = try await $0.from("todos").select()
+[0;36m235 |[0;0m         .textSearch("task", query: "fat & cat")
+[0;36m236 |[0;0m         .fts("task", query: "fat cat", config: "english")
+    [0;36m|[0;0m          `- [1;33mwarning: [1;39m'fts(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m237 |[0;0m         .textSearch("task", query: "fat cat", type: .websearch)
+[0;36m238 |[0;0m         .execute()
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1824 / 1927] IntegrationTests-product
+[1825 / 1927] IntegrationTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/BuildURLRequestTests.swift:69:13: [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m67 |[0;0m 
+ [0;36m68 |[0;0m           await MainActor.run { [runningTestCase] in
+ [0;36m69 |[0;0m             assertSnapshot(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m70 |[0;0m               of: urlRequest,
+ [0;36m71 |[0;0m               as: .curl,
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1827 / 1927] IntegrationTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:37:36: [1;33mwarning: [1;39m'equals(_:value:)' is deprecated: Use eq(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m35 |[0;0m   @Test
+[0;36m36 |[0;0m   func comparisonAliasesForwardToTheirOperators() async throws {
+[0;36m37 |[0;0m     try await expectSameQuery({ $0.equals("a", value: "1") }, as: { $0.eq("a", value: "1") })
+   [0;36m|[0;0m                                    `- [1;33mwarning: [1;39m'equals(_:value:)' is deprecated: Use eq(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m38 |[0;0m     try await expectSameQuery({ $0.notEquals("a", value: "1") }, as: { $0.neq("a", value: "1") })
+[0;36m39 |[0;0m     try await expectSameQuery({ $0.greaterThan("a", value: "1") }, as: { $0.gt("a", value: "1") })
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:38:36: [1;33mwarning: [1;39m'notEquals(_:value:)' is deprecated: Use neq(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m36 |[0;0m   func comparisonAliasesForwardToTheirOperators() async throws {
+[0;36m37 |[0;0m     try await expectSameQuery({ $0.equals("a", value: "1") }, as: { $0.eq("a", value: "1") })
+[0;36m38 |[0;0m     try await expectSameQuery({ $0.notEquals("a", value: "1") }, as: { $0.neq("a", value: "1") })
+   [0;36m|[0;0m                                    `- [1;33mwarning: [1;39m'notEquals(_:value:)' is deprecated: Use neq(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m39 |[0;0m     try await expectSameQuery({ $0.greaterThan("a", value: "1") }, as: { $0.gt("a", value: "1") })
+[0;36m40 |[0;0m     try await expectSameQuery(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:39:36: [1;33mwarning: [1;39m'greaterThan(_:value:)' is deprecated: Use gt(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m37 |[0;0m     try await expectSameQuery({ $0.equals("a", value: "1") }, as: { $0.eq("a", value: "1") })
+[0;36m38 |[0;0m     try await expectSameQuery({ $0.notEquals("a", value: "1") }, as: { $0.neq("a", value: "1") })
+[0;36m39 |[0;0m     try await expectSameQuery({ $0.greaterThan("a", value: "1") }, as: { $0.gt("a", value: "1") })
+   [0;36m|[0;0m                                    `- [1;33mwarning: [1;39m'greaterThan(_:value:)' is deprecated: Use gt(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m40 |[0;0m     try await expectSameQuery(
+[0;36m41 |[0;0m       { $0.greaterThanOrEquals("a", value: "1") }, as: { $0.gte("a", value: "1") })
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:41:12: [1;33mwarning: [1;39m'greaterThanOrEquals(_:value:)' is deprecated: Use gte(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m39 |[0;0m     try await expectSameQuery({ $0.greaterThan("a", value: "1") }, as: { $0.gt("a", value: "1") })
+[0;36m40 |[0;0m     try await expectSameQuery(
+[0;36m41 |[0;0m       { $0.greaterThanOrEquals("a", value: "1") }, as: { $0.gte("a", value: "1") })
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'greaterThanOrEquals(_:value:)' is deprecated: Use gte(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m42 |[0;0m     try await expectSameQuery({ $0.lowerThan("a", value: "1") }, as: { $0.lt("a", value: "1") })
+[0;36m43 |[0;0m     try await expectSameQuery(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:42:36: [1;33mwarning: [1;39m'lowerThan(_:value:)' is deprecated: Use lt(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m40 |[0;0m     try await expectSameQuery(
+[0;36m41 |[0;0m       { $0.greaterThanOrEquals("a", value: "1") }, as: { $0.gte("a", value: "1") })
+[0;36m42 |[0;0m     try await expectSameQuery({ $0.lowerThan("a", value: "1") }, as: { $0.lt("a", value: "1") })
+   [0;36m|[0;0m                                    `- [1;33mwarning: [1;39m'lowerThan(_:value:)' is deprecated: Use lt(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m43 |[0;0m     try await expectSameQuery(
+[0;36m44 |[0;0m       { $0.lowerThanOrEquals("a", value: "1") }, as: { $0.lte("a", value: "1") })
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:44:12: [1;33mwarning: [1;39m'lowerThanOrEquals(_:value:)' is deprecated: Use lte(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m42 |[0;0m     try await expectSameQuery({ $0.lowerThan("a", value: "1") }, as: { $0.lt("a", value: "1") })
+[0;36m43 |[0;0m     try await expectSameQuery(
+[0;36m44 |[0;0m       { $0.lowerThanOrEquals("a", value: "1") }, as: { $0.lte("a", value: "1") })
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'lowerThanOrEquals(_:value:)' is deprecated: Use lte(_:value:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m45 |[0;0m   }
+[0;36m46 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:50:12: [1;33mwarning: [1;39m'rangeLowerThan(_:range:)' is deprecated: Use rangeLt(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m48 |[0;0m   func rangeAliasesForwardToTheirOperators() async throws {
+[0;36m49 |[0;0m     try await expectSameQuery(
+[0;36m50 |[0;0m       { $0.rangeLowerThan("a", range: "[1,2)") }, as: { $0.rangeLt("a", range: "[1,2)") })
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'rangeLowerThan(_:range:)' is deprecated: Use rangeLt(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m51 |[0;0m     try await expectSameQuery(
+[0;36m52 |[0;0m       { $0.rangeGreaterThan("a", value: "[1,2)") }, as: { $0.rangeGt("a", range: "[1,2)") })
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:52:12: [1;33mwarning: [1;39m'rangeGreaterThan(_:value:)' is deprecated: Use rangeGt(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m50 |[0;0m       { $0.rangeLowerThan("a", range: "[1,2)") }, as: { $0.rangeLt("a", range: "[1,2)") })
+[0;36m51 |[0;0m     try await expectSameQuery(
+[0;36m52 |[0;0m       { $0.rangeGreaterThan("a", value: "[1,2)") }, as: { $0.rangeGt("a", range: "[1,2)") })
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'rangeGreaterThan(_:value:)' is deprecated: Use rangeGt(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m53 |[0;0m     try await expectSameQuery(
+[0;36m54 |[0;0m       { $0.rangeGreaterThanOrEquals("a", value: "[1,2)") },
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:54:12: [1;33mwarning: [1;39m'rangeGreaterThanOrEquals(_:value:)' is deprecated: Use rangeGte(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m52 |[0;0m       { $0.rangeGreaterThan("a", value: "[1,2)") }, as: { $0.rangeGt("a", range: "[1,2)") })
+[0;36m53 |[0;0m     try await expectSameQuery(
+[0;36m54 |[0;0m       { $0.rangeGreaterThanOrEquals("a", value: "[1,2)") },
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'rangeGreaterThanOrEquals(_:value:)' is deprecated: Use rangeGte(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m55 |[0;0m       as: { $0.rangeGte("a", range: "[1,2)") })
+[0;36m56 |[0;0m     try await expectSameQuery(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:57:12: [1;33mwarning: [1;39m'rangeLowerThanOrEquals(_:value:)' is deprecated: Use rangeLte(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m55 |[0;0m       as: { $0.rangeGte("a", range: "[1,2)") })
+[0;36m56 |[0;0m     try await expectSameQuery(
+[0;36m57 |[0;0m       { $0.rangeLowerThanOrEquals("a", value: "[1,2)") },
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'rangeLowerThanOrEquals(_:value:)' is deprecated: Use rangeLte(_:range:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m58 |[0;0m       as: { $0.rangeLte("a", range: "[1,2)") })
+[0;36m59 |[0;0m   }
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:64:12: [1;33mwarning: [1;39m'fullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m62 |[0;0m   func textSearchAliasesForwardToTextSearch() async throws {
+[0;36m63 |[0;0m     try await expectSameQuery(
+[0;36m64 |[0;0m       { $0.fullTextSearch("a", query: "cat", config: "english") },
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'fullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m65 |[0;0m       as: { $0.textSearch("a", query: "cat", config: "english") })
+[0;36m66 |[0;0m     try await expectSameQuery(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:67:12: [1;33mwarning: [1;39m'plainToFullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) with type: .plain instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m65 |[0;0m       as: { $0.textSearch("a", query: "cat", config: "english") })
+[0;36m66 |[0;0m     try await expectSameQuery(
+[0;36m67 |[0;0m       { $0.plainToFullTextSearch("a", query: "cat") },
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'plainToFullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) with type: .plain instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m68 |[0;0m       as: { $0.textSearch("a", query: "cat", type: .plain) })
+[0;36m69 |[0;0m     try await expectSameQuery(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:70:12: [1;33mwarning: [1;39m'phraseToFullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) with type: .phrase instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m68 |[0;0m       as: { $0.textSearch("a", query: "cat", type: .plain) })
+[0;36m69 |[0;0m     try await expectSameQuery(
+[0;36m70 |[0;0m       { $0.phraseToFullTextSearch("a", query: "cat") },
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'phraseToFullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) with type: .phrase instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m71 |[0;0m       as: { $0.textSearch("a", query: "cat", type: .phrase) })
+[0;36m72 |[0;0m     try await expectSameQuery(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:73:12: [1;33mwarning: [1;39m'webFullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) with type: .websearch instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m71 |[0;0m       as: { $0.textSearch("a", query: "cat", type: .phrase) })
+[0;36m72 |[0;0m     try await expectSameQuery(
+[0;36m73 |[0;0m       { $0.webFullTextSearch("a", query: "cat") },
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'webFullTextSearch(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) with type: .websearch instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m74 |[0;0m       as: { $0.textSearch("a", query: "cat", type: .websearch) })
+[0;36m75 |[0;0m     try await expectSameQuery(
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgRESTTests/PostgrestFilterAliasTests.swift:76:12: [1;33mwarning: [1;39m'fts(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m74 |[0;0m       as: { $0.textSearch("a", query: "cat", type: .websearch) })
+[0;36m75 |[0;0m     try await expectSameQuery(
+[0;36m76 |[0;0m       { $0.fts("a", query: "cat", config: "english") },
+   [0;36m|[0;0m            `- [1;33mwarning: [1;39m'fts(_:query:config:)' is deprecated: Use textSearch(_:query:config:type:) instead. See migration guide: https://github.com/supabase/supabase-swift/blob/main/docs/migrations/v3/PostgREST.md#deprecated-filter-aliases[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m77 |[0;0m       as: { $0.textSearch("a", query: "cat", config: "english") })
+[0;36m78 |[0;0m   }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1828 / 1927] IntegrationTests-product
+[1829 / 1927] IntegrationTests-product
+[1830 / 1927] IntegrationTests-product
+[1831 / 1927] HelpersTests-product
+[1832 / 1927] HelpersTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/IntegrationTests/MemoryProbeIntegrationTests.swift:196:19: [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m194 |[0;0m       case "upload-api-data":
+[0;36m195 |[0;0m         let data = try Data(contentsOf: fileURL)
+[0;36m196 |[0;0m         try await measure("storage.upload(data:)") {
+    [0;36m|[0;0m                   `- [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m197 |[0;0m           try await storage.from(bucket).upload(path: "o.bin", data: data)
+[0;36m198 |[0;0m         }
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/IntegrationTests/MemoryProbeIntegrationTests.swift:200:19: [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m198 |[0;0m         }
+[0;36m199 |[0;0m       case "upload-api-file":
+[0;36m200 |[0;0m         try await measure("storage.upload(fileURL:)") {
+    [0;36m|[0;0m                   `- [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m201 |[0;0m           try await storage.from(bucket).upload(path: "o.bin", fileURL: fileURL)
+[0;36m202 |[0;0m         }
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/IntegrationTests/ObjectListingIntegrationTests.swift:66:61: [1;33mwarning: [1;39m'#require(_:_:)' is redundant because 'first.nextCursor' never equals 'nil' (from macro 'require')[0;0m
+[0;36m64 |[0;0m 
+[0;36m65 |[0;0m     let first = try await listing.page()
+[0;36m66 |[0;0m     let second = try await listing.page(after: try #require([4;39mfirst.nextCursor[0;0m))
+   [0;36m|[0;0m                                                             `- [1;33mwarning: [1;39m'#require(_:_:)' is redundant because 'first.nextCursor' never equals 'nil' (from macro 'require')[0;0m
+[0;36m67 |[0;0m 
+[0;36m68 |[0;0m     #expect(first.objects.map(\.name) == ["2026/a.txt"])
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[1834 / 1927] PostgRESTTests-product
+[1835 / 1927] PostgRESTTests-product
+[1835 / 1927] HelpersTests-product
+[1837 / 1927] HelpersTests-product
+[1838 / 1927] HelpersTests-product
+[1840 / 1927] HelpersTests-product
+[1841 / 1927] HelpersTests-product
+[1842 / 1927] FunctionsTests-product
+[1845 / 1927] FunctionsTests-product
+[1846 / 1927] FunctionsTests-product
+[1847 / 1927] FunctionsTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/FunctionsTests/FunctionsClientLoggerTests.swift:22:18: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m20 |[0;0m   }
+[0;36m21 |[0;0m 
+[0;36m22 |[0;0m   private struct CapturingLogHandler: LogHandler {
+   [0;36m|[0;0m                  `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m23 |[0;0m     let capture: MetadataCapture
+[0;36m24 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1849 / 1927] FunctionsTests-product
+[1850 / 1927] FunctionsTests-product
+[1851 / 1927] FunctionsTests-product
+[1853 / 1927] AuthTests-product
+[1854 / 1927] AuthTests-product
+[1856 / 1927] AuthTests-product
+[1859 / 1927] AuthTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/FunctionsTests/FunctionsClientTests.swift:567:22: [1;33mwarning: [1;39mexpression of type 'FunctionResponse' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m565 |[0;0m 
+ [0;36m566 |[0;0m     do {
+ [0;36m567 |[0;0m       try await [4;39mtask.value[0;0m
+     [0;36m|[0;0m                      `- [1;33mwarning: [1;39mexpression of type 'FunctionResponse' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m568 |[0;0m       Issue.record("Expected failure")
+ [0;36m569 |[0;0m     } catch is CancellationError {
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[1860 / 1927] FunctionsTests-product
+[1862 / 1927] AuthTests-product
+[1865 / 1927] SupabaseTypegenOutputTests-product
+[1868 / 1927] StorageTests-product
+[1870 / 1927]
+[1871 / 1927]
+[1872 / 1927]
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/HelpersTests/LoggerInterceptorTests.swift:31:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m29 |[0;0m   }
+ [0;36m30 |[0;0m 
+ [0;36m31 |[0;0m   struct CapturingLogHandler: LogHandler {
+    [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m32 |[0;0m     let capture: LogCapture
+ [0;36m33 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1882 / 1927]
+[1888 / 1927] SupabaseTypegenOutputTests-product
+[1896 / 1928]
+[1900 / 1928] FunctionsTests-product
+[1901 / 1928] FunctionsTests-product
+[1903 / 1928] AuthTests-product
+[1904 / 1928] HelpersTests-product
+[1905 / 1928] HelpersTests-product
+[1909 / 1928] IntegrationTests-product
+[1911 / 1928] PostgrestMacrosTests-product
+[1920 / 1939] PostgrestMacrosTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/AuthTests/RequestsTests.swift:745:13: [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m743 |[0;0m 
+[0;36m744 |[0;0m           await MainActor.run {
+[0;36m745 |[0;0m             assertSnapshot(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m746 |[0;0m               of: urlRequest, as: ._curl, record: record, file: file, testName: testName, line: line
+[0;36m747 |[0;0m             )
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1921 / 1939] PostgrestMacrosTests-product
+[1922 / 1939] PostgrestMacrosTests-product
+[1927 / 1939] PostgrestMacrosTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgrestMacrosTests/TableIntegrationTests.swift:171:23: [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m169 |[0;0m   @Test
+[0;36m170 |[0;0m   func onlyARelationWithADeclaredKeyIsKeyed() {
+[0;36m171 |[0;0m     #expect(Todo.self is any _PostgrestKeyedRelation.Type)
+    [0;36m|[0;0m                       `- [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m172 |[0;0m     #expect(IntegrationUserRole.self is any _PostgrestKeyedRelation.Type)
+[0;36m173 |[0;0m     #expect(!(IntegrationAuditEvent.self is any _PostgrestKeyedRelation.Type))
+
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/PostgrestMacrosTests/TableIntegrationTests.swift:172:38: [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m170 |[0;0m   func onlyARelationWithADeclaredKeyIsKeyed() {
+[0;36m171 |[0;0m     #expect(Todo.self is any _PostgrestKeyedRelation.Type)
+[0;36m172 |[0;0m     #expect(IntegrationUserRole.self is any _PostgrestKeyedRelation.Type)
+    [0;36m|[0;0m                                      `- [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m173 |[0;0m     #expect(!(IntegrationAuditEvent.self is any _PostgrestKeyedRelation.Type))
+[0;36m174 |[0;0m     #expect(!(IntegrationActiveTodo.self is any _PostgrestKeyedRelation.Type))
+[1929 / 1939] PostgrestMacrosTests-product
+[1931 / 1939] PostgrestMacrosTests-product
+/RESEARCH_ROOT/trees/supabase-1578/faulty/Tests/AuthTests/AuthClientTests.swift:408:19: [1;33mwarning: [1;39mresult of call to 'assertAuthStateChanges(sut:action:expectedEvents:expectedSessions:timeout:fileID:filePath:line:column:)' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m406 |[0;0m         let sut = makeSUT()
+ [0;36m407 |[0;0m 
+ [0;36m408 |[0;0m         try await assertAuthStateChanges(
+     [0;36m|[0;0m                   `- [1;33mwarning: [1;39mresult of call to 'assertAuthStateChanges(sut:action:expectedEvents:expectedSessions:timeout:fileID:filePath:line:column:)' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m409 |[0;0m           sut: sut,
+ [0;36m410 |[0;0m           action: { try await sut.signInAnonymously() },
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[1933 / 1939] AuthTests-product
+[1935 / 1939] AuthTests-product
+[1937 / 1939] AuthTests-product
+Build complete! (73,39 sec)
+
+[exit=0 timed_out=False seconds=92.77]
+

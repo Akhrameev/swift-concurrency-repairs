@@ -1,0 +1,105 @@
+$ swift build --build-tests
+Fetching https://github.com/apple/swift-async-algorithms.git from cache
+Fetching https://github.com/apple/swift-log.git from cache
+Fetched https://github.com/apple/swift-log.git from cache (0.89s)
+Fetched https://github.com/apple/swift-async-algorithms.git from cache (0.89s)
+Computing version for https://github.com/apple/swift-async-algorithms.git
+Computed https://github.com/apple/swift-async-algorithms.git at 1.1.7 (1.06s)
+Fetching https://github.com/apple/swift-collections.git from cache
+Fetched https://github.com/apple/swift-collections.git from cache (0.78s)
+Computing version for https://github.com/apple/swift-collections.git
+Computed https://github.com/apple/swift-collections.git at 1.7.8 (0.93s)
+Computing version for https://github.com/apple/swift-log.git
+Computed https://github.com/apple/swift-log.git at 1.18.0 (0.06s)
+Creating working copy for https://github.com/apple/swift-collections.git
+Working copy of https://github.com/apple/swift-collections.git resolved at 1.7.8
+Creating working copy for https://github.com/apple/swift-async-algorithms.git
+Working copy of https://github.com/apple/swift-async-algorithms.git resolved at 1.1.7
+Creating working copy for https://github.com/apple/swift-log.git
+Working copy of https://github.com/apple/swift-log.git resolved at 1.18.0
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 462]
+[Planning deferred tasks]
+[56 / 206] OrderedCollections
+[93 / 206]
+[96 / 209] InternalCollectionsUtilities
+[107 / 222] InternalCollectionsUtilities
+[109 / 250]
+[110 / 250]
+[117 / 250] InternalCollectionsUtilities
+[123 / 252]
+[127 / 256]
+[127 / 256] SpanPreview
+[143 / 267] OrderedCollections
+[144 / 267] SpanPreview
+[146 / 267]
+[147 / 267] OrderedCollections
+[148 / 267] OrderedCollections
+[153 / 268]
+[160 / 268] OrderedCollections
+[161 / 268] DequeModule
+[169 / 279] DequeModule
+[171 / 279]
+[175 / 279] DequeModule
+[176 / 279] DequeModule
+[176 / 279]
+[185 / 279] Logging
+[188 / 279] ConcurrencyHelpers
+[195 / 279] ConcurrencyHelpers
+[212 / 281]
+[212 / 281] Logging
+[212 / 281] UnixSignals
+[213 / 289]
+[214 / 289]
+[215 / 289]
+[216 / 289]
+[217 / 289] AsyncAlgorithms
+[223 / 300] AsyncAlgorithms
+[226 / 300] UnixSignals
+[240 / 300] AsyncAlgorithms
+[247 / 300]
+[248 / 301] AsyncAlgorithms
+[248 / 301] ConcurrencyHelpers
+[248 / 301] Logging
+[249 / 301] Logging
+[259 / 311] ServiceLifecycle
+[260 / 311] ServiceLifecycle
+[268 / 312]
+[275 / 313] ServiceLifecycle
+[275 / 313] ServiceLifecycleTestKit
+[277 / 315] ServiceLifecycle
+[279 / 315] ServiceLifecycleTestKit
+[280 / 315] ServiceLifecycleTestKit
+[289 / 315] ServiceLifecycleTests-product
+[303 / 365]
+[306 / 365]
+[308 / 365]
+[311 / 365]
+[313 / 365]
+[316 / 365]
+[319 / 365]
+[320 / 365] ServiceLifecycleTests-product
+[320 / 374]
+[329 / 374]
+[331 / 374]
+[332 / 374]
+[334 / 374]
+[336 / 374]
+[337 / 374]
+[339 / 374]
+[340 / 374]
+[351 / 374] ServiceLifecycleTests-product
+[357 / 374] ServiceLifecycleTests-product
+[362 / 374] ServiceLifecycleTests-product
+[362 / 374] UnixSignalsTests-product
+[364 / 374] ServiceLifecycleTests-product
+[364 / 374] UnixSignalsTests-product
+[368 / 374] ServiceLifecycleTests-product
+[370 / 374] ServiceLifecycleTests-product
+[372 / 374] ServiceLifecycleTests-product
+Build complete! (31,12 sec)
+
+[exit=0 timed_out=False seconds=36.35]
+

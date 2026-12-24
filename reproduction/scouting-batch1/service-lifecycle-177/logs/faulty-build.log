@@ -1,0 +1,246 @@
+$ swift build --build-tests
+Fetching https://github.com/apple/swift-docc-plugin from cache
+Fetching https://github.com/apple/swift-async-algorithms.git from cache
+Fetching https://github.com/apple/swift-log.git from cache
+Fetched https://github.com/apple/swift-async-algorithms.git from cache (1.00s)
+Fetched https://github.com/apple/swift-log.git from cache (1.01s)
+Fetched https://github.com/apple/swift-docc-plugin from cache (1.01s)
+Computing version for https://github.com/apple/swift-docc-plugin
+Computed https://github.com/apple/swift-docc-plugin at 1.5.0 (1.16s)
+Fetching https://github.com/swiftlang/swift-docc-symbolkit from cache
+Fetched https://github.com/swiftlang/swift-docc-symbolkit from cache (0.83s)
+Computing version for https://github.com/swiftlang/swift-docc-symbolkit
+Computed https://github.com/swiftlang/swift-docc-symbolkit at 1.0.0 (0.96s)
+Computing version for https://github.com/apple/swift-async-algorithms.git
+Computed https://github.com/apple/swift-async-algorithms.git at 1.1.7 (0.07s)
+Fetching https://github.com/apple/swift-collections.git from cache
+Fetched https://github.com/apple/swift-collections.git from cache (0.80s)
+Computing version for https://github.com/apple/swift-collections.git
+Computed https://github.com/apple/swift-collections.git at 1.7.8 (0.93s)
+Computing version for https://github.com/apple/swift-log.git
+Computed https://github.com/apple/swift-log.git at 1.18.0 (0.05s)
+Creating working copy for https://github.com/apple/swift-async-algorithms.git
+Working copy of https://github.com/apple/swift-async-algorithms.git resolved at 1.1.7
+Creating working copy for https://github.com/apple/swift-log.git
+Working copy of https://github.com/apple/swift-log.git resolved at 1.18.0
+Creating working copy for https://github.com/swiftlang/swift-docc-symbolkit
+Working copy of https://github.com/swiftlang/swift-docc-symbolkit resolved at 1.0.0
+Creating working copy for https://github.com/apple/swift-docc-plugin
+Working copy of https://github.com/apple/swift-docc-plugin resolved at 1.5.0
+Creating working copy for https://github.com/apple/swift-collections.git
+Working copy of https://github.com/apple/swift-collections.git resolved at 1.7.8
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 462]
+[Planning deferred tasks]
+[57 / 206] ServiceLifecycleTests-product
+[93 / 206]
+[96 / 209] InternalCollectionsUtilities
+[98 / 222]
+[107 / 222] InternalCollectionsUtilities
+[109 / 266]
+[119 / 266] InternalCollectionsUtilities
+[135 / 272] SpanPreview
+[137 / 272] OrderedCollections
+[154 / 283]
+[155 / 283] SpanPreview
+[160 / 283] OrderedCollections
+[165 / 283]
+[168 / 284]
+[170 / 284] OrderedCollections
+[178 / 295]
+[179 / 295] DequeModule
+[181 / 295] OrderedCollections
+[183 / 295] OrderedCollections
+[190 / 295] OrderedCollections-product
+[191 / 295] OrderedCollections-product
+[192 / 295]
+[201 / 295] Logging
+[206 / 295] ConcurrencyHelpers
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/Lock.swift:184:35: [1;33mwarning: [1;39m'LockStorage<Value>' inherits an unavailable 'Sendable' conformance; conforming here risks data races[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unavailable-sendable-conformance\UnavailableSendableConformance]8;;\]
+[0;36m129 |[0;0m // See also: https://github.com/apple/swift/pull/40000
+[0;36m130 |[0;0m @usableFromInline
+[0;36m131 |[0;0m final class LockStorage<Value>: ManagedBuffer<Value, LockPrimitive> {
+    [0;36m|[0;0m             `- [1;39mnote: [1;39m'LockStorage<Value>' inherits unavailable conformance to protocol 'Sendable' from superclass here[0;0m
+[0;36m132 |[0;0m     @inlinable
+[0;36m133 |[0;0m     static func create(value: Value) -> Self {
+    [0;36m:[0;0m
+[0;36m182 |[0;0m }
+[0;36m183 |[0;0m 
+[0;36m184 |[0;0m extension LockStorage: @unchecked Sendable {}
+    [0;36m|[0;0m                                   `- [1;33mwarning: [1;39m'LockStorage<Value>' inherits an unavailable 'Sendable' conformance; conforming here risks data races[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unavailable-sendable-conformance\UnavailableSendableConformance]8;;\]
+[0;36m185 |[0;0m 
+[0;36m186 |[0;0m /// A threading lock based on `libpthread` instead of `libdispatch`.
+
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/Lock.swift:196:18: [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming struct 'Lock' has non-Sendable type 'LockStorage<Void>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m129 |[0;0m // See also: https://github.com/apple/swift/pull/40000
+[0;36m130 |[0;0m @usableFromInline
+[0;36m131 |[0;0m final class LockStorage<Value>: ManagedBuffer<Value, LockPrimitive> {
+    [0;36m|[0;0m             `- [1;39mnote: [1;39mgeneric class 'LockStorage' does not conform to the 'Sendable' protocol[0;0m
+[0;36m132 |[0;0m     @inlinable
+[0;36m133 |[0;0m     static func create(value: Value) -> Self {
+    [0;36m:[0;0m
+[0;36m194 |[0;0m public struct Lock {
+[0;36m195 |[0;0m     @usableFromInline
+[0;36m196 |[0;0m     internal let _storage: LockStorage<Void>
+    [0;36m|[0;0m                  `- [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming struct 'Lock' has non-Sendable type 'LockStorage<Void>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m197 |[0;0m 
+[0;36m198 |[0;0m     /// Create a new lock.
+
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/LockedValueBox.swift:39:18: [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming generic struct 'LockedValueBox' has non-Sendable type 'LockStorage<Value>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m37 |[0;0m public struct LockedValueBox<Value> {
+[0;36m38 |[0;0m     @usableFromInline
+[0;36m39 |[0;0m     internal let _storage: LockStorage<Value>
+   [0;36m|[0;0m                  `- [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming generic struct 'LockedValueBox' has non-Sendable type 'LockStorage<Value>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m40 |[0;0m 
+[0;36m41 |[0;0m     /// Initialize the `Value`.
+
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/Lock.swift:131:13: [1;39mnote: [1;39mgeneric class 'LockStorage' does not conform to the 'Sendable' protocol[0;0m
+[0;36m129 |[0;0m // See also: https://github.com/apple/swift/pull/40000
+[0;36m130 |[0;0m @usableFromInline
+[0;36m131 |[0;0m final class LockStorage<Value>: ManagedBuffer<Value, LockPrimitive> {
+    [0;36m|[0;0m             `- [1;39mnote: [1;39mgeneric class 'LockStorage' does not conform to the 'Sendable' protocol[0;0m
+[0;36m132 |[0;0m     @inlinable
+[0;36m133 |[0;0m     static func create(value: Value) -> Self {
+
+[#UnavailableSendableConformance]: <https://docs.swift.org/compiler/documentation/diagnostics/unavailable-sendable-conformance>
+[228 / 297] DequeModule
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/LockedValueBox.swift:39:18: [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming generic struct 'LockedValueBox' has non-Sendable type 'LockStorage<Value>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m37 |[0;0m public struct LockedValueBox<Value> {
+[0;36m38 |[0;0m     @usableFromInline
+[0;36m39 |[0;0m     internal let _storage: LockStorage<Value>
+   [0;36m|[0;0m                  `- [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming generic struct 'LockedValueBox' has non-Sendable type 'LockStorage<Value>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m40 |[0;0m 
+[0;36m41 |[0;0m     /// Initialize the `Value`.
+
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/Lock.swift:131:13: [1;39mnote: [1;39mgeneric class 'LockStorage' does not conform to the 'Sendable' protocol[0;0m
+[0;36m129 |[0;0m // See also: https://github.com/apple/swift/pull/40000
+[0;36m130 |[0;0m @usableFromInline
+[0;36m131 |[0;0m final class LockStorage<Value>: ManagedBuffer<Value, LockPrimitive> {
+    [0;36m|[0;0m             `- [1;39mnote: [1;39mgeneric class 'LockStorage' does not conform to the 'Sendable' protocol[0;0m
+[0;36m132 |[0;0m     @inlinable
+[0;36m133 |[0;0m     static func create(value: Value) -> Self {
+[228 / 297] Logging
+[228 / 297] UnixSignals
+[235 / 316] AsyncAlgorithms
+[236 / 316]
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/Lock.swift:184:35: [1;33mwarning: [1;39m'LockStorage<Value>' inherits an unavailable 'Sendable' conformance; conforming here risks data races[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unavailable-sendable-conformance\UnavailableSendableConformance]8;;\]
+[0;36m129 |[0;0m // See also: https://github.com/apple/swift/pull/40000
+[0;36m130 |[0;0m @usableFromInline
+[0;36m131 |[0;0m final class LockStorage<Value>: ManagedBuffer<Value, LockPrimitive> {
+    [0;36m|[0;0m             `- [1;39mnote: [1;39m'LockStorage<Value>' inherits unavailable conformance to protocol 'Sendable' from superclass here[0;0m
+[0;36m132 |[0;0m     @inlinable
+[0;36m133 |[0;0m     static func create(value: Value) -> Self {
+    [0;36m:[0;0m
+[0;36m182 |[0;0m }
+[0;36m183 |[0;0m 
+[0;36m184 |[0;0m extension LockStorage: @unchecked Sendable {}
+    [0;36m|[0;0m                                   `- [1;33mwarning: [1;39m'LockStorage<Value>' inherits an unavailable 'Sendable' conformance; conforming here risks data races[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unavailable-sendable-conformance\UnavailableSendableConformance]8;;\]
+[0;36m185 |[0;0m 
+[0;36m186 |[0;0m /// A threading lock based on `libpthread` instead of `libdispatch`.
+
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ConcurrencyHelpers/Lock.swift:196:18: [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming struct 'Lock' has non-Sendable type 'LockStorage<Void>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m129 |[0;0m // See also: https://github.com/apple/swift/pull/40000
+[0;36m130 |[0;0m @usableFromInline
+[0;36m131 |[0;0m final class LockStorage<Value>: ManagedBuffer<Value, LockPrimitive> {
+    [0;36m|[0;0m             `- [1;39mnote: [1;39mgeneric class 'LockStorage' does not conform to the 'Sendable' protocol[0;0m
+[0;36m132 |[0;0m     @inlinable
+[0;36m133 |[0;0m     static func create(value: Value) -> Self {
+    [0;36m:[0;0m
+[0;36m194 |[0;0m public struct Lock {
+[0;36m195 |[0;0m     @usableFromInline
+[0;36m196 |[0;0m     internal let _storage: LockStorage<Void>
+    [0;36m|[0;0m                  `- [1;33mwarning: [1;39mstored property '_storage' of 'Sendable'-conforming struct 'Lock' has non-Sendable type 'LockStorage<Void>'; this is an error in the Swift 6 language mode[0;0m
+[0;36m197 |[0;0m 
+[0;36m198 |[0;0m     /// Create a new lock.
+
+[#UnavailableSendableConformance]: <https://docs.swift.org/compiler/documentation/diagnostics/unavailable-sendable-conformance>
+[243 / 316] AsyncAlgorithms
+[252 / 316] AsyncAlgorithms
+[253 / 316]
+[254 / 316] AsyncAlgorithms
+[257 / 316] AsyncAlgorithms
+[266 / 317] UnixSignals
+[280 / 327] UnixSignals-product
+[283 / 327] ServiceLifecycle
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ServiceLifecycle/GracefulShutdown.swift:39:13: [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m37 |[0;0m // except the operation. This makes sure no other executor hops would occur here.
+ [0;36m38 |[0;0m @_unsafeInheritExecutor
+ [0;36m39 |[0;0m public func withGracefulShutdownHandler<T>(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m40 |[0;0m     operation: () async throws -> T,
+ [0;36m41 |[0;0m     onGracefulShutdown handler: @Sendable @escaping () -> Void
+
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ServiceLifecycle/GracefulShutdown.swift:80:13: [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m78 |[0;0m // except the operation. This makes sure no other executor hops would occur here.
+ [0;36m79 |[0;0m @_unsafeInheritExecutor
+ [0;36m80 |[0;0m public func withTaskCancellationOrGracefulShutdownHandler<T>(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m81 |[0;0m     operation: () async throws -> T,
+ [0;36m82 |[0;0m     onCancelOrGracefulShutdown handler: @Sendable @escaping () -> Void
+[290 / 328]
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ServiceLifecycle/GracefulShutdown.swift:39:13: [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m37 |[0;0m // except the operation. This makes sure no other executor hops would occur here.
+ [0;36m38 |[0;0m @_unsafeInheritExecutor
+ [0;36m39 |[0;0m public func withGracefulShutdownHandler<T>(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m40 |[0;0m     operation: () async throws -> T,
+ [0;36m41 |[0;0m     onGracefulShutdown handler: @Sendable @escaping () -> Void
+
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Sources/ServiceLifecycle/GracefulShutdown.swift:80:13: [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m78 |[0;0m // except the operation. This makes sure no other executor hops would occur here.
+ [0;36m79 |[0;0m @_unsafeInheritExecutor
+ [0;36m80 |[0;0m public func withTaskCancellationOrGracefulShutdownHandler<T>(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'@_unsafeInheritExecutor' is deprecated; consider an 'isolated' parameter defaulted to '#isolation' instead; this is an error in the Swift 6 language mode[0;0m
+ [0;36m81 |[0;0m     operation: () async throws -> T,
+ [0;36m82 |[0;0m     onCancelOrGracefulShutdown handler: @Sendable @escaping () -> Void
+[290 / 328] ServiceLifecycleTestKit
+[295 / 330] ServiceLifecycleTestKit
+[309 / 331] UnixSignalsTests-product
+[319 / 380]
+[322 / 380]
+[328 / 386]
+[330 / 386]
+[334 / 386]
+[335 / 386]
+[344 / 386]
+[346 / 386]
+[347 / 386]
+[349 / 386]
+[351 / 386]
+[352 / 386]
+[354 / 386]
+[355 / 386]
+[364 / 386] UnixSignalsTests-product
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:125:18: [1;33mwarning: [1;39mweak variable 'weakFoo' was never mutated; consider changing to 'let' constant[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated\VariableNeverMutated]8;;\::]8;;https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability\WeakMutability]8;;\]
+[0;36m123 |[0;0m         }
+[0;36m124 |[0;0m         var foo: Foo! = Foo()
+[0;36m125 |[0;0m         weak var weakFoo: Foo? = foo
+    [0;36m|[0;0m                  `- [1;33mwarning: [1;39mweak variable 'weakFoo' was never mutated; consider changing to 'let' constant[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated\VariableNeverMutated]8;;\::]8;;https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability\WeakMutability]8;;\]
+[0;36m126 |[0;0m 
+[0;36m127 |[0;0m         await testGracefulShutdown { _ in
+
+[#VariableNeverMutated]: <https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated>
+[#WeakMutability]: <https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability>
+[374 / 386] ServiceLifecycleTests-product
+[376 / 386] ServiceLifecycleTests-product
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:125:18: [1;33mwarning: [1;39mweak variable 'weakFoo' was never mutated; consider changing to 'let' constant[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated\VariableNeverMutated]8;;\::]8;;https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability\WeakMutability]8;;\]
+[0;36m123 |[0;0m         }
+[0;36m124 |[0;0m         var foo: Foo! = Foo()
+[0;36m125 |[0;0m         weak var weakFoo: Foo? = foo
+    [0;36m|[0;0m                  `- [1;33mwarning: [1;39mweak variable 'weakFoo' was never mutated; consider changing to 'let' constant[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated\VariableNeverMutated]8;;\::]8;;https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability\WeakMutability]8;;\]
+[0;36m126 |[0;0m 
+[0;36m127 |[0;0m         await testGracefulShutdown { _ in
+
+[#VariableNeverMutated]: <https://docs.swift.org/compiler/documentation/diagnostics/variable-never-mutated>
+[#WeakMutability]: <https://docs.swift.org/compiler/documentation/diagnostics/weak-mutability>
+[376 / 386] UnixSignalsTests-product
+[378 / 386] UnixSignalsTests-product
+[380 / 386] ServiceLifecycleTests-product
+[382 / 386] ServiceLifecycleTests-product
+[384 / 386] ServiceLifecycleTests-product
+Build complete! (19,40 sec)
+
+[exit=0 timed_out=False seconds=29.88]
+
