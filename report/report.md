@@ -73,7 +73,7 @@ Cells list separate runs, not unique races or production failure rates. Lock rem
 
 ## Provenance and execution limits
 
-Claude Code wrote scripts and executed initial runs at Pavel's direction; Pavel reviewed and reran them in his terminal. His confirmed roles are Investigation and Validation. Host and VM record macOS 26.6.2, unlike the original macOS 27.2 record. Raw logs and binaries are absent; this audit verifies sanitized evidence. Appendix D states the same-OS VM and instrumentation limits.
+Claude Code wrote scripts and executed initial runs at Pavel's direction; Pavel reviewed and reran them in his terminal. The proposed report-wide CRediT statement awaits confirmation on PR #4. Host and VM record macOS 26.6.2, unlike the original macOS 27.2 record. Raw logs and binaries are absent; this audit verifies sanitized evidence. Appendix D states the same-OS VM and instrumentation limits.
 
 # 3. Kingfisher: cancellation before attachment
 
@@ -320,6 +320,8 @@ Counts are bounded observations. Tests were adapted for OTel setup. Snapshot met
 
 ## I04. flutter/packages #13037: a completion dropped on one branch of an unstructured Task
 
+Case contributed by Pavel Akhrameev (CRediT: Investigation; Validation).
+
 I04 is outside the targeted sample and the 29-family denominator. In finish(id:completion:), an unstructured Task calls completion only when fetchTransaction finds a transaction. An already-finished consumable is no longer found; completion is skipped and the Dart Future never completes. The repair moves completion(.success) after the conditional and removes the unnecessary throwing lookup. [F1]
 
 ## Completion ownership at a callback-to-async bridge
@@ -328,7 +330,7 @@ This is an obligation to deliver completion on every path of a callback-to-async
 
 ## Upstream test and bounded replay evidence
 
-The replay reuses testFinishTransactionSucceedsWhenAlreadyFinished. No production source was changed: the faulty tree receives the upstream test with one test-only try await compile adjustment for its throwing lookup. Initial runs used an iPhone 17 / iOS 27.2 simulator.
+The replay uses testFinishTransactionSucceedsWhenAlreadyFinished. Production source was unchanged; the faulty tree receives the upstream test with one test-only try await compile adjustment. Initial runs used an iPhone 17 / iOS 27.2 simulator.
 
 | Pinned revision | Initial iOS 27.2 | Pavel hand rerun |
 | --- | --- | --- |
@@ -348,7 +350,11 @@ Upstream author: anilcancakir. No report co-author involvement was found in upst
 
 ## Author contributions
 
-Ehsan Azish: conceptualization, data curation, source review, original reproductions, writing (original draft). Pavel Akhrameev (@Akhrameev): Investigation; Validation, as explicitly confirmed in PR #2. The previous proposed broader roles are not treated as confirmed. Pavel supplied scripts, experiment evidence and manual reruns of the original replays and new lifecycle probes. [A1]
+PENDING_CREDIT_CONFIRMATION: proposed report-wide wording awaits Pavel Akhrameev’s approval on v1.2 PR #4.
+
+Ehsan Azish — Conceptualization; Methodology; Data curation; Investigation; Writing – original draft; Writing – review & editing.
+
+Pavel Akhrameev — Investigation (TSan mutation experiments; illustrative cases I02, I03, I04); Validation (independent reruns of Nuke #916, Kingfisher #2526, NIO #3453); Writing – review & editing.
 
 ## Human contributions and AI-assisted work
 

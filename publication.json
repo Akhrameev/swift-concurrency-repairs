@@ -28,14 +28,16 @@
   "author_contributions": {
     "Ehsan Azish": [
       "Conceptualization",
+      "Methodology",
       "Data curation",
-      "Source review",
-      "Original reproductions",
-      "Writing - original draft"
+      "Investigation",
+      "Writing – original draft",
+      "Writing – review & editing"
     ],
     "Pavel Akhrameev": [
       "Investigation",
-      "Validation"
+      "Validation",
+      "Writing – review & editing"
     ]
   },
   "contributor_evidence": {
@@ -45,5 +47,13 @@
     "audit": "data/contributor-artifact-audit.json",
     "integration_commit": "bff84036a39a51dda868bbe110d9d79716920911"
   },
-  "release_stage": "preparation"
+  "release_stage": "preparation",
+  "author_contribution_details": {
+    "Pavel Akhrameev": {
+      "Investigation": "TSan mutation experiments; illustrative cases I02, I03, I04",
+      "Validation": "independent reruns of Nuke #916, Kingfisher #2526, NIO #3453"
+    }
+  },
+  "credit_confirmation": "PENDING_CREDIT_CONFIRMATION",
+  "credit_confirmation_note": "Proposed report-wide wording awaits Pavel Akhrameev approval on v1.2 PR #4."
 }
