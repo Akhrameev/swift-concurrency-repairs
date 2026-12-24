@@ -1,9 +1,9 @@
 {
   "title": "What Swift Concurrency Repairs Actually Guarantee",
   "author": "Ehsan Azish and Pavel Akhrameev",
-  "version": "1.1",
+  "version": "1.2",
   "status": "technical report; not peer reviewed",
-  "date": "2026-12-15",
+  "date": "2026-12-24",
   "pages": [
     {
       "title": "What Swift Concurrency Repairs Actually Guarantee",
@@ -59,7 +59,7 @@
             ],
             [
               "Limits and illustrative cases",
-              "10-11"
+              "10-11.4"
             ],
             [
               "Ledger, provenance and source links",
@@ -646,7 +646,7 @@
           "rows": [
             [
               "Who owns completion?",
-              "Make the claim/remove operation atomic; identify competing callback and cancellation paths."
+              "Make the claim/remove operation atomic; identify competing callback and cancellation paths. Cover every branch of the completion path (illustrative I04)."
             ],
             [
               "What survives before registration?",
@@ -961,6 +961,91 @@
       ]
     },
     {
+      "title": "11.4. Illustrative case: flutter/packages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "I04. flutter/packages #13037: a completion dropped on one branch of an unstructured Task",
+          "style": "h2"
+        },
+        {
+          "type": "paragraph",
+          "text": "I04 is outside the targeted sample and the 29-family denominator. In finish(id:completion:), an unstructured Task calls completion only when fetchTransaction finds a transaction. An already-finished consumable is no longer found; completion is skipped and the Dart Future never completes. The repair moves completion(.success) after the conditional and removes the unnecessary throwing lookup. [F1]",
+          "style": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Completion ownership at a callback-to-async bridge",
+          "style": "h2"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is an obligation to deliver completion on every path of a callback-to-async bridge. Swift 6 checking does not model the application contract “completion called exactly once”. The dropped callback is not a data race, so Thread Sanitizer does not diagnose this obligation; it was not run for this case. This is source reasoning, not an executed Swift 6 diagnostic comparison.",
+          "style": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Upstream test and bounded replay evidence",
+          "style": "h2"
+        },
+        {
+          "type": "paragraph",
+          "text": "The replay reuses testFinishTransactionSucceedsWhenAlreadyFinished. No production source was changed: the faulty tree receives the upstream test with one test-only try await compile adjustment for its throwing lookup. Initial runs used an iPhone 17 / iOS 27.2 simulator.",
+          "style": "body"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pinned revision",
+            "Initial iOS 27.2",
+            "Pavel hand rerun"
+          ],
+          "rows": [
+            [
+              "Faulty parent 5d345735",
+              "5/5 timeout",
+              "5/5 timeout"
+            ],
+            [
+              "Repair d0bf9548",
+              "5/5 pass",
+              "5/5 pass"
+            ],
+            [
+              "Later main 7ba5c710",
+              "5/5 pass",
+              "5/5 pass"
+            ]
+          ],
+          "widths": [
+            200,
+            135,
+            135
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The faulty failures share the five-second second-finish timeout. Faulty/repair outcomes also match on iOS 26.2 in both execution sets. On later main there, 3 of 30 runs failed at the test’s purchase step before the code under test: 1 in 10 recorded runs and 2 in 20 supplementary runs; none had the second-finish timeout. The supplementary failures have summary evidence only, without retained logs.",
+          "style": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Limits, provenance and upstream roles",
+          "style": "h2"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is an outcome test, not a mechanism trace or all-path proof. Later main includes other changes; only this test ran. Claude Code wrote the replay/sanitizing scripts and executed runs at Pavel Akhrameev’s direction; Pavel verified them with hand reruns. The preparation audit checks supplied artifacts, not a new simulator execution.",
+          "style": "body"
+        },
+        {
+          "type": "paragraph",
+          "text": "Upstream author: anilcancakir. No report co-author involvement was found in upstream authorship, review or merging (checked 24 December 2026; data/i04-verification.json).",
+          "style": "body"
+        }
+      ]
+    },
+    {
       "title": "Author contributions and AI assistance",
       "blocks": [
         {
@@ -980,7 +1065,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Ehsan is responsible for the method, ledger, source review and original reproductions. Pavel directed Claude Code to write and execute the new scripts/probes, reviewed the scripts, then reran them in his own terminal. The supplied VM runs were AI-executed at his direction, not additional manual runs. AI assistance also supported source retrieval, extraction, provisional classification, original research-fixture construction, drafting and v1.1 editorial/artifact preparation. Human responsibility does not imply unaided fixture coding.",
+          "text": "Ehsan is responsible for the method, ledger, source review and original reproductions. Pavel directed Claude Code to write and execute the new scripts/probes, reviewed the scripts, then reran them in his own terminal. For I04, the second author also used Claude Code to execute replay scripts and verified the results with hand reruns. The supplied VM runs were AI-executed at his direction, not additional manual runs. AI assistance also supported source retrieval, extraction, provisional classification, original research-fixture construction, drafting and v1.1 editorial/artifact preparation. Human responsibility does not imply unaided fixture coding.",
           "style": "body"
         },
         {
@@ -1250,7 +1335,7 @@
         },
         {
           "type": "paragraph",
-          "text": "The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; v1.1 has no archival DOI yet. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).",
+          "text": "The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; No v1.2 archival DOI is claimed. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).",
           "style": "body"
         },
         {
@@ -1430,7 +1515,7 @@
         },
         {
           "type": "paragraph",
-          "text": "PR #2 is integrated and the combined manifest is regenerated. Embrace attribution is in THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are in CITATION.cff. Final validation precedes tagging and publication; PR #1 remains subject to merge review.",
+          "text": "PR #2 evidence is integrated and preserved. I04 was contributed through PR #3 and staged for v1.2, which remains in preparation. Embrace attribution and confirmed author metadata remain in the companion. Default validation blocks release while preparation status or labels remain.",
           "style": "body"
         }
       ]
@@ -1560,11 +1645,16 @@
         },
         {
           "type": "paragraph",
+          "text": "<b>[F1]</b> flutter/packages #13037: Complete StoreKit 2 finish when the transaction is not found. <link href=\"https://github.com/flutter/packages/pull/13037\" color=\"#126678\">PR</link>; repair <link href=\"https://github.com/flutter/packages/commit/d0bf9548f414f10cbbad4a931840bcff9f749e88\" color=\"#126678\">d0bf9548f414f10cbbad4a931840bcff9f749e88</link>.",
+          "style": "small"
+        },
+        {
+          "type": "paragraph",
           "text": "All case PR links in Appendix A are additional primary source references. Reference metadata and inspected sections were checked in the preceding literature review. No claim of exhaustive literature coverage is made.",
           "style": "small"
         }
       ]
     }
   ],
-  "release_stage": "released"
+  "release_stage": "preparation"
 }

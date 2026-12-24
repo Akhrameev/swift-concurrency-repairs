@@ -1,7 +1,7 @@
 {
   "title": "What Swift Concurrency Repairs Actually Guarantee",
-  "version": "1.1",
-  "date": "2026-12-15",
+  "version": "1.2",
+  "date": "2026-12-24",
   "authors": [
     "Ehsan Azish",
     "Pavel Akhrameev"
@@ -10,21 +10,21 @@
   "zenodo": null,
   "github": "https://github.com/EhsanAzish80/swift-concurrency-repairs",
   "html": "https://3nsofts.com/insights/swift-concurrency-repair-guarantees",
-  "pdf": "report/swift-concurrency-repairs-v1.1.pdf",
+  "pdf": "report/swift-concurrency-repairs-v1.2.pdf",
   "swift_forums": "https://forums.swift.org/t/pitch-split-continuation/90096/15",
-  "repository_pdf": "https://github.com/EhsanAzish80/swift-concurrency-repairs/blob/v1.1/report/swift-concurrency-repairs-v1.1.pdf",
+  "repository_pdf": "https://github.com/EhsanAzish80/swift-concurrency-repairs/blob/v1.2/report/swift-concurrency-repairs-v1.2.pdf",
   "licenses": {
     "report_and_data": "CC-BY-4.0",
     "scripts_and_original_fixtures": "MIT",
     "third_party": "original licenses preserved"
   },
-  "status": "released",
+  "status": "preparation",
   "previous_version": {
-    "version": "1.0",
-    "zenodo": "https://doi.org/10.5281/zenodo.24005436",
-    "pdf": "report/swift-concurrency-repairs-v1.0.pdf"
+    "version": "1.1",
+    "pdf": "report/swift-concurrency-repairs-v1.1.pdf",
+    "repository_commit": "ded3f709fca39ba060c74b07e7146888fcf1e19f"
   },
-  "release_tasks": "After merge: tag v1.1.0; Zenodo new version under existing concept DOI, adding both creators; Swift Forums update. No publication authorized in this PR.",
+  "release_tasks": "v1.2 is in preparation. No tag or publication is authorized by this update.",
   "author_contributions": {
     "Ehsan Azish": [
       "Conceptualization",
@@ -44,5 +44,6 @@
     "integration_required_before_release": true,
     "audit": "data/contributor-artifact-audit.json",
     "integration_commit": "bff84036a39a51dda868bbe110d9d79716920911"
-  }
+  },
+  "release_stage": "preparation"
 }

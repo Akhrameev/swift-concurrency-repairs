@@ -6,7 +6,7 @@ Ehsan Azish | Independent developer
 
 Pavel Akhrameev | Independent developer
 
-Technical report, version 1.1 | 15 December 2026
+Technical report, version 1.2 (review preparation) | 24 December 2026
 
 TECHNICAL REPORT - NOT PEER REVIEWED
 
@@ -21,7 +21,7 @@ The practical lesson is to review separate obligations: who owns completion, wha
 | Scope and sanitizer obligations | 1-2 |
 | Kingfisher and Nuke validation | 3-5 |
 | Design, checking and review guidance | 6-9 |
-| Limits and illustrative cases | 10-11 |
+| Limits and illustrative cases | 10-11.4 |
 | Ledger, provenance and source links | Appendices; references |
 
 Key result: matched repairs passed the selected fixtures. The report does not claim ecosystem prevalence, a novel concurrency mechanism, universal repair correctness, or a measured 29-case tool-detection comparison.
@@ -210,7 +210,7 @@ For each asynchronous operation, write down the required lifecycle properties be
 
 | Review question | Concrete check to add to the design/test plan |
 | --- | --- |
-| Who owns completion? | Make the claim/remove operation atomic; identify competing callback and cancellation paths. |
+| Who owns completion? | Make the claim/remove operation atomic; identify competing callback and cancellation paths. Cover every branch of the completion path (illustrative I04). |
 | What survives before registration? | Choose explicit memory for cancellation, terminal result or notification generation. |
 | Which identity receives the result? | Capture stable operation/server identity and define reuse or replacement semantics. |
 | How many receivers are allowed? | Specify single waiter, collection or broadcast; reject or retain additional registrations deliberately. |
@@ -316,6 +316,34 @@ Repair c46178f882b145f1f9075237473215f06adecba4 (parent 8774f64dcf7340b1aa83bc7d
 
 Counts are bounded observations. Tests were adapted for OTel setup. Snapshot methods were reordered after execution without executed-file hashes; that provenance limit remains.
 
+# 11.4. Illustrative case: flutter/packages
+
+## I04. flutter/packages #13037: a completion dropped on one branch of an unstructured Task
+
+I04 is outside the targeted sample and the 29-family denominator. In finish(id:completion:), an unstructured Task calls completion only when fetchTransaction finds a transaction. An already-finished consumable is no longer found; completion is skipped and the Dart Future never completes. The repair moves completion(.success) after the conditional and removes the unnecessary throwing lookup. [F1]
+
+## Completion ownership at a callback-to-async bridge
+
+This is an obligation to deliver completion on every path of a callback-to-async bridge. Swift 6 checking does not model the application contract “completion called exactly once”. The dropped callback is not a data race, so Thread Sanitizer does not diagnose this obligation; it was not run for this case. This is source reasoning, not an executed Swift 6 diagnostic comparison.
+
+## Upstream test and bounded replay evidence
+
+The replay reuses testFinishTransactionSucceedsWhenAlreadyFinished. No production source was changed: the faulty tree receives the upstream test with one test-only try await compile adjustment for its throwing lookup. Initial runs used an iPhone 17 / iOS 27.2 simulator.
+
+| Pinned revision | Initial iOS 27.2 | Pavel hand rerun |
+| --- | --- | --- |
+| Faulty parent 5d345735 | 5/5 timeout | 5/5 timeout |
+| Repair d0bf9548 | 5/5 pass | 5/5 pass |
+| Later main 7ba5c710 | 5/5 pass | 5/5 pass |
+
+The faulty failures share the five-second second-finish timeout. Faulty/repair outcomes also match on iOS 26.2 in both execution sets. On later main there, 3 of 30 runs failed at the test’s purchase step before the code under test: 1 in 10 recorded runs and 2 in 20 supplementary runs; none had the second-finish timeout. The supplementary failures have summary evidence only, without retained logs.
+
+## Limits, provenance and upstream roles
+
+This is an outcome test, not a mechanism trace or all-path proof. Later main includes other changes; only this test ran. Claude Code wrote the replay/sanitizing scripts and executed runs at Pavel Akhrameev’s direction; Pavel verified them with hand reruns. The preparation audit checks supplied artifacts, not a new simulator execution.
+
+Upstream author: anilcancakir. No report co-author involvement was found in upstream authorship, review or merging (checked 24 December 2026; data/i04-verification.json).
+
 # Author contributions and AI assistance
 
 ## Author contributions
@@ -324,7 +352,7 @@ Ehsan Azish: conceptualization, data curation, source review, original reproduct
 
 ## Human contributions and AI-assisted work
 
-Ehsan is responsible for the method, ledger, source review and original reproductions. Pavel directed Claude Code to write and execute the new scripts/probes, reviewed the scripts, then reran them in his own terminal. The supplied VM runs were AI-executed at his direction, not additional manual runs. AI assistance also supported source retrieval, extraction, provisional classification, original research-fixture construction, drafting and v1.1 editorial/artifact preparation. Human responsibility does not imply unaided fixture coding.
+Ehsan is responsible for the method, ledger, source review and original reproductions. Pavel directed Claude Code to write and execute the new scripts/probes, reviewed the scripts, then reran them in his own terminal. For I04, the second author also used Claude Code to execute replay scripts and verified the results with hand reruns. The supplied VM runs were AI-executed at his direction, not additional manual runs. AI assistance also supported source retrieval, extraction, provisional classification, original research-fixture construction, drafting and v1.1 editorial/artifact preparation. Human responsibility does not imply unaided fixture coding.
 
 The 29-family labels remain single-author AI-assisted first-pass coding by Ehsan. Independent replay execution is not an independent blind classification, and no human inter-rater agreement score is claimed. No upstream maintainer endorsement or affiliation is implied. A future academic study would require its own research question and validation.
 
@@ -403,7 +431,7 @@ Nuke and Kingfisher add research test targets; NIO isolates the research target 
 
 ## What the retained record contains
 
-The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; v1.1 has no archival DOI yet. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
+The original companion retains fixtures, test-only diffs, sanitized logs, commands, exit codes and hashes. Its raw-log redaction policy is in reproduction/log-provenance.json. DOI 10.5281/zenodo.24005436 identifies v1.0 only; No v1.2 archival DOI is claimed. Integrated contributor evidence is cited at the immutable PR #2 snapshot [A1]. Separate agent-executed commit checks remain in reproduction/v1.1-validation/ (Appendix C).
 
 Some initial whole-command times were not captured; logs retain test durations. Later runs record timing, but cache-dependent build time is not human adjudication time. Per-case coding time was unmeasured. The 29-family diagnostic matrix remains source triage, not an executed benchmark.
 
@@ -457,7 +485,7 @@ Supplied raw-log hashes are provenance declarations; the audit verifies only pub
 
 ## Remaining release work
 
-PR #2 is integrated and the combined manifest is regenerated. Embrace attribution is in THIRD_PARTY_LICENSES/embrace-attribution.md. Pavel's confirmed affiliation and ORCID are in CITATION.cff. Final validation precedes tagging and publication; PR #1 remains subject to merge review.
+PR #2 evidence is integrated and preserved. I04 was contributed through PR #3 and staged for v1.2, which remains in preparation. Embrace attribution and confirmed author metadata remain in the companion. Default validation blocks release while preparation status or labels remain.
 
 # References and source links
 
@@ -508,5 +536,7 @@ PR #2 is integrated and the combined manifest is regenerated. Embrace attributio
 **[E4]** Embrace #450, merged: deadlock-oriented SessionController refactor, c46178f882b145f1f9075237473215f06adecba4. [Source](https://github.com/embrace-io/embrace-apple-sdk/pull/450).
 
 **[A1]** Pavel Akhrameev: contributor artifacts reviewed at d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7; repository PR #2 is integrated into v1.1. [Source](https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction).
+
+**[F1]** flutter/packages #13037: Complete StoreKit 2 finish when the transaction is not found. [PR](https://github.com/flutter/packages/pull/13037); repair [d0bf9548f414f10cbbad4a931840bcff9f749e88](https://github.com/flutter/packages/commit/d0bf9548f414f10cbbad4a931840bcff9f749e88).
 
 All case PR links in Appendix A are additional primary source references. Reference metadata and inspected sections were checked in the preceding literature review. No claim of exhaustive literature coverage is made.

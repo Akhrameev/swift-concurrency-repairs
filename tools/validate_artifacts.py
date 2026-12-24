@@ -36,16 +36,25 @@ for cohort, summary in triage['cohorts'].items():
     assert dict(Counter(case['thread_sanitizer'] for case in cases)) == summary['tsan']
 assert read('data/illustrative-cases.json')['in_29_family_denominator'] is False
 content = read('report/report-content.json')
-assert content['version'] == read('publication.json')['version'] == '1.1'
+assert content['version'] == read('publication.json')['version'] == '1.2'
 assert content['author'] == 'Ehsan Azish and Pavel Akhrameev'
 exporter = load('export_markdown', 'report/export_markdown.py')
 assert (ROOT / 'report/report.md').read_text() == exporter.export(content)
 original = subprocess.check_output(['git', 'show', 'v1.0.0:report/swift-concurrency-repairs-v1.0.pdf'], cwd=ROOT)
 assert original == (ROOT / 'report/swift-concurrency-repairs-v1.0.pdf').read_bytes()
 assert hashlib.sha256(original).hexdigest() == 'a302822eb3fcf2144022b6a03c299b52217e8def35d5d8d6c6e0368835a2585a'
+v11 = (ROOT / 'report/swift-concurrency-repairs-v1.1.pdf').read_bytes()
+released_v11 = subprocess.check_output([
+    'git', 'show', 'ded3f709fca39ba060c74b07e7146888fcf1e19f:report/swift-concurrency-repairs-v1.1.pdf'
+], cwd=ROOT)
+assert v11 == released_v11, 'Released v1.1 PDF must remain byte-identical'
+assert hashlib.sha256(v11).hexdigest() == '83219b1fe20ae1bd513cd0b6379cb83ca5cc7d3425c8143551c7b840ce34164a'
+illustrative = load('illustrative_checks', 'tools/illustrative_checks.py')
+missing = illustrative.missing_illustrative_sections(content, read('data/illustrative-cases.json')['cases'])
+assert not missing, f'Illustrative cases missing report sections: {missing}'
 manifest = load('update_manifest', 'tools/update_manifest.py')
 assert read('MANIFEST.json') == manifest.entries(), 'Refresh MANIFEST.json after changes'
-print('PASS: JSON, 29-family boundary, triage counts, author/version metadata, Markdown export, v1.0 PDF preservation and manifest integrity')
+print('PASS: JSON, 29-family boundary, triage counts, author/version metadata, Markdown export, v1.0/v1.1 PDF preservation, illustrative section coverage and manifest integrity')
 try:
     checks = load('release_checks', 'tools/release_checks.py')
 except ImportError as exc:

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2 (unreleased)
+
+- Add illustrative case I04 (flutter/packages #13037), contributed by Pavel Akhrameev.
+- Record upstream authorship and review roles; no report co-author involvement was found in the checked upstream roles (24 December 2026). I04 remains outside the 29-family denominator.
+- Disclose Claude Code execution at Pavel’s direction and his hand reruns; retain the purchase-step failures and outcome-test limits.
+
 ## 1.1 - 15 December 2026
 
 Corrections to public v1.0 claims and presentation, credited to Pavel Akhrameev's review:

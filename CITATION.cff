@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this report using the metadata below. v1.0 citation remains available at tag v1.0.0."
+message: "v1.2 is in preparation. For the released v1.1 report, use the metadata at commit ded3f709fca39ba060c74b07e7146888fcf1e19f."
 title: "What Swift Concurrency Repairs Actually Guarantee"
 authors:
   - family-names: "Azish"
@@ -9,10 +9,9 @@ authors:
     alias: "Akhrameev"
     affiliation: "Independent developer"
     orcid: "https://orcid.org/0009-0008-2327-3323"
-version: "1.1"
+version: "1.2"
 type: report
 license: CC-BY-4.0
 repository-code: https://github.com/EhsanAzish80/swift-concurrency-repairs
-url: https://github.com/EhsanAzish80/swift-concurrency-repairs/tree/v1.1
-date-released: 2026-12-15
-# A v1.1 DOI will be added after archival publication.
+url: https://github.com/EhsanAzish80/swift-concurrency-repairs/tree/v1.2
+# v1.2 has no release date or DOI while in preparation.

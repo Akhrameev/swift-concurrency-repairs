@@ -1,0 +1,115 @@
+{
+  "checked_on": "2026-12-24",
+  "contributor_head": "d070a516c3a49402e9e2971a21e0587e27e0c713",
+  "mode": "Static source, sanitized-log and metadata audit; no new simulator execution",
+  "upstream": {
+    "pr_url": "https://github.com/flutter/packages/pull/13037",
+    "author": "anilcancakir",
+    "merged_by": "auto-submit[bot]",
+    "merge_commit": "d0bf9548f414f10cbbad4a931840bcff9f749e88",
+    "reviews": [
+      {
+        "login": "gemini-code-assist[bot]",
+        "state": "COMMENTED"
+      },
+      {
+        "login": "anilcancakir",
+        "state": "COMMENTED"
+      },
+      {
+        "login": "LouiseHsu",
+        "state": "APPROVED"
+      },
+      {
+        "login": "LongCatIsLooong",
+        "state": "APPROVED"
+      }
+    ],
+    "commit_author": "anilcancakir",
+    "commit_committer": "web-flow",
+    "parent": "5d34573522585a8024acbe49835bacfeca19eea1",
+    "coauthor_involvement_upstream": "none found (checked 2026-12-24)"
+  },
+  "artifact_audit": {
+    "sanitized_hashes_checked": 76,
+    "recorded_runs_checked": 60,
+    "sets": [
+      {
+        "results": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/results.json",
+        "counts": {
+          "faulty": {
+            "passed": 0,
+            "failed": 5
+          },
+          "fixed": {
+            "passed": 5,
+            "failed": 0
+          },
+          "main": {
+            "passed": 4,
+            "failed": 1
+          }
+        }
+      },
+      {
+        "results": "reproduction/flutter-packages-13037/ios-26.2/results.json",
+        "counts": {
+          "faulty": {
+            "passed": 0,
+            "failed": 5
+          },
+          "fixed": {
+            "passed": 5,
+            "failed": 0
+          },
+          "main": {
+            "passed": 5,
+            "failed": 0
+          }
+        }
+      },
+      {
+        "results": "reproduction/flutter-packages-13037/reruns/human-pavel/results.json",
+        "counts": {
+          "fixed": {
+            "passed": 5,
+            "failed": 0
+          },
+          "main": {
+            "passed": 5,
+            "failed": 0
+          },
+          "faulty": {
+            "passed": 0,
+            "failed": 5
+          }
+        }
+      },
+      {
+        "results": "reproduction/flutter-packages-13037/results.json",
+        "counts": {
+          "faulty": {
+            "passed": 0,
+            "failed": 5
+          },
+          "fixed": {
+            "passed": 5,
+            "failed": 0
+          },
+          "main": {
+            "passed": 5,
+            "failed": 0
+          }
+        }
+      }
+    ],
+    "errors": []
+  },
+  "limits": [
+    "Raw logs and simulator execution not independently reconstructed.",
+    "Two supplementary iOS 26.2 purchase-step failures have summary evidence without retained logs.",
+    "Supplementary runs are contributor reports; cause of the purchase-step failure remains unknown.",
+    "The replay test measures outcome, not an execution trace of the missing callback.",
+    "No Swift 6 diagnostic comparison or TSan run is claimed."
+  ]
+}

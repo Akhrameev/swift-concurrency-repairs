@@ -16,18 +16,18 @@
   },
   {
     "file": "CHANGELOG.md",
-    "sha256": "eecb2d62b9b77e716210c8922e170bc4f59fd76e121ba223528a22285053a4c6",
-    "bytes": 3012
+    "sha256": "9765709a26d190f3c0eab93ac9e8bdea9bee5755a90eae04aaa06885c367ae58",
+    "bytes": 3444
   },
   {
     "file": "CITATION.cff",
-    "sha256": "091cce23b17c18ba29d4924decebc8834b08ad149cb87082bfa68f741b0fcde6",
-    "bytes": 692
+    "sha256": "063928b0120cc1ed2137161726e7c6f82cb32fd02b7f0b9e51a560829ea02671",
+    "bytes": 693
   },
   {
     "file": "CONTRIBUTING.md",
-    "sha256": "1d5fe38ed7e751fa79d094488bac1ea8edb3145a7ed0ae041edc7475e7d8367b",
-    "bytes": 3479
+    "sha256": "689dd9cbe2b667e771461a9fbc4fbcd4c6b7c8671cdf7aad3255112fbe7d7d95",
+    "bytes": 3738
   },
   {
     "file": "Docs/v1.1-artifact-integration.md",
@@ -56,8 +56,8 @@
   },
   {
     "file": "README.md",
-    "sha256": "917d1ac499158816dff34240a858351fa88dc568c523600bff568ccbdb05e071",
-    "bytes": 7646
+    "sha256": "14776af5472d76dfe3ce2704f76a07aa6dfc5fa3e9576c3a02c95aba72cf7a9f",
+    "bytes": 7744
   },
   {
     "file": "THIRD_PARTY_LICENSES/embrace-LICENSE.txt",
@@ -120,9 +120,14 @@
     "bytes": 2300
   },
   {
+    "file": "data/i04-verification.json",
+    "sha256": "25d70dba8a8fb5ccbcb98cc209425b2ebb26adcbda51365653738c3f6c7e6421",
+    "bytes": 3056
+  },
+  {
     "file": "data/illustrative-cases.json",
-    "sha256": "c09a02c54ca8e34268fa943ab2d0edc84dbc53828a125ed88d274e806074606b",
-    "bytes": 7043
+    "sha256": "9d561a8dc77c5e9b23f875602ff6ad68e53a5ca9b1008e75b6dafa30136dee12",
+    "bytes": 7415
   },
   {
     "file": "data/reproduction-summary.json",
@@ -141,8 +146,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "b264420565aa95ca87f925c0656e733c7e65cecbf8dd6229a914e2b171d12793",
-    "bytes": 1758
+    "sha256": "24a92e19b671b2e1fcbb3797dd9fec14321fb106b7e5fb7f8fac67b56846ca50",
+    "bytes": 1730
   },
   {
     "file": "report/export_markdown.py",
@@ -156,13 +161,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "fd5bac371dab75678e9de91e4e1dde7aba08e7630de314ecec6df61be89f3ff1",
-    "bytes": 79626
+    "sha256": "bc3b8469baa54dfb1e96f68d9a6df32d5a29280407c087dcc001a4674e346b95",
+    "bytes": 84189
   },
   {
     "file": "report/report.md",
-    "sha256": "44e70c2cf5565ab003aad1258741bb885fc77c71950a97801fe35855661d266f",
-    "bytes": 51636
+    "sha256": "841f922e4eed0e962718b8e7b9688f8981553852b758f10e5ddcffb89a083e22",
+    "bytes": 54600
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -173,6 +178,11 @@
     "file": "report/swift-concurrency-repairs-v1.1.pdf",
     "sha256": "83219b1fe20ae1bd513cd0b6379cb83ca5cc7d3425c8143551c7b840ce34164a",
     "bytes": 142056
+  },
+  {
+    "file": "report/swift-concurrency-repairs-v1.2.pdf",
+    "sha256": "6bd58f7f979f397ebc1f5ad3b0782116b9b33e52296f0919f8d28e59e4690b53",
+    "bytes": 145570
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",
@@ -1855,9 +1865,19 @@
     "bytes": 9142
   },
   {
+    "file": "tools/illustrative_checks.py",
+    "sha256": "c56d560a475603484ed03a9fc7b6d1e36f7872d49e2baa2a0d7c6eca0cacf9b2",
+    "bytes": 670
+  },
+  {
     "file": "tools/release_checks.py",
     "sha256": "044bee2b330384e728ca5f676ac491e16e8de014e44da42c54d531a7cbbc9661",
     "bytes": 3425
+  },
+  {
+    "file": "tools/test_illustrative_checks.py",
+    "sha256": "5dc099973d346cb5260654cac45057e9ec4a687a08cc3ccc5de344fd4ebe6f54",
+    "bytes": 1134
   },
   {
     "file": "tools/test_release_checks.py",
@@ -1871,7 +1891,7 @@
   },
   {
     "file": "tools/validate_artifacts.py",
-    "sha256": "17aa4f607e485cd383794191c69ee1f1411cb3fe85cd1625f461780fe21b9d1d",
-    "bytes": 3144
+    "sha256": "52afc1d33d2649f7191a8f41eed9b672e8d5098535cc865bcb1f7ae564c20765",
+    "bytes": 3855
   }
 ]

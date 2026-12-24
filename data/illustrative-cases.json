@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "sampling_status": "outside targeted sampling procedure",
   "in_29_family_denominator": false,
   "cases": [
@@ -128,7 +128,16 @@
         "ios_26_2": "reproduction/flutter-packages-13037/ios-26.2/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 5 of 5",
         "ios_26_2_hand_rerun": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 4 of 5 (one purchase-step failure)"
       },
-      "limits": "Outcome test, not a mechanism trace; main runs on the iOS 27.2 simulator; on the iOS 26.2 runtime that upstream CI uses, the faulty parent and the repair gave the same outcomes in the AI-executed run and the hand rerun, and 3 of 30 later-main runs failed at the test's purchase step, before the second finish (1 of 10 recorded, 2 of 20 supplementary), none with the timeout, against 0 of 30 later-main runs on the iOS 27.2 simulator; test-only compile adjustment on the faulty tree."
+      "limits": "Outcome test, not a mechanism trace; main runs on the iOS 27.2 simulator; on the iOS 26.2 runtime that upstream CI uses, the faulty parent and the repair gave the same outcomes in the AI-executed run and the hand rerun, and 3 of 30 later-main runs failed at the test's purchase step, before the second finish (1 of 10 recorded, 2 of 20 supplementary), none with the timeout, against 0 of 30 later-main runs on the iOS 27.2 simulator; test-only compile adjustment on the faulty tree.",
+      "upstream_author": "anilcancakir",
+      "coauthor_involvement_upstream": "none found (checked 2026-12-24)",
+      "upstream_approving_reviewers": [
+        "LouiseHsu",
+        "LongCatIsLooong"
+      ],
+      "upstream_merged_by": "auto-submit[bot]",
+      "upstream_commit_committer": "web-flow",
+      "upstream_role_verification": "data/i04-verification.json"
     }
   ]
 }
