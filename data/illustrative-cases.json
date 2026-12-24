@@ -103,6 +103,32 @@
       ],
       "artifacts": "https://github.com/Akhrameev/swift-concurrency-repairs/tree/d7eea65959f9f8a8a43e941ae95f0ea7fbac3ae7/reproduction/embrace-lifecycle",
       "excluded_one_offs": "Next-launch in-process recovery simulations have no retained run set; no real restart/upload/span-closure claim."
+    },
+    {
+      "id": "I04",
+      "repository": "flutter/packages",
+      "source_url": "https://github.com/flutter/packages/pull/13037",
+      "status": "merged upstream",
+      "source_checked_on": "2026-12-15",
+      "in_29_family_denominator": false,
+      "faulty_parent": "5d34573522585a8024acbe49835bacfeca19eea1",
+      "repair_revision": "d0bf9548f414f10cbbad4a931840bcff9f749e88",
+      "mechanism": "unstructured Task in a callback API: finish(id:completion:) never calls completion when the transaction is not found",
+      "upstream_test": "RunnerTests/InAppPurchase2PluginTests/testFinishTransactionSucceedsWhenAlreadyFinished",
+      "validation": {
+        "executor": "Claude Code at Pavel Akhrameev's direction; rerun by hand by Pavel Akhrameev, outcomes matched",
+        "upstream_test_reused": true,
+        "production_source_changes": false,
+        "faulty_parent": "failed 5 of 5 (second finish times out after 5 s)",
+        "repair": "passed 5 of 5",
+        "later_upstream_main": "7ba5c71046cd919fa9027dbb8252a8bb92b18de9, passed 5 of 5",
+        "artifacts": "reproduction/flutter-packages-13037/results.json",
+        "tsan_enabled": false,
+        "hand_rerun": "reproduction/flutter-packages-13037/reruns/human-pavel/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 5 of 5",
+        "ios_26_2": "reproduction/flutter-packages-13037/ios-26.2/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 5 of 5",
+        "ios_26_2_hand_rerun": "reproduction/flutter-packages-13037/ios-26.2/reruns/human-pavel/results.json: faulty failed 5 of 5, repair passed 5 of 5, later main passed 4 of 5 (one purchase-step failure)"
+      },
+      "limits": "Outcome test, not a mechanism trace; main runs on the iOS 27.2 simulator; on the iOS 26.2 runtime that upstream CI uses, the faulty parent and the repair gave the same outcomes in the AI-executed run and the hand rerun, and 3 of 30 later-main runs failed at the test's purchase step, before the second finish (1 of 10 recorded, 2 of 20 supplementary), none with the timeout, against 0 of 30 later-main runs on the iOS 27.2 simulator; test-only compile adjustment on the faulty tree."
     }
   ]
 }
