@@ -26,8 +26,8 @@
   },
   {
     "file": "CONTRIBUTING.md",
-    "sha256": "689dd9cbe2b667e771461a9fbc4fbcd4c6b7c8671cdf7aad3255112fbe7d7d95",
-    "bytes": 3738
+    "sha256": "3e4e79c1a060ac76a6ffbcfc1ea2f548a1dcfa1c3425da410469cb5f56219a09",
+    "bytes": 4113
   },
   {
     "file": "Docs/v1.1-artifact-integration.md",
@@ -2406,8 +2406,8 @@
   },
   {
     "file": "tools/release_checks.py",
-    "sha256": "044bee2b330384e728ca5f676ac491e16e8de014e44da42c54d531a7cbbc9661",
-    "bytes": 3425
+    "sha256": "b140eb4560cf1c08ea4dd239dd601fc5f1c3e8899e413cfeb5c303b728fdde98",
+    "bytes": 4178
   },
   {
     "file": "tools/test_illustrative_checks.py",
@@ -2416,8 +2416,8 @@
   },
   {
     "file": "tools/test_release_checks.py",
-    "sha256": "5ef231dd397e98eb81bab8614a9b618e2865ccda5d755efd0fb58e8dc61468e1",
-    "bytes": 3452
+    "sha256": "da6fb88129e08774b5dc224765a291d060caeaa3da3de6c29f704480dd3a2004",
+    "bytes": 4488
   },
   {
     "file": "tools/update_manifest.py",

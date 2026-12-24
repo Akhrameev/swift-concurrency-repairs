@@ -8,6 +8,9 @@ from pypdf import PdfReader
 PLACEHOLDER = re.compile(r'\bPENDING_[A-Z0-9_]+')
 EXCLUDED = {'.git', '.venv', '__pycache__', '.DS_Store'}
 
+# Exact archived executables: retain their recorded bytes; only their executor-default token is exempt.
+ARCHIVED_RUNNER_HASHES = {'reproduction/scouting-batch1/runner/replay.py': '495c386b2bd57b9b8b6602f1f0cf2a99e509b7975225c9a586415516d8cc3fbb', 'reproduction/scouting-batch1/runner-v1/replay.py': '5d70436ea5bf5d53605853b6b7ee3b168799816ea7f093990f8b21c2dc5c265f'}
+
 def placeholder_blockers(root):
     blockers = []
     for path in sorted(Path(root).rglob('*')):
@@ -26,7 +29,14 @@ def placeholder_blockers(root):
                 text = path.read_text(encoding='utf-8')
             except UnicodeDecodeError:
                 continue
-        tokens = sorted(set(PLACEHOLDER.findall(text)))
+        tokens = set(PLACEHOLDER.findall(text))
+        expected_hash = ARCHIVED_RUNNER_HASHES.get(relative.as_posix())
+        if expected_hash:
+            if hashlib.sha256(path.read_bytes()).hexdigest() != expected_hash:
+                blockers.append(f'{relative}: archived runner differs from pinned SHA-256; exemption denied')
+            else:
+                tokens.discard('PENDING_' + 'EXECUTOR')
+        tokens = sorted(tokens)
         if tokens:
             blockers.append(f"{relative}: {', '.join(tokens)}")
     return blockers

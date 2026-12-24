@@ -65,6 +65,28 @@ class ReleaseChecksTests(unittest.TestCase):
         evidence.write_bytes(b'unreviewed changes')
         self.assertIn('1 changed', release_blockers(self.root, self.content, self.publication)[0])
 
+    def copy_archived_runner(self):
+        from release_checks import ARCHIVED_RUNNER_HASHES
+        relative = next(iter(ARCHIVED_RUNNER_HASHES))
+        path = self.root / relative
+        path.parent.mkdir(parents=True)
+        path.write_bytes((Path(__file__).resolve().parents[1] / relative).read_bytes())
+        return path
+
+    def test_exact_archived_runner_default_is_exempt(self):
+        self.copy_archived_runner()
+        self.assertEqual(placeholder_blockers(self.root), [])
+
+    def test_changed_archived_runner_cannot_use_exemption(self):
+        path = self.copy_archived_runner()
+        path.write_bytes(path.read_bytes() + b'\n# changed\n')
+        self.assertTrue(any('exemption denied' in b for b in placeholder_blockers(self.root)))
+
+    def test_identical_runner_at_other_path_is_not_exempt(self):
+        path = self.copy_archived_runner()
+        (self.root / 'copied-runner.py').write_bytes(path.read_bytes())
+        self.assertTrue(any('copied-runner.py:' in b for b in placeholder_blockers(self.root)))
+
     def test_clean_release_passes(self):
         self.assertEqual(release_blockers(self.root, self.content, self.publication), [])
 

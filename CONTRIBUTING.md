@@ -27,3 +27,5 @@ Once the authors resolve the placeholders and approve release, set `release_stag
 Contributor evidence used before its PR is merged must be pinned to an immutable head and audited. The release gate also checks the required-file inventory in `data/contributor-artifact-audit.json`; missing or changed evidence blocks release. After integration regenerate the combined manifest. Intentional changes to supplied evidence or documentation require an updated audit, rather than silently weakening the dependency check.
 
 For future replays, commit summaries, results.json, hashes and sanitized logs only when under about 500 KB per run. Put larger raw logs in GitHub Release assets and record each asset’s SHA-256 in hashes.json. Existing evidence is not moved by this policy.
+
+The placeholder gate allows the executor-default literal only in the two archived scouting-batch1 replay runners at the exact paths and SHA-256 values pinned in tools/release_checks.py. Any byte change denies the exemption, and identical content at another path remains blocked. This does not exempt report metadata or other tokens. Preserve the archived runners unchanged.
