@@ -54,6 +54,7 @@
       "Validation": "independent reruns of Nuke #916, Kingfisher #2526, NIO #3453"
     }
   },
-  "credit_confirmation": "PENDING_CREDIT_CONFIRMATION",
-  "credit_confirmation_note": "Proposed report-wide wording awaits Pavel Akhrameev approval on v1.2 PR #4."
+  "credit_confirmation": "confirmed",
+  "credit_confirmation_note": "Pavel Akhrameev approved the wording as written on v1.2 PR #4.",
+  "credit_confirmation_review": "https://github.com/EhsanAzish80/swift-concurrency-repairs/pull/4#pullrequestreview-6499027453"
 }

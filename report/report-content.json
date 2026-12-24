@@ -253,7 +253,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Claude Code wrote scripts and executed initial runs at Pavel's direction; Pavel reviewed and reran them in his terminal. The proposed report-wide CRediT statement awaits confirmation on PR #4. Host and VM record macOS 26.6.2, unlike the original macOS 27.2 record. Raw logs and binaries are absent; this audit verifies sanitized evidence. Appendix D states the same-OS VM and instrumentation limits.",
+          "text": "Claude Code wrote scripts and executed initial runs at Pavel's direction; Pavel reviewed and reran them in his terminal. The report-wide CRediT statement was approved on PR #4. Host and VM record macOS 26.6.2, unlike the original macOS 27.2 record. Raw logs and binaries are absent; this audit verifies sanitized evidence. Appendix D states the same-OS VM and instrumentation limits.",
           "style": "body"
         }
       ]
@@ -1061,7 +1061,7 @@
         {
           "type": "paragraph",
           "style": "small",
-          "text": "PENDING_CREDIT_CONFIRMATION: proposed report-wide wording awaits Pavel Akhrameev’s approval on v1.2 PR #4."
+          "text": "Report-wide CRediT wording approved by Pavel Akhrameev on v1.2 PR #4."
         },
         {
           "type": "paragraph",

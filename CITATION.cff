@@ -16,7 +16,7 @@ repository-code: https://github.com/EhsanAzish80/swift-concurrency-repairs
 url: https://github.com/EhsanAzish80/swift-concurrency-repairs/tree/v1.2
 # v1.2 has no release date or DOI while in preparation.
 
-# Proposed report-wide CRediT contributions (https://credit.niso.org/):
+# Confirmed report-wide CRediT contributions (https://credit.niso.org/):
 # Ehsan Azish — Conceptualization; Methodology; Data curation; Investigation; Writing – original draft; Writing – review & editing.
 # Pavel Akhrameev — Investigation (TSan mutation experiments; illustrative cases I02, I03, I04); Validation (independent reruns of Nuke #916, Kingfisher #2526, NIO #3453); Writing – review & editing.
-# PENDING_CREDIT_CONFIRMATION: proposed report-wide wording awaits Pavel Akhrameev’s approval on v1.2 PR #4.
+# Report-wide CRediT wording approved by Pavel Akhrameev on v1.2 PR #4.

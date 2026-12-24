@@ -37,13 +37,13 @@ Pavel confirmed his affiliation as Independent developer and ORCID https://orcid
 - `reproduction/log-provenance.json`: raw-log and sanitized-log hashes plus the exact redaction policy. Published log bytes have different hashes from raw local logs by design.
 - `THIRD_PARTY_LICENSES/`: notices for the upstream source/manifests. Upstream projects retain their respective licenses; no ownership of upstream code is claimed.
 
-Proposed report-wide [CRediT](https://credit.niso.org/) contributions:
+Confirmed report-wide [CRediT](https://credit.niso.org/) contributions:
 
 Ehsan Azish — Conceptualization; Methodology; Data curation; Investigation; Writing – original draft; Writing – review & editing.
 
 Pavel Akhrameev — Investigation (TSan mutation experiments; illustrative cases I02, I03, I04); Validation (independent reruns of Nuke #916, Kingfisher #2526, NIO #3453); Writing – review & editing.
 
-PENDING_CREDIT_CONFIRMATION: proposed report-wide wording awaits Pavel Akhrameev’s approval on v1.2 PR #4.
+Report-wide CRediT wording approved by Pavel Akhrameev on v1.2 PR #4.
 
 AI assisted retrieval, first-pass coding, fixture construction and drafting. The 29-family labels remain single-author AI-assisted first-pass coding; replay validation is not independent classification. No upstream maintainer endorsement is implied.
 

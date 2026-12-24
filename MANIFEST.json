@@ -21,8 +21,8 @@
   },
   {
     "file": "CITATION.cff",
-    "sha256": "02dcfec44e10f622a610bd96d4eae963f819a84fdd4e535f87f367ccc4a3eb3c",
-    "bytes": 1219
+    "sha256": "812687195b988ececa7b52c9c4dcb6553b2cc038ffb3845ae7c55d3843effd52",
+    "bytes": 1181
   },
   {
     "file": "CONTRIBUTING.md",
@@ -51,13 +51,13 @@
   },
   {
     "file": "MAINTAINERS.md",
-    "sha256": "6f8737cb43a1ca964ceae1d8d1655f99c822679cce6d2fe50920a4f5aab1a183",
-    "bytes": 1161
+    "sha256": "711fde70dbd4356c0c82b227cfebeedd4a0b62419d9bbd5cd2ad5756b07fceb0",
+    "bytes": 1124
   },
   {
     "file": "README.md",
-    "sha256": "a0816d33691d4aa44cb8c9a4be8310dafe8dfed74a15b388052e343bd6e00e63",
-    "bytes": 7967
+    "sha256": "6b6167412740036d23c638a59bd072722d5789971a0ec16c21cc6f26c833f580",
+    "bytes": 7929
   },
   {
     "file": "SCOUTING.md",
@@ -156,8 +156,8 @@
   },
   {
     "file": "publication.json",
-    "sha256": "2a642bf4cd752211e347dba79aae6a50514d7fe10a4cdccd9294494964faf0b9",
-    "bytes": 2202
+    "sha256": "d17d36204dfde080333504e2edb495e25561d13d42898472fc72d4a2f6ba7ac5",
+    "bytes": 2300
   },
   {
     "file": "report/export_markdown.py",
@@ -171,13 +171,13 @@
   },
   {
     "file": "report/report-content.json",
-    "sha256": "1615b6b04951b097a0e2fcbe9eda8daaf233b050e35c14062bc4e294086ce4e8",
-    "bytes": 84621
+    "sha256": "71402549536757bc8d57f31906096fbe5491d46ce712c63a03f642bee7d1aac4",
+    "bytes": 84566
   },
   {
     "file": "report/report.md",
-    "sha256": "e09f2c47488c142699ca2fddae6bbf159edd5bece90fb0602e0fa8b7ed926c89",
-    "bytes": 54728
+    "sha256": "45c1a1aead87f864b4c6d85d7af445d4ad4914c3a154de904b5ce252f3c2f20c",
+    "bytes": 54673
   },
   {
     "file": "report/swift-concurrency-repairs-v1.0.pdf",
@@ -191,8 +191,8 @@
   },
   {
     "file": "report/swift-concurrency-repairs-v1.2.pdf",
-    "sha256": "2710c51f6287bb4d1ed7754d4405b0c8ae2f55e351dc40145bccc0ac24965eba",
-    "bytes": 145882
+    "sha256": "d48defffd0833de56aa2485f3fa99347a65b7c90afa96f12b42282a10a0d3a8f",
+    "bytes": 145816
   },
   {
     "file": "reproduction/embrace-lifecycle/README.md",

@@ -73,7 +73,7 @@ Cells list separate runs, not unique races or production failure rates. Lock rem
 
 ## Provenance and execution limits
 
-Claude Code wrote scripts and executed initial runs at Pavel's direction; Pavel reviewed and reran them in his terminal. The proposed report-wide CRediT statement awaits confirmation on PR #4. Host and VM record macOS 26.6.2, unlike the original macOS 27.2 record. Raw logs and binaries are absent; this audit verifies sanitized evidence. Appendix D states the same-OS VM and instrumentation limits.
+Claude Code wrote scripts and executed initial runs at Pavel's direction; Pavel reviewed and reran them in his terminal. The report-wide CRediT statement was approved on PR #4. Host and VM record macOS 26.6.2, unlike the original macOS 27.2 record. Raw logs and binaries are absent; this audit verifies sanitized evidence. Appendix D states the same-OS VM and instrumentation limits.
 
 # 3. Kingfisher: cancellation before attachment
 
@@ -350,7 +350,7 @@ Upstream author: anilcancakir. No report co-author involvement was found in upst
 
 ## Author contributions
 
-PENDING_CREDIT_CONFIRMATION: proposed report-wide wording awaits Pavel Akhrameev’s approval on v1.2 PR #4.
+Report-wide CRediT wording approved by Pavel Akhrameev on v1.2 PR #4.
 
 Ehsan Azish — Conceptualization; Methodology; Data curation; Investigation; Writing – original draft; Writing – review & editing.
 
