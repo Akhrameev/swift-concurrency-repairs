@@ -1026,8 +1026,8 @@
   },
   {
     "file": "reproduction/scouting-batch1/README.md",
-    "sha256": "3b4fad3a229674e1b7b94c882fc56eb6b19d36ef38b26ee463d04937bc27eaa3",
-    "bytes": 2810
+    "sha256": "fa0806a8e5cbc141c2edcf906a6237d5dea8d3885afc45390fb0831b0fc06f58",
+    "bytes": 3203
   },
   {
     "file": "reproduction/scouting-batch1/REPORT_DRAFT.md",
@@ -1265,6 +1265,196 @@
     "bytes": 1472
   },
   {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/README.md",
+    "sha256": "9b9d723450f4ddbf6c818992df2651041ab2cb088460b611badfa82af0f60b3f",
+    "bytes": 1601
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/environment.txt",
+    "sha256": "db1438996f464c48ac724b82ea59bc00cfd2ff6b7993d602a2a7257e53bd7d07",
+    "bytes": 423
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-build.log",
+    "sha256": "120fcada128212d4c503795e1e1dca240bca5429d76c1290ac5433ae6472e2ee",
+    "bytes": 18207
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run1.log",
+    "sha256": "8429248c9caa88d971ea1c2b827961a17bc991d7818d1130d95d874110dc08ea",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run2.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run3.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run4.log",
+    "sha256": "6c343bb5da84e0577901a05a38079878555f2b486839d07cdaa51a5f50546293",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-cancellation-run5.log",
+    "sha256": "8429248c9caa88d971ea1c2b827961a17bc991d7818d1130d95d874110dc08ea",
+    "bytes": 156
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run1.log",
+    "sha256": "c688447bd1eb43b35bd14e45e357d50d2bf591430e65040d81874b72e78b3c8e",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run2.log",
+    "sha256": "72a877303750b2f73f98698e3f82c2ada7dd9089572a09375f1e84a900f8b9c9",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run3.log",
+    "sha256": "716f07ef7b74e9e37329215574d6cbec601b8f9cde7cc0335dcf892196fca238",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run4.log",
+    "sha256": "07412319dd939275a942fe7e7142243b9d84cbc9ad123880bfb5ee34a7d43551",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/faulty-survives-error-run5.log",
+    "sha256": "74dbc4ab9b6222dd4a81a05fe858d599e082a59132b58bad03147d25076f45d5",
+    "bytes": 1941
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/hashes.json",
+    "sha256": "0323745c3777ddec757e0d57ec54b6db0473fb539ad14ed2ca2271123e9686b6",
+    "bytes": 7508
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-build.log",
+    "sha256": "92a599e1f1eccffa34684b1a4de063b2f4073f9ed795498be52b5ab95e45dcbf",
+    "bytes": 3063
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run1.log",
+    "sha256": "fd9de8159a192b7552f2dcd9088379b8f1178f475619bb617dd42930a5720970",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run2.log",
+    "sha256": "390e8c8b07c7fe8025467df27b9eceb981abbe7b1fc5a259abca1cde82015b56",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run3.log",
+    "sha256": "90a5484f4582f8afad2c0f99ac07dae55f956ece1f32891443dd6e3eda9a70e2",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run4.log",
+    "sha256": "a0e17ca062832bad1ee72c1c042b834009d73d3011eb79e64fea763d8e47a561",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-cancellation-run5.log",
+    "sha256": "c4495bd3d2e452baad40a0f40cb5883f8dd940beb9a9dd8911cb9f16cc9fe34d",
+    "bytes": 1479
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run1.log",
+    "sha256": "67af8a982aa5b9a90ad2a10e571314f35f64f99c4d537143c37e213af25c30aa",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run2.log",
+    "sha256": "8208b3afe4d1c0f38d7aba703bc6a9971557dccc04701bdc6152a31beea2f32d",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run3.log",
+    "sha256": "aa0846729b240f7a3ede43adb7b4492d004cb97a6461068cf4f970876905ef76",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run4.log",
+    "sha256": "82575f1e2bec24d788dbcd2654f39051c7f2c77e7672a3f2c45f67e105c362b3",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/main-survives-error-run5.log",
+    "sha256": "8fa91ca8f51bc4e8d74f5a3888a250ffd84509fd0bc6fbcfde12810d9addedf1",
+    "bytes": 1476
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-build.log",
+    "sha256": "835ca0c3eea52d654b0cce7e9e729eb5e08249cc2df1bc313495d2192782f428",
+    "bytes": 18357
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run1.log",
+    "sha256": "941f3e387bd6bbc0eae2e30c87a9a9d83c01df6b93806937bedd9a4c76664241",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run2.log",
+    "sha256": "21aae60972fbd83c418e0e68d7d24d0ec7be85a760b08b9b5ebbbce0ca6015c2",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run3.log",
+    "sha256": "01782857593924bd1e428e59a8231796c5065866567311677a38bd41dc7cb4db",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run4.log",
+    "sha256": "d9492f337df8caa7a5d4e377634a0530fde73543f436e608d246126d71a81fb2",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-cancellation-run5.log",
+    "sha256": "081bbab66fd28f9952f798b684b3cc914b0e8bad84ac16f8c08faaa12c26c36a",
+    "bytes": 1475
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run1.log",
+    "sha256": "2ddf468658c79d910e30f0c653f492b5342628fecb7d52a9251b58702e6b5d12",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run2.log",
+    "sha256": "0347bfd6f81705fdef27b88a4e9e09b6de11a9e0258555742804368c0bba68a3",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run3.log",
+    "sha256": "96864b464768a41bcadd7c70d222c562ff12dbc5d018e758e0ffd8fd39a54c8e",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run4.log",
+    "sha256": "80bcd5d887918a25b7e3b12f256ad22d67df55940516f14a7a5b551e48fc6a3d",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/logs/repair-survives-error-run5.log",
+    "sha256": "937cc4db26602410bb0baf0f6770a42358c0317218bfe80092209ad87738c4c9",
+    "bytes": 1472
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/results.json",
+    "sha256": "b77f96af1486fa3510ada40314acf257206c86e366c01dbf8570686012fd3fe6",
+    "bytes": 15561
+  },
+  {
+    "file": "reproduction/scouting-batch1/service-lifecycle-177/reruns/human-pavel/summary.txt",
+    "sha256": "d285bbe0bdd2927901e201f42c3ad4dbaa5a2ceba8379b79ff09e87e2ec93f44",
+    "bytes": 1785
+  },
+  {
     "file": "reproduction/scouting-batch1/service-lifecycle-177/results.json",
     "sha256": "f041f735b58134b322008388b9d8bc3dae46f2b6f67b3876bc6c8289e62bf144",
     "bytes": 15557
@@ -1353,6 +1543,96 @@
     "file": "reproduction/scouting-batch1/supabase-1428/logs/repair-removes-listener-when-cancelled-early-run5.log",
     "sha256": "993af7b988f3cfd2095857efd92cbf02415e7d2ae465e3635cda45999e02033a",
     "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/README.md",
+    "sha256": "a5259703adc908bb1510f3b98f8f6906b4bd699794df14041dd92e7cd6a8f33c",
+    "bytes": 1513
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/environment.txt",
+    "sha256": "074ea25425581d0cd22b41a5dd0a769e174eb94c9e044fe549f0f4058d0b1179",
+    "bytes": 423
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-build.log",
+    "sha256": "ff4b154c8ae301c596ca273f90db0617e894b7f632be598ce43237c30ec72775",
+    "bytes": 59880
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run1.log",
+    "sha256": "bcbead420cdfb826cd80b428e1502d88827ad17d743294b7a82de5d672e19974",
+    "bytes": 1662
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run2.log",
+    "sha256": "35f21e098edeb5a4b0032fa3ddd4e6de012af957ef022587595671e1b5294177",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run3.log",
+    "sha256": "afb549b8c7f443a2acaf5e7ea603309503fd9a0b130ef79488054e752b325d1c",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run4.log",
+    "sha256": "f02fd334f7a4f172e2a5a7dd3fdba22a064e383bdfe68adfb00ead9508fd338e",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-removes-listener-when-cancelled-early-run5.log",
+    "sha256": "94bbd64189ab5faca6145e040b656b8eafab26a809641d448db23fae571a004a",
+    "bytes": 1661
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/faulty-setup.log",
+    "sha256": "0b171972ba58a85995e4ef4d446ed507f91066928caf31b47928e7f0373945d2",
+    "bytes": 229
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/hashes.json",
+    "sha256": "b9b9e539a3d0a707ea9c24c44409255e2e8dc72a3e15cd8c593f16ddce6620a0",
+    "bytes": 3255
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-build.log",
+    "sha256": "193e9cbb895624148e655a9610ff4f4c71731db38ddae434b6576333211b75dd",
+    "bytes": 59335
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run1.log",
+    "sha256": "7bc0f710dda0e04eab4e034371c668f09942164904d24e7c96c466796c087ae1",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run2.log",
+    "sha256": "f8d3588dbd8f2abe6338dba81918e8516299f025605cc0f5ac3fcc6f37cbb5af",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run3.log",
+    "sha256": "df2d415be4eef975c086b2c0e1f9933f75079cc2b0b8d127f2116ad5582777c9",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run4.log",
+    "sha256": "d4c68496e9121a00c770bc602d111e6a8970096173e5a30f22828a6b8a8e5a8b",
+    "bytes": 697
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/logs/repair-removes-listener-when-cancelled-early-run5.log",
+    "sha256": "1c22cd43a6eed9ba468492a2b3fcbe72e53dd5d3094233a5e56fb22289d81cec",
+    "bytes": 698
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/results.json",
+    "sha256": "ed005cb7518c085aa09e292413d88d1a5cc59d1c72a6fa0bdccb0f9cf4819434",
+    "bytes": 8590
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1428/reruns/human-pavel/summary.txt",
+    "sha256": "84072a8559a33d8b80e7b3db4e583eedc4e8ccde080628341efec449627f481a",
+    "bytes": 791
   },
   {
     "file": "reproduction/scouting-batch1/supabase-1428/results.json",
@@ -1538,6 +1818,191 @@
     "file": "reproduction/scouting-batch1/supabase-1578/logs/repair-stale-failure-leaves-replacement-run5.log",
     "sha256": "a39c10e70ea070691ef5dbdaafbea79a92889b52434734f55849d8bbc881cb5e",
     "bytes": 607
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/README.md",
+    "sha256": "e0375cabc81a48a9f7bfdd69e98cee1d5ec6a0d058e7d40219650840ac691990",
+    "bytes": 1686
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/environment.txt",
+    "sha256": "47b50824fc6ed12963c1b0670e233c5c2a3de01353e544ae7be27abf93736c56",
+    "bytes": 423
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-build.log",
+    "sha256": "808632591e1ed2af3764ea60b8b760055858ce7907e0b7676ea6ce9c5539b447",
+    "bytes": 80284
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run1.log",
+    "sha256": "5c2011bee564e2057632b2e7e3d9968e38ffd55ae7d9371208d60243174667aa",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run2.log",
+    "sha256": "342647de47dd66b55305d728002d089291e077bb6b9481f57b7afad4a1e7aac6",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run3.log",
+    "sha256": "7e595b6d0b6729785264bd0edef25d45c0938c7ba08c64d7b71edbfe856a9826",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run4.log",
+    "sha256": "effadba1658dfa3d1b30108b91a61e77deb2db9f4250df514e6a5219c7e2ca12",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-cancelled-stale-never-joins-run5.log",
+    "sha256": "40a9f5947744f75ef8110af2d877a299d49d43d784b10f8373a27d4abd678371",
+    "bytes": 1663
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run1.log",
+    "sha256": "7cca776f7d4ef6161bd7582b4fa5f41dc9829402a26beddc7d8f02e26634ef95",
+    "bytes": 1897
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run2.log",
+    "sha256": "8f0fc39408355bc82227853651084e516a86c560a316e3591a8ad8b021bbd9d5",
+    "bytes": 1898
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run3.log",
+    "sha256": "0ad69b8c0d45337f55fad17ff0616b33922e272ae5ca9400645f04dd5ba62ff6",
+    "bytes": 1898
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run4.log",
+    "sha256": "a78897d8184ced71065f012be23aee2c5e7c5f319f60966ece5ae2df0cfccfc5",
+    "bytes": 1898
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-server-close-typed-error-run5.log",
+    "sha256": "af4aee2934cbf6f2f5939141d8db770eb3f411196a3e722a43ccdbcd5b0f591f",
+    "bytes": 1897
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run1.log",
+    "sha256": "bcd1d12fd5ef19a02fcc5accdd74a2c1271f168a6c2701d9b29ebd36ed009a57",
+    "bytes": 1171
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run2.log",
+    "sha256": "d0847126686d97c7fef366783bc2aa62cd7c553edf0cbf3d4c80fbd75d7ab89e",
+    "bytes": 1170
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run3.log",
+    "sha256": "4342fdd03e9809d5f11908536c2558bd1623ac56c0936b59c7f149de0c0bf33a",
+    "bytes": 1169
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run4.log",
+    "sha256": "129e13f8566baa7dd88eb1eb8d793afa3075f6e441ab860aa41418b3c6820b01",
+    "bytes": 1170
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/faulty-stale-failure-leaves-replacement-run5.log",
+    "sha256": "60591e56ba0ca86b909595c2306f3de9c085f77bd4d1ce726722a8f7d01c0a56",
+    "bytes": 1170
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/hashes.json",
+    "sha256": "58c81bdc9de0ba80a1af1549d7e420493b306a90673d7463c8107195bd1ae358",
+    "bytes": 7629
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-build.log",
+    "sha256": "443ee3862bb60049dc2c33232478798dbcd1755dd58fb7376e7a12cf9b4cfc6c",
+    "bytes": 80331
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run1.log",
+    "sha256": "da2c254159b032cf36a1d3dfa20b2fe9b3625d94d099bb4a7ca13ce53e0680a3",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run2.log",
+    "sha256": "ff816b2deb6997dce225cf9fdcf9237896fabf854c0ee767e0d24e083b78a4a3",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run3.log",
+    "sha256": "ee638c62e1edf8176a3103cce08cbfdf33f76e9a04aae17223db02108aa38fb8",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run4.log",
+    "sha256": "214cad470804b38435007c00332edbc17d77046eca8e5af28c17ac524eb0e8bf",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-cancelled-stale-never-joins-run5.log",
+    "sha256": "c43e95d246876e212ed3fb0053cdec54e39cf9bd5f09411267fb612f54eb765f",
+    "bytes": 581
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run1.log",
+    "sha256": "95260bff36114f8ba476d4e1b446627223baec22113ab7247035069360e62d4a",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run2.log",
+    "sha256": "451c29a69ac7b7e097e9e9fd09318d2e3bcc76d8efccb907fe5a3835bd85c9be",
+    "bytes": 601
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run3.log",
+    "sha256": "028469b9ef4b4b39c4789b69533b702a24f00d6d07ce99f5a84a887257c21e2d",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run4.log",
+    "sha256": "b2ffe87f46152ad8a6dc522ed4b41be1c5b81564e0f8f721f480993d97d06344",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-server-close-typed-error-run5.log",
+    "sha256": "5409087b8cd3d162c1c49321c2b36e71e608d193203d3afbfba79ca389c1eb75",
+    "bytes": 602
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run1.log",
+    "sha256": "4428ad7fa5abe5c052ad4dad121afbb1e8ff5386e14cfc76a065f680e3ea90a6",
+    "bytes": 609
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run2.log",
+    "sha256": "2dbbba2e605abea422f42e8705e066f49a61527529f5421305feaf0427323cc5",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run3.log",
+    "sha256": "91803d805d7e67d8180e44e8ac0c653eca8c13f72a2bb7a85329609707abf3f0",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run4.log",
+    "sha256": "f8fb22d427c7946c583edcb11b8f44d2ad3df492260af4dba9474a659e698391",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/logs/repair-stale-failure-leaves-replacement-run5.log",
+    "sha256": "391d257701c6fdaabe095d129c7299a827bc3c81414cce52371dc062b9735bc0",
+    "bytes": 608
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/results.json",
+    "sha256": "84b9d5bb940d2cea4bf8f1d01df5e922c5acbe8e2faafbb2ec3c5ca748a3bf0b",
+    "bytes": 25163
+  },
+  {
+    "file": "reproduction/scouting-batch1/supabase-1578/reruns/human-pavel/summary.txt",
+    "sha256": "70d89f514fbb84bcc6ab55d155a527c4ee2d400018d333c6d5f44a349f52cfa2",
+    "bytes": 2092
   },
   {
     "file": "reproduction/scouting-batch1/supabase-1578/results.json",

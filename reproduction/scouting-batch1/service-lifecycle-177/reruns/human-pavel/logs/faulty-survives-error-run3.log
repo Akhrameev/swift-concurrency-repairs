@@ -1,0 +1,24 @@
+$ swift test --skip-build --filter GracefulShutdownTests/testCancel(On|When)GracefulShutdownSurvivesErrorThrown$
+Test Suite 'Selected tests' started at 2026-12-24 11:07:46.304.
+Test Suite 'UnixSignalsTests.xctest' started at 2026-12-24 11:07:46.305.
+Test Suite 'UnixSignalsTests.xctest' passed at 2026-12-24 11:07:46.305.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 11:07:46.306.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' started at 2026-12-24 11:07:46.358.
+Test Suite 'ServiceLifecycleTests.xctest' started at 2026-12-24 11:07:46.359.
+Test Suite 'GracefulShutdownTests' started at 2026-12-24 11:07:46.359.
+Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown]' started.
+/RESEARCH_ROOT/trees/service-lifecycle-177/faulty/Tests/ServiceLifecycleTests/GracefulShutdownTests.swift:398: error: -[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown] : XCTAssertEqual failed: ("nil") is not equal to ("Optional(ServiceLifecycleTests.GracefulShutdownTests.(unknown context at $112ab5028).(unknown context at $112ab5034).MyError())")
+Test Case '-[ServiceLifecycleTests.GracefulShutdownTests testCancelOnGracefulShutdownSurvivesErrorThrown]' failed (0.616 seconds).
+Test Suite 'GracefulShutdownTests' failed at 2026-12-24 11:07:46.976.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.616 (0.617) seconds
+Test Suite 'ServiceLifecycleTests.xctest' failed at 2026-12-24 11:07:46.976.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.616 (0.617) seconds
+Test Suite 'Selected tests' failed at 2026-12-24 11:07:46.976.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.616 (0.618) seconds
+Note: Some test targets reported failures:
+  - ServiceLifecycleTests (XCTest)
+
+[exit=1 timed_out=False seconds=1.75]
+

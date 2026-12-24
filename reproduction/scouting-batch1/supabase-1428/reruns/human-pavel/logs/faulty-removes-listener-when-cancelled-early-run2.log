@@ -1,0 +1,29 @@
+$ swift test --skip-build --filter authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite AuthMockerTests started.
+􀟈  Suite AuthClientTests started.
+􀟈  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() started.
+􀢄  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() recorded an issue at AuthClientTests.swift:81:27: Issue recorded
+􀄵  Difference: …
+   
+     − 0
+     + 1
+   
+   (First: −, Second: +)
+􀢄  Test authStateChangesRemovesListenerWhenCancelledBeforeRegistrationRuns() failed after 0.008 seconds with 1 issue.
+􀢄  Suite AuthClientTests failed after 0.008 seconds with 1 issue.
+􀢄  Suite AuthMockerTests failed after 0.008 seconds with 1 issue.
+􀄵  /// Shared serialization boundary for the Mocker-backed AuthTests suites: Mocker's mock registry is
+􀄵  /// process-global, and these suites stub overlapping URLs, so running them concurrently would let
+􀄵  /// one suite's stub satisfy another's request. `.serialized` on a suite applies recursively to its
+􀄵  /// nested suites, so nesting all of them under this empty namespace serializes them against each
+􀄵  /// other within this target. Each nested suite also carries `.mockerSerialized` (see
+􀄵  /// `TestHelpers/MockerSerialization.swift`) to extend that guarantee across test *targets* too.
+􀢄  Test run with 1 test in 2 suites failed after 0.008 seconds with 1 issue.
+Note: Some test targets reported failures:
+  - AuthTests (Swift Testing)
+
+[exit=1 timed_out=False seconds=3.73]
+

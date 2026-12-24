@@ -1,0 +1,10 @@
+faulty removes-listener-when-cancelled-early run 1: failed exit=1 11.9s tests=1
+faulty removes-listener-when-cancelled-early run 2: failed exit=1 3.7s tests=1
+faulty removes-listener-when-cancelled-early run 3: failed exit=1 3.4s tests=1
+faulty removes-listener-when-cancelled-early run 4: failed exit=1 3.1s tests=1
+faulty removes-listener-when-cancelled-early run 5: failed exit=1 3.0s tests=1
+repair removes-listener-when-cancelled-early run 1: passed exit=0 8.8s tests=1
+repair removes-listener-when-cancelled-early run 2: passed exit=0 3.0s tests=1
+repair removes-listener-when-cancelled-early run 3: passed exit=0 3.0s tests=1
+repair removes-listener-when-cancelled-early run 4: passed exit=0 3.2s tests=1
+repair removes-listener-when-cancelled-early run 5: passed exit=0 3.0s tests=1

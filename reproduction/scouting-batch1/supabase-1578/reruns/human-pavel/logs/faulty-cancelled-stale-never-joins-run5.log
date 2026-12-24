@@ -1,0 +1,23 @@
+$ swift test --skip-build --filter cancelledStaleSubscribeNeverJoinsAfterReconnect
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite RealtimeChannelSubscriptionTests started.
+􀟈  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() started.
+􀢄  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:355:5: Expectation failed: h.sent(ChannelEvent.join).count == 1
+􀄵  h.sent(ChannelEvent.join).count == 1 → false
+􀄵    h.sent(ChannelEvent.join).count → 2
+􀢄  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:356:5: Expectation failed: await channel.joinRef == join.ref
+􀄵  await channel.joinRef == join.ref → <not evaluated>
+􀢄  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() recorded an issue at RealtimeChannelSubscriptionTests.swift:357:9: Expectation failed: await channel.status == .subscribing
+􀄵  await channel.status == .subscribing → <not evaluated>
+􀢄  Test cancelledStaleSubscribeNeverJoinsAfterReconnect() failed after 0.027 seconds with 3 issues.
+􀄵  /// A subscribe cancelled while its connect is in flight must not write `joinRef` or send a
+􀄵  /// `phx_join` once the connect returns; the attempt that replaced it owns the join.
+􀢄  Suite RealtimeChannelSubscriptionTests failed after 0.028 seconds with 3 issues.
+􀢄  Test run with 1 test in 1 suite failed after 0.028 seconds with 3 issues.
+Note: Some test targets reported failures:
+  - RealtimeTests (Swift Testing)
+
+[exit=1 timed_out=False seconds=3.91]
+

@@ -1,0 +1,86 @@
+$ swift build --build-tests
+Fetching https://github.com/apple/swift-log.git from cache
+Fetching https://github.com/apple/swift-async-algorithms.git from cache
+Fetched https://github.com/apple/swift-log.git from cache (0.42s)
+Fetched https://github.com/apple/swift-async-algorithms.git from cache (0.42s)
+Computing version for https://github.com/apple/swift-async-algorithms.git
+Computed https://github.com/apple/swift-async-algorithms.git at 1.1.7 (0.52s)
+Fetching https://github.com/apple/swift-collections.git from cache
+Fetched https://github.com/apple/swift-collections.git from cache (0.55s)
+Computing version for https://github.com/apple/swift-collections.git
+Computed https://github.com/apple/swift-collections.git at 1.7.8 (0.65s)
+Computing version for https://github.com/apple/swift-log.git
+Computed https://github.com/apple/swift-log.git at 1.18.0 (0.03s)
+Creating working copy for https://github.com/apple/swift-collections.git
+Working copy of https://github.com/apple/swift-collections.git resolved at 1.7.8
+Creating working copy for https://github.com/apple/swift-log.git
+Working copy of https://github.com/apple/swift-log.git resolved at 1.18.0
+Creating working copy for https://github.com/apple/swift-async-algorithms.git
+Working copy of https://github.com/apple/swift-async-algorithms.git resolved at 1.1.7
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 447]
+[Planning deferred tasks]
+[74 / 206] DequeModule
+[93 / 206]
+[96 / 209] InternalCollectionsUtilities
+[107 / 222] InternalCollectionsUtilities
+[109 / 250]
+[111 / 250]
+[121 / 250]
+[128 / 256] SpanPreview
+[148 / 268] OrderedCollections
+[151 / 279] DequeModule
+[153 / 279]
+[155 / 279] OrderedCollections
+[158 / 279] DequeModule
+[162 / 279] DequeModule
+[164 / 279] DequeModule
+[166 / 279] DequeModule
+[173 / 279] OrderedCollections
+[188 / 279] Logging
+[191 / 279] Logging
+[193 / 279] Logging
+[200 / 279]
+[202 / 280] OrderedCollections
+[203 / 280] Logging
+[215 / 289]
+[219 / 289]
+[231 / 300]
+[232 / 300] AsyncAlgorithms
+[235 / 300] UnixSignals
+[243 / 300] AsyncAlgorithms
+[256 / 302]
+[256 / 302] AsyncAlgorithms
+[267 / 312] AsyncAlgorithms
+[268 / 312] ServiceLifecycle
+[269 / 312] ServiceLifecycle
+[275 / 313] ServiceLifecycleTestKit
+[295 / 364]
+[303 / 364]
+[312 / 365]
+[313 / 365]
+[315 / 365]
+[319 / 365]
+[319 / 374]
+[320 / 374]
+[329 / 374]
+[331 / 374]
+[332 / 374]
+[335 / 374]
+[336 / 374]
+[339 / 374]
+[340 / 374]
+[351 / 374] ServiceLifecycleTests-product
+[353 / 374] UnixSignalsTests-product
+[362 / 374] ServiceLifecycleTests-product
+[364 / 374] ServiceLifecycleTests-product
+[364 / 374] UnixSignalsTests-product
+[368 / 374] ServiceLifecycleTests-product
+[370 / 374] ServiceLifecycleTests-product
+[373 / 374] ServiceLifecycleTests-product
+Build complete! (17,24 secs)
+
+[exit=0 timed_out=False seconds=21.58]
+

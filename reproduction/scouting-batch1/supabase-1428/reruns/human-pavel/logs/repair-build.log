@@ -1,0 +1,809 @@
+$ swift build --force-resolved-versions --build-tests
+Fetching https://github.com/WeTransfer/Mocker from cache
+Fetching https://github.com/pointfreeco/swift-snapshot-testing from cache
+Fetching https://github.com/apple/swift-asn1.git from cache
+Fetching https://github.com/apple/swift-http-types from cache
+Fetching https://github.com/apple/swift-log.git from cache
+Fetching https://github.com/pointfreeco/swift-macro-testing from cache
+Fetching https://github.com/pointfreeco/swift-issue-reporting from cache
+Fetched https://github.com/apple/swift-asn1.git from cache (0.05s)
+Fetched https://github.com/pointfreeco/swift-snapshot-testing from cache (0.05s)
+Fetched https://github.com/WeTransfer/Mocker from cache (0.06s)
+Fetched https://github.com/pointfreeco/swift-issue-reporting from cache (0.06s)
+Fetched https://github.com/apple/swift-http-types from cache (0.06s)
+Fetched https://github.com/pointfreeco/swift-macro-testing from cache (0.06s)
+Fetched https://github.com/apple/swift-log.git from cache (0.06s)
+Fetching https://github.com/pointfreeco/swift-custom-dump from cache
+Fetching https://github.com/apple/swift-crypto.git from cache
+Fetching https://github.com/krzyzanowskim/CryptoSwift.git from cache
+Fetching https://github.com/swiftlang/swift-syntax from cache
+Fetching https://github.com/pointfreeco/swift-clocks from cache
+Fetching https://github.com/21-DOT-DEV/swift-secp256k1.git from cache
+Fetching https://github.com/pointfreeco/swift-concurrency-extras from cache
+Fetched https://github.com/pointfreeco/swift-custom-dump from cache (0.04s)
+Fetched https://github.com/pointfreeco/swift-concurrency-extras from cache (0.05s)
+Fetched https://github.com/apple/swift-crypto.git from cache (0.06s)
+Fetched https://github.com/21-DOT-DEV/swift-secp256k1.git from cache (0.06s)
+Fetched https://github.com/krzyzanowskim/CryptoSwift.git from cache (0.06s)
+Fetched https://github.com/pointfreeco/swift-clocks from cache (0.06s)
+Fetched https://github.com/swiftlang/swift-syntax from cache (0.10s)
+Creating working copy for https://github.com/WeTransfer/Mocker
+Creating working copy for https://github.com/apple/swift-asn1.git
+Creating working copy for https://github.com/apple/swift-crypto.git
+Creating working copy for https://github.com/apple/swift-http-types
+Creating working copy for https://github.com/pointfreeco/swift-macro-testing
+Creating working copy for https://github.com/pointfreeco/swift-snapshot-testing
+Creating working copy for https://github.com/pointfreeco/swift-custom-dump
+Creating working copy for https://github.com/apple/swift-log.git
+Creating working copy for https://github.com/krzyzanowskim/CryptoSwift.git
+Working copy of https://github.com/apple/swift-log.git resolved at 1.15.1
+Creating working copy for https://github.com/pointfreeco/swift-issue-reporting
+Working copy of https://github.com/krzyzanowskim/CryptoSwift.git resolved at 1.10.0
+Creating working copy for https://github.com/pointfreeco/swift-concurrency-extras
+Creating working copy for https://github.com/pointfreeco/swift-clocks
+Working copy of https://github.com/pointfreeco/swift-custom-dump resolved at 1.7.3
+Creating working copy for https://github.com/swiftlang/swift-syntax
+Working copy of https://github.com/pointfreeco/swift-issue-reporting resolved at 2.1.1
+Creating working copy for https://github.com/21-DOT-DEV/swift-secp256k1.git
+Working copy of https://github.com/pointfreeco/swift-concurrency-extras resolved at 1.4.1
+Working copy of https://github.com/pointfreeco/swift-clocks resolved at 1.1.1
+Working copy of https://github.com/apple/swift-http-types resolved at 1.3.1
+Working copy of https://github.com/pointfreeco/swift-snapshot-testing resolved at 1.19.6
+Working copy of https://github.com/apple/swift-crypto.git resolved at 5.0.0
+Working copy of https://github.com/swiftlang/swift-syntax resolved at 604.0.0
+Working copy of https://github.com/21-DOT-DEV/swift-secp256k1.git resolved at 0.23.2
+Working copy of https://github.com/pointfreeco/swift-macro-testing resolved at 0.7.0
+Working copy of https://github.com/apple/swift-asn1.git resolved at 1.3.1
+Working copy of https://github.com/WeTransfer/Mocker resolved at 3.0.2
+warning: 'repair': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/supabase-secure-email-change/supabase/config.toml
+Building for debugging...
+[Computing dependencies]
+[Constructing description]
+[Pre-planning 1 / 2239]
+[Planning 1132 / 2239]
+[Planning deferred tasks]
+[Constructing 759 / 5046]
+[Starting]
+[148 / 1105] SwiftCompilerPluginMessageHandling
+[466 / 1105]
+[506 / 1105] swift-crypto_Crypto
+[509 / 1105]
+[526 / 1137] IssueReporting
+[528 / 1141] CryptoSwiftResources
+[531 / 1151]
+[533 / 1151]
+[539 / 1201] _SwiftSyntaxGenericTestSupport
+[553 / 1201] SwiftSyntax601
+[585 / 1201] SwiftSyntax509
+[590 / 1222] P256K
+[607 / 1276]
+[619 / 1288] SwiftSyntax603
+[624 / 1327]
+[628 / 1370]
+[631 / 1370]
+[643 / 1370]
+[666 / 1370]
+[680 / 1371] libsecp256k1
+[684 / 1371] libsecp256k1
+[685 / 1371]
+[692 / 1371] HTTPTypes
+[695 / 1371]
+[699 / 1383]
+[704 / 1383] SwiftSyntax
+[708 / 1383] HTTPTypes
+[718 / 1383] SwiftSyntax
+[723 / 1383] Logging
+[730 / 1383]
+[734 / 1383]
+[738 / 1383] libsecp256k1
+[741 / 1383]
+[744 / 1383]
+[747 / 1383]
+[748 / 1383]
+[750 / 1383] SwiftSyntax
+[753 / 1383]
+[756 / 1383]
+[757 / 1383] SwiftSyntax
+[758 / 1383] Logging
+[761 / 1383]
+[763 / 1383]
+[771 / 1383]
+[774 / 1383]
+[777 / 1383] P256K
+[781 / 1383]
+[783 / 1383] ConcurrencyExtras
+[785 / 1383] ConcurrencyExtras
+[798 / 1383]
+[801 / 1383] IssueReporting
+[809 / 1383]
+[812 / 1383] P256K
+[814 / 1383] P256K
+[820 / 1383]
+[821 / 1383] P256K
+[823 / 1383]
+[828 / 1383] SwiftSyntax
+[834 / 1383] P256K-product
+[835 / 1383] SwiftSyntax-product
+[836 / 1383] SwiftSyntax-product
+[840 / 1383] Logging-product
+[843 / 1383]
+[849 / 1383] Logging
+[850 / 1383] IssueReporting
+[852 / 1383] Logging
+[854 / 1383]
+[860 / 1383] IssueReporting-product
+[862 / 1383] IssueReporting
+[865 / 1383] IssueReporting
+[869 / 1383] SnapshotTesting
+[871 / 1383] IssueReporting
+[874 / 1383] Mocker
+[885 / 1383] SnapshotTesting
+[886 / 1383] SnapshotTesting-product
+[887 / 1383] SnapshotTesting-product
+[892 / 1383] Mocker
+[894 / 1383] Mocker-product
+[900 / 1383] HTTPTypes
+[903 / 1383] HTTPTypesFoundation
+[904 / 1383] HTTPTypes-product
+[914 / 1383] SnapshotTesting
+[915 / 1383] HTTPTypes
+[923 / 1383] ConcurrencyExtras-product
+[929 / 1383] ConcurrencyExtras
+[939 / 1383]
+[948 / 1390] P256K-product
+[948 / 1390] SwiftDiagnostics
+[952 / 1408] SwiftBasicFormat
+[955 / 1419] SwiftDiagnostics
+[962 / 1419] SwiftParser
+[963 / 1425] HTTPTypesFoundation
+[963 / 1425] Clocks
+[975 / 1475] HTTPTypesFoundation
+[980 / 1475]
+[982 / 1475]
+[985 / 1506]
+[990 / 1506]
+[997 / 1506]
+[1000 / 1506]
+[1012 / 1506] SwiftParser-product
+[1016 / 1506]
+[1018 / 1506]
+[1022 / 1506]
+[1024 / 1506]
+[1026 / 1506] SwiftParser-product
+[1032 / 1506] CryptoSwift
+[1040 / 1506] SwiftOperators
+[1043 / 1506] SwiftDiagnostics
+[1047 / 1506] SwiftDiagnostics
+[1050 / 1506] SwiftBasicFormat
+[1052 / 1506] SwiftDiagnostics
+[1054 / 1506] SwiftParserDiagnostics
+[1055 / 1506] SwiftParserDiagnostics
+[1061 / 1506]
+[1065 / 1506]
+[1071 / 1506] Helpers
+[1076 / 1506] CustomDump
+[1077 / 1506] HTTPTypesFoundation
+[1080 / 1506] Clocks
+[1086 / 1506] CustomDump
+[1089 / 1506] CustomDump
+[1094 / 1506] CustomDump
+[1098 / 1506] SwiftSyntax
+[1100 / 1506] SnapshotTestingCustomDump
+[1103 / 1506] SwiftSyntax
+[1105 / 1506] Clocks
+[1107 / 1506] Clocks
+[1109 / 1506] Clocks-product
+[1112 / 1506]
+[1116 / 1509]
+[1123 / 1511] Clocks
+[1129 / 1531] SwiftParserDiagnostics
+[1130 / 1542] SwiftOperators
+[1133 / 1542] SwiftIDEUtils
+[1151 / 1542] SwiftParserDiagnostics
+[1158 / 1553] SwiftOperators
+[1160 / 1553] SwiftOperators
+[1168 / 1574]
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Helpers/Logger/OSLogHandler.swift:15:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m13 |[0;0m   /// integration in tests. Not exposed publicly — customers who want this should write their own
+ [0;36m14 |[0;0m   /// minimal `LogHandler` backed by `OSLog`; see the "OSLog parity" section of `V3_MIGRATION.md`.
+ [0;36m15 |[0;0m   struct OSLogHandler: LogHandler {
+    [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m16 |[0;0m     private let osLogger: os.Logger
+ [0;36m17 |[0;0m 
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Helpers/TaskLocalHelpers.swift:20:22: [1;33mwarning: [1;39m'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:)[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m18 |[0;0m   ) async rethrows -> R {
+[0;36m19 |[0;0m     let currentValue = wrappedValue
+[0;36m20 |[0;0m     return try await withValue(
+   [0;36m|[0;0m                      `- [1;33mwarning: [1;39m'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:)[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m21 |[0;0m       currentValue.merging(valueDuringOperation) { _, new in new },
+[0;36m22 |[0;0m       operation: operation,
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1175 / 1574] Helpers
+[1188 / 1574] SwiftIDEUtils
+[1194 / 1574] Helpers
+[1198 / 1574] SwiftIDEUtils
+[1202 / 1574] SwiftOperators
+[1204 / 1574] Helpers
+[1212 / 1574] SwiftOperators
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Helpers/Logger/OSLogHandler.swift:15:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m13 |[0;0m   /// integration in tests. Not exposed publicly — customers who want this should write their own
+ [0;36m14 |[0;0m   /// minimal `LogHandler` backed by `OSLog`; see the "OSLog parity" section of `V3_MIGRATION.md`.
+ [0;36m15 |[0;0m   struct OSLogHandler: LogHandler {
+    [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m16 |[0;0m     private let osLogger: os.Logger
+ [0;36m17 |[0;0m 
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Helpers/TaskLocalHelpers.swift:20:22: [1;33mwarning: [1;39m'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:)[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m18 |[0;0m   ) async rethrows -> R {
+[0;36m19 |[0;0m     let currentValue = wrappedValue
+[0;36m20 |[0;0m     return try await withValue(
+   [0;36m|[0;0m                      `- [1;33mwarning: [1;39m'withValue(_:operation:isolation:file:line:)' is deprecated: Prefer the 'nonisolated(nonsending)' overload with stricter execution on caller context semantics: withValue(_:operation:file:line:)[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m21 |[0;0m       currentValue.merging(valueDuringOperation) { _, new in new },
+[0;36m22 |[0;0m       operation: operation,
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1215 / 1575]
+[1217 / 1577] CustomDump
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Helpers/HTTP/ClientTransport.swift:8:9: [1;33mwarning: [1;39mpackage import of 'Foundation' was not used in package declarations[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+ [0;36m6 |[0;0m //
+ [0;36m7 |[0;0m 
+ [0;36m8 |[0;0m package import Foundation
+   [0;36m|[0;0m         `- [1;33mwarning: [1;39mpackage import of 'Foundation' was not used in package declarations[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+ [0;36m9 |[0;0m public import HTTPTypes
+[0;36m10 |[0;0m 
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1223 / 1580] SwiftParserDiagnostics
+[1229 / 1591] SwiftSyntaxBuilder
+[1230 / 1591] SwiftSyntaxBuilder
+[1232 / 1602] SnapshotTestingCustomDump
+[1243 / 1617] SwiftSyntaxBuilder
+[1246 / 1628] Functions
+[1262 / 1628] PostgREST
+[1276 / 1631] Auth
+[1280 / 1640] Storage
+[1290 / 1640] SnapshotTestingCustomDump
+[1294 / 1640] SwiftSyntaxBuilder
+[1296 / 1640] Realtime
+[1299 / 1640] Realtime-product
+[1303 / 1640] PostgREST
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Realtime/Types.swift:8:8: [1;33mwarning: [1;39mpublic import of 'Clocks' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m6 |[0;0m //
+  [0;36m7 |[0;0m 
+  [0;36m8 |[0;0m public import Clocks
+    [0;36m|[0;0m        `- [1;33mwarning: [1;39mpublic import of 'Clocks' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m9 |[0;0m public import Foundation
+ [0;36m10 |[0;0m package import HTTPTypes
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1305 / 1640] PostgREST
+[1318 / 1640] PostgREST
+[1318 / 1640] InlineSnapshotTesting
+[1321 / 1640] Functions
+[1330 / 1640] Auth
+[1334 / 1640] PostgREST
+[1336 / 1640] Functions
+[1340 / 1642]
+[1341 / 1643]
+[1346 / 1643]
+[1355 / 1654] SwiftIfConfig
+[1357 / 1654] SwiftIfConfig
+[1362 / 1654] SwiftIfConfig
+[1374 / 1665]
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Supabase/Types.swift:1:8: [1;33mwarning: [1;39mpublic import of 'Clocks' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m1 |[0;0m public import Clocks
+    [0;36m|[0;0m        `- [1;33mwarning: [1;39mpublic import of 'Clocks' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m2 |[0;0m public import Foundation
+  [0;36m3 |[0;0m public import Helpers
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1388 / 1666] InlineSnapshotTesting
+/RESEARCH_ROOT/trees/supabase-1428/repair/Sources/Auth/AuthClientConfiguration.swift:8:8: [1;33mwarning: [1;39mpublic import of 'Clocks' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m6 |[0;0m //
+  [0;36m7 |[0;0m 
+  [0;36m8 |[0;0m public import Clocks
+    [0;36m|[0;0m        `- [1;33mwarning: [1;39mpublic import of 'Clocks' was not used in public declarations or inlinable code[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access\UnusedImportAccess]8;;\]
+  [0;36m9 |[0;0m public import Foundation
+ [0;36m10 |[0;0m public import Helpers
+
+[#UnusedImportAccess]: <https://docs.swift.org/compiler/documentation/diagnostics/unused-import-access>
+[1397 / 1677] SwiftSyntaxMacros
+[1408 / 1677] SwiftSyntaxMacros
+[1416 / 1679] SwiftSyntaxMacros
+[1416 / 1679] SwiftSyntaxMacroExpansion
+[1425 / 1689] SwiftSyntaxMacroExpansion
+[1427 / 1689] InlineSnapshotTesting
+[1429 / 1689] SwiftSyntaxMacroExpansion
+[1436 / 1691] SwiftSyntaxMacroExpansion
+[1444 / 1719] SwiftSyntaxMacroExpansion
+[1451 / 1732]
+[1452 / 1732]
+[1463 / 1732]
+[1466 / 1732] Auth
+[1473 / 1732] SwiftCompilerPluginMessageHandling
+[1481 / 1732] SwiftCompilerPlugin
+[1488 / 1734] Auth-product
+[1493 / 1734] TestHelpers
+[1495 / 1736] SwiftCompilerPlugin
+[1497 / 1736] TestHelpers
+[1509 / 1740] TestHelpers
+[1514 / 1740] SwiftCompilerPlugin
+[1533 / 1741]
+[1540 / 1742]
+[1563 / 1750] SupabaseTests-product
+[1564 / 1750]
+[1567 / 1759] PostgrestMacrosPlugin
+[1568 / 1759] SwiftSyntaxMacrosTestSupport
+[1579 / 1759] PostgrestMacrosPlugin
+[1580 / 1759] SwiftSyntaxMacrosTestSupport
+[1586 / 1759] RealtimeTests-product
+[1587 / 1764]
+[1587 / 1764] SwiftSyntaxMacrosTestSupport-product
+[1589 / 1764] RealtimeTests-product
+[1591 / 1765] StorageTests-product
+[1594 / 1780] FunctionsTests-product
+[1598 / 1794] PostgrestMacrosPlugin
+[1605 / 1794] PostgrestMacrosPlugin
+[1624 / 1794] FunctionsTests-product
+[1626 / 1794] DefaultIsolationTests-product
+[1632 / 1827] PostgRESTTests-product
+[1637 / 1849] SupabaseTests-product
+[1637 / 1849] FunctionsTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/FunctionsTests/FunctionsClientLoggerTests.swift:25:18: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m23 |[0;0m   }
+[0;36m24 |[0;0m 
+[0;36m25 |[0;0m   private struct CapturingLogHandler: LogHandler {
+   [0;36m|[0;0m                  `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m26 |[0;0m     let capture: MetadataCapture
+[0;36m27 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1650 / 1849] SupabaseTests-product
+[1652 / 1849] StorageTests-product
+[1659 / 1849] StorageTests-product
+[1660 / 1849] StorageTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/HelpersTests/LoggerInterceptorTests.swift:33:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m31 |[0;0m   }
+ [0;36m32 |[0;0m 
+ [0;36m33 |[0;0m   struct CapturingLogHandler: LogHandler {
+    [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m34 |[0;0m     let capture: LogCapture
+ [0;36m35 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1661 / 1849] IntegrationTests-product
+[1673 / 1849] StorageTests-product
+[1675 / 1849] SupabaseTests-product
+[1678 / 1849] PostgRESTTests-product
+[1684 / 1849] RealtimeTests-product
+[1686 / 1849] RealtimeTests-product
+[1687 / 1849] RealtimeTests-product
+[1688 / 1849] RealtimeTests-product
+[1691 / 1849] AuthTests-product
+[1703 / 1849] RealtimeTests-product
+[1704 / 1849] PostgRESTTests-product
+[1705 / 1849] PostgRESTTests-product
+[1706 / 1849] PostgRESTTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/CallbackManagerTests.swift:252:39: [1;33mwarning: [1;39muse of protocol 'PresenceAction' as a type must be written 'any PresenceAction'; this will be an error in a future Swift language mode[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/existential-any\ExistentialAny]8;;\]
+[0;36m250 |[0;0m     let leaves = ["user2": PresenceV2(ref: "ref", state: [:])]
+[0;36m251 |[0;0m 
+[0;36m252 |[0;0m     let receivedAction = LockIsolated(PresenceAction?.none)
+    [0;36m|[0;0m                                       `- [1;33mwarning: [1;39muse of protocol 'PresenceAction' as a type must be written 'any PresenceAction'; this will be an error in a future Swift language mode[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/existential-any\ExistentialAny]8;;\]
+[0;36m253 |[0;0m 
+[0;36m254 |[0;0m     callbackManager.addPresenceCallback {
+
+[#ExistentialAny]: <https://docs.swift.org/compiler/documentation/diagnostics/existential-any>
+[1709 / 1849] PostgRESTTests-product
+[1710 / 1849] StorageTests-product
+[1713 / 1849] PostgRESTTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeLifecycleTests.swift:227:36: [1;33mwarning: [1;39mresult of call to 'withValue' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m225 |[0;0m                   )
+[0;36m226 |[0;0m                 } else {
+[0;36m227 |[0;0m                   rejoinJoinTopics.withValue [4;39m{ $0.insert(msg.topic) }[0;0m
+    [0;36m|[0;0m                                    `- [1;33mwarning: [1;39mresult of call to 'withValue' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m228 |[0;0m                 }
+[0;36m229 |[0;0m               }
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:97:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+  [0;36m95 |[0;0m     @Test
+  [0;36m96 |[0;0m     func behavior() async throws {
+  [0;36m97 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+  [0;36m98 |[0;0m         let channel = sut.channel("public:messages")
+  [0;36m99 |[0;0m         var subscriptions: Set<ObservationToken> = []
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:251:9: [1;33mwarning: [1;39munstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task\NoUseUnstructuredThrowingTask]8;;\]
+ [0;36m249 |[0;0m         await testClock.advance(by: heartbeatInterval)
+ [0;36m250 |[0;0m 
+ [0;36m251 |[0;0m         Task {
+     [0;36m|[0;0m         |- [1;33mwarning: [1;39munstructured throwing task created by 'init(name:priority:operation:)' is not used, which may accidentally ignore errors thrown inside the task[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task\NoUseUnstructuredThrowingTask]8;;\]
+     [0;36m|[0;0m         `- [1;39mnote: [1;39mto silence this warning, handle the error inside the task, or store/discard the task value explicitly[0;0m
+ [0;36m252 |[0;0m           try await channel.subscribeWithError()
+ [0;36m253 |[0;0m         }
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:220:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m218 |[0;0m     @Test(.requiresMainSerialExecutor)
+ [0;36m219 |[0;0m     func subscribeTimeout() async throws {
+ [0;36m220 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m221 |[0;0m         let channel = sut.channel("public:messages")
+ [0;36m222 |[0;0m         let joinEventCount = LockIsolated(0)
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:329:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m327 |[0;0m     @Test(.requiresMainSerialExecutor)
+ [0;36m328 |[0;0m     func subscribeTimeout_successAfterRetries() async throws {
+ [0;36m329 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m330 |[0;0m         let successAttempt = 3
+ [0;36m331 |[0;0m         let channel = sut.channel("public:messages")
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:386:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m384 |[0;0m     @Test(.requiresMainSerialExecutor)
+ [0;36m385 |[0;0m     func subscribeTimeout_failsAfterMaxRetries() async throws {
+ [0;36m386 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m387 |[0;0m         let channel = sut.channel("public:messages")
+ [0;36m388 |[0;0m         let joinEventCount = LockIsolated(0)
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:444:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m442 |[0;0m     @Test
+ [0;36m443 |[0;0m     func subscribeTimeout_cancelsOnTaskCancel() async throws {
+ [0;36m444 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m445 |[0;0m         let channel = sut.channel("public:messages")
+ [0;36m446 |[0;0m         let joinEventCount = LockIsolated(0)
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:500:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m498 |[0;0m     @Test(.requiresMainSerialExecutor)
+ [0;36m499 |[0;0m     func heartbeat() async throws {
+ [0;36m500 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m501 |[0;0m         let heartbeatCount = LockIsolated(0)
+ [0;36m502 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:546:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m544 |[0;0m     @Test
+ [0;36m545 |[0;0m     func heartbeat_whenNoResponse_shouldReconnect() async throws {
+ [0;36m546 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m547 |[0;0m         let sentHeartbeat = LockIsolated(false)
+ [0;36m548 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:603:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m601 |[0;0m     @Test
+ [0;36m602 |[0;0m     func heartbeat_doesNotLeakDisconnectedStatus() async throws {
+ [0;36m603 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m604 |[0;0m         let (client, server) = FakeWebSocket.fakes()
+ [0;36m605 |[0;0m         let sut = RealtimeClientV2(
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:647:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m645 |[0;0m     @Test
+ [0;36m646 |[0;0m     func heartbeat_timeout() async throws {
+ [0;36m647 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m648 |[0;0m         let heartbeatStatuses = LockIsolated<[HeartbeatStatus]>([])
+ [0;36m649 |[0;0m         let s1 = sut.onHeartbeat { status in
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:683:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m681 |[0;0m     @Test(.requiresMainSerialExecutor)
+ [0;36m682 |[0;0m     func redundantConnect_doesNotDropIncomingFrames() async throws {
+ [0;36m683 |[0;0m       try await withMainSerialExecutor {
+     [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m684 |[0;0m         let serverTask = Task { @Sendable [server = server] in
+ [0;36m685 |[0;0m           for await event in server.events {
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/RealtimeTests/RealtimeTests.swift:741:9: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m739 |[0;0m         }
+ [0;36m740 |[0;0m 
+ [0;36m741 |[0;0m         try await channel.broadcast(event: "test", message: ["value": 42])
+     [0;36m|[0;0m         `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m742 |[0;0m 
+ [0;36m743 |[0;0m         let request = try #require(http.requests.last)
+
+[#NoUseUnstructuredThrowingTask]: <https://docs.swift.org/compiler/documentation/diagnostics/no-use-throwing-unstructured-task>
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[1715 / 1849] PostgRESTTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/PostgRESTTests/BuildURLRequestTests.swift:69:13: [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m67 |[0;0m 
+ [0;36m68 |[0;0m           await MainActor.run { [runningTestCase] in
+ [0;36m69 |[0;0m             assertSnapshot(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m70 |[0;0m               of: urlRequest,
+ [0;36m71 |[0;0m               as: .curl,
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1716 / 1849] IntegrationTests-product
+[1717 / 1849] IntegrationTests-product
+[1719 / 1849] IntegrationTests-product
+[1721 / 1849] RealtimeTests-product
+[1723 / 1849] RealtimeTests-product
+[1723 / 1849] IntegrationTests-product
+[1725 / 1849] IntegrationTests-product
+[1726 / 1849] IntegrationTests-product
+[1727 / 1849] IntegrationTests-product
+[1727 / 1849] RealtimeTests-product
+[1730 / 1849] HelpersTests-product
+[1731 / 1849] HelpersTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/MemoryProbeIntegrationTests.swift:198:19: [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m196 |[0;0m         // The caller already holds `data`; the delta is what the SDK adds on top of it.
+[0;36m197 |[0;0m         let data = try Data(contentsOf: fileURL)
+[0;36m198 |[0;0m         try await measure("storage.upload(data:)") {
+    [0;36m|[0;0m                   `- [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m199 |[0;0m           try await storage.from(bucket).upload(path: "o.bin", data: data)
+[0;36m200 |[0;0m         }
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/MemoryProbeIntegrationTests.swift:203:19: [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m201 |[0;0m       case "upload-api-file":
+[0;36m202 |[0;0m         // Storage public API, file URL → raw `HTTPBody(fileURL:)` → URLSession.upload(for:fromFile:).
+[0;36m203 |[0;0m         try await measure("storage.upload(fileURL:)") {
+    [0;36m|[0;0m                   `- [1;33mwarning: [1;39mresult of call to 'measure' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+[0;36m204 |[0;0m           try await storage.from(bucket).upload(path: "o.bin", fileURL: fileURL)
+[0;36m205 |[0;0m         }
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[1733 / 1849] HelpersTests-product
+[1735 / 1849] HelpersTests-product
+[1736 / 1849] PostgRESTTests-product
+[1738 / 1849] PostgRESTTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/HelpersTests/LoggerInterceptorTests.swift:33:10: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m31 |[0;0m   }
+ [0;36m32 |[0;0m 
+ [0;36m33 |[0;0m   struct CapturingLogHandler: LogHandler {
+    [0;36m|[0;0m          `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m34 |[0;0m     let capture: LogCapture
+ [0;36m35 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1740 / 1849] FunctionsTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:90:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m88 |[0;0m     func connectionAndDisconnection() async throws {
+ [0;36m89 |[0;0m       let client = client
+ [0;36m90 |[0;0m       try await withMainSerialExecutor {
+    [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+ [0;36m91 |[0;0m         #expect(client.realtimeV2.status == .disconnected)
+ [0;36m92 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:104:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m102 |[0;0m     func connectionStatusChanges() async throws {
+[0;36m103 |[0;0m       let client = client
+[0;36m104 |[0;0m       try await withMainSerialExecutor {
+    [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m105 |[0;0m         let statuses = LockIsolated<[RealtimeClientStatus]>([])
+[0;36m106 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:130:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m128 |[0;0m       let client = client
+[0;36m129 |[0;0m       let testClock = testClock
+[0;36m130 |[0;0m       try await withMainSerialExecutor {
+    [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m131 |[0;0m         await client.realtimeV2.connect()
+[0;36m132 |[0;0m         #expect(client.realtimeV2.status == .connected)
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:146:7: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m144 |[0;0m     func multipleConnectCalls() async throws {
+[0;36m145 |[0;0m       let client = client
+[0;36m146 |[0;0m       try await withMainSerialExecutor {
+    [0;36m|[0;0m       `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m147 |[0;0m         await client.realtimeV2.connect()
+[0;36m148 |[0;0m         #expect(client.realtimeV2.status == .connected)
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:334:9: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m332 |[0;0m         try await channel.subscribeWithError()
+[0;36m333 |[0;0m 
+[0;36m334 |[0;0m         try await channel.broadcast(event: "event-1", message: ["data": "1"])
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m335 |[0;0m         try await channel.broadcast(event: "event-2", message: ["data": "2"])
+[0;36m336 |[0;0m         try await channel.broadcast(event: "event-1", message: ["data": "3"])
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:335:9: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m333 |[0;0m 
+[0;36m334 |[0;0m         try await channel.broadcast(event: "event-1", message: ["data": "1"])
+[0;36m335 |[0;0m         try await channel.broadcast(event: "event-2", message: ["data": "2"])
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m336 |[0;0m         try await channel.broadcast(event: "event-1", message: ["data": "3"])
+[0;36m337 |[0;0m         try await channel.broadcast(event: "event-2", message: ["data": "4"])
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:336:9: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m334 |[0;0m         try await channel.broadcast(event: "event-1", message: ["data": "1"])
+[0;36m335 |[0;0m         try await channel.broadcast(event: "event-2", message: ["data": "2"])
+[0;36m336 |[0;0m         try await channel.broadcast(event: "event-1", message: ["data": "3"])
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m337 |[0;0m         try await channel.broadcast(event: "event-2", message: ["data": "4"])
+[0;36m338 |[0;0m 
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:337:9: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m335 |[0;0m         try await channel.broadcast(event: "event-2", message: ["data": "2"])
+[0;36m336 |[0;0m         try await channel.broadcast(event: "event-1", message: ["data": "3"])
+[0;36m337 |[0;0m         try await channel.broadcast(event: "event-2", message: ["data": "4"])
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m338 |[0;0m 
+[0;36m339 |[0;0m         let event1 = try await withTimeout(.seconds(5)) {
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/IntegrationTests/RealtimeIntegrationTests.swift:372:9: [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m370 |[0;0m 
+[0;36m371 |[0;0m         // Send broadcast - should not receive it
+[0;36m372 |[0;0m         try await channel.broadcast(event: "test", message: ["data": "test"])
+    [0;36m|[0;0m         `- [1;33mwarning: [1;39mno calls to throwing functions occur within 'try' expression[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker\UnnecessaryEffectMarker]8;;\]
+[0;36m373 |[0;0m 
+[0;36m374 |[0;0m         // Wait a bit
+
+[#UnnecessaryEffectMarker]: <https://docs.swift.org/compiler/documentation/diagnostics/unnecessary-effect-marker>
+[1743 / 1849] IntegrationTests-product
+[1746 / 1849] IntegrationTests-product
+[1747 / 1849] FunctionsTests-product
+[1748 / 1849] DefaultIsolationTests-product
+[1752 / 1849] AuthTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/FunctionsTests/FunctionsClientLoggerTests.swift:25:18: [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m23 |[0;0m   }
+[0;36m24 |[0;0m 
+[0;36m25 |[0;0m   private struct CapturingLogHandler: LogHandler {
+   [0;36m|[0;0m                  `- [1;33mwarning: [1;39mdeprecated default implementation is used to satisfy instance method 'log(event:)' required by protocol 'LogHandler': You should implement this method instead of using the default implementation[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m26 |[0;0m     let capture: MetadataCapture
+[0;36m27 |[0;0m     var metadata: Logging.Logger.Metadata = [:]
+
+Logging.LogHandler.log:3:15: [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m @available(*, deprecated, message: "You should implement this method instead of using the default implementation")
+[0;36m3 |[0;0m   public func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m               `- [1;39mnote: [1;39m'log(event:)' declared here[0;0m
+[0;36m4 |[0;0m 
+
+Logging.LogHandler.log:2:6: [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m1 |[0;0m protocol LogHandler {
+[0;36m2 |[0;0m func log(event: Logging.LogEvent)}
+  [0;36m|[0;0m      `- [1;39mnote: [1;39mrequirement 'log(event:)' declared here[0;0m
+[0;36m3 |[0;0m 
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/FunctionsTests/RequestTests.swift:84:13: [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m82 |[0;0m               return
+ [0;36m83 |[0;0m             #endif
+ [0;36m84 |[0;0m             assertSnapshot(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+ [0;36m85 |[0;0m               of: urlRequest,
+ [0;36m86 |[0;0m               as: .curl,
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1754 / 1849] AuthTests-product
+[1755 / 1849] AuthTests-product
+[1756 / 1849] AuthTests-product
+[1758 / 1849] AuthTests-product
+[1759 / 1849] AuthTests-product
+[1762 / 1849] HelpersTests-product
+[1765 / 1849] SwiftSyntaxMacrosTestSupport
+[1766 / 1849] SupabaseTests-product
+[1773 / 1849]
+[1776 / 1849]
+[1777 / 1849]
+[1780 / 1849] PostgrestMacrosPlugin
+[1782 / 1849]
+[1788 / 1850]
+[1794 / 1851]
+[1801 / 1851] IntegrationTests-product
+[1813 / 1860] PostgrestMacrosPlugin
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/AuthTests/RequestsTests.swift:748:13: [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m746 |[0;0m 
+[0;36m747 |[0;0m           await MainActor.run {
+[0;36m748 |[0;0m             assertSnapshot(
+    [0;36m|[0;0m             `- [1;33mwarning: [1;39m'assertSnapshot(of:as:named:record:timeout:fileID:file:testName:line:column:)' is deprecated: Use overload with 'record: SnapshotTestingConfiguration.Record?'[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration\DeprecatedDeclaration]8;;\]
+[0;36m749 |[0;0m               of: urlRequest, as: ._curl, record: record, file: file, testName: testName, line: line
+[0;36m750 |[0;0m             )
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+[1816 / 1860] PostgrestMacrosPlugin
+[1817 / 1860] FunctionsTests-product
+[1817 / 1860] PostgrestMacrosPlugin
+[1819 / 1860] AuthTests-product
+[1828 / 1870] MacroTesting
+[1828 / 1870] PostgrestMacrosPlugin
+[1836 / 1870] MacroTesting
+[1838 / 1871] MacroTesting
+[1842 / 1873] PostgrestMacros
+[1857 / 1874] PostgrestMacrosTests-product
+[1867 / 1885] PostgrestMacrosTests-product
+[1868 / 1885] PostgrestMacrosTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/PostgrestMacrosTests/TableIntegrationTests.swift:166:23: [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m164 |[0;0m     // `PostgrestKeyedRelation`, so "no key" is a missing conformance rather than an empty array —
+[0;36m165 |[0;0m     // and an empty `on_conflict`, which is a different request, stops being representable.
+[0;36m166 |[0;0m     #expect(Todo.self is any PostgrestKeyedRelation.Type)
+    [0;36m|[0;0m                       `- [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m167 |[0;0m     #expect(IntegrationUserRole.self is any PostgrestKeyedRelation.Type)
+[0;36m168 |[0;0m     #expect(!(IntegrationAuditEvent.self is any PostgrestKeyedRelation.Type))
+
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/PostgrestMacrosTests/TableIntegrationTests.swift:167:38: [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m165 |[0;0m     // and an empty `on_conflict`, which is a different request, stops being representable.
+[0;36m166 |[0;0m     #expect(Todo.self is any PostgrestKeyedRelation.Type)
+[0;36m167 |[0;0m     #expect(Integration[1873 / 1885] PostgrestMacrosTests-product
+UserRole.self is any PostgrestKeyedRelation.Type)
+    [0;36m|[0;0m                                      `- [1;33mwarning: [1;39m'is' test is always true[0;0m
+[0;36m168 |[0;0m     #expect(!(IntegrationAuditEvent.self is any PostgrestKeyedRelation.Type))
+[0;36m169 |[0;0m     #expect(!(IntegrationActiveTodo.self is any PostgrestKeyedRelation.Type))
+[1875 / 1885] PostgrestMacrosTests-product
+[1877 / 1885] PostgrestMacrosTests-product
+/RESEARCH_ROOT/trees/supabase-1428/repair/Tests/AuthTests/AuthClientTests.swift:412:19: [1;33mwarning: [1;39mresult of call to 'assertAuthStateChanges(sut:action:expectedEvents:expectedSessions:timeout:fileID:filePath:line:column:)' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m410 |[0;0m         let sut = makeSUT()
+ [0;36m411 |[0;0m 
+ [0;36m412 |[0;0m         try await assertAuthStateChanges(
+     [0;36m|[0;0m                   `- [1;33mwarning: [1;39mresult of call to 'assertAuthStateChanges(sut:action:expectedEvents:expectedSessions:timeout:fileID:filePath:line:column:)' is unused[0;0m [#]8;;https://docs.swift.org/compiler/documentation/diagnostics/no-usage\NoUsage]8;;\]
+ [0;36m413 |[0;0m           sut: sut,
+ [0;36m414 |[0;0m           action: { try await sut.signInAnonymously() },
+
+[#NoUsage]: <https://docs.swift.org/compiler/documentation/diagnostics/no-usage>
+[1879 / 1885] AuthTests-product
+[1881 / 1885] AuthTests-product
+[1883 / 1885] AuthTests-product
+Build complete! (67,59 secs)
+
+[exit=0 timed_out=False seconds=77.77]
+

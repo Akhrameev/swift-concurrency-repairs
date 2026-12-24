@@ -1,0 +1,18 @@
+$ swift test --skip-build --filter staleSubscribeFailureLeavesReplacementSubscribeUntouched
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite RealtimeChannelSubscriptionTests started.
+􀟈  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() started.
+􀢄  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() recorded an issue at RealtimeChannelSubscriptionTests.swift:285:9: Expectation failed: await channel.status == .subscribing
+􀄵  await channel.status == .subscribing → <not evaluated>
+􀢄  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() failed after 0.015 seconds with 1 issue.
+􀄵  /// Issue #1556: the first subscribe is cancelled by a reset while a newer attempt has already
+􀄵  /// joined. Its failure must leave the newer attempt's state and `joinRef` alone.
+􀢄  Suite RealtimeChannelSubscriptionTests failed after 0.016 seconds with 1 issue.
+􀢄  Test run with 1 test in 1 suite failed after 0.016 seconds with 1 issue.
+Note: Some test targets reported failures:
+  - RealtimeTests (Swift Testing)
+
+[exit=1 timed_out=False seconds=3.61]
+

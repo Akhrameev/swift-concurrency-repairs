@@ -1,0 +1,9 @@
+date_utc: 2026-12-24T18:01:02Z
+sw_vers: ProductName:		macOS | ProductVersion:		26.6.2 | BuildVersion:		25G83
+xcodebuild: Xcode 27.2 | Build version 27B52
+swift: swift-driver version: 1.168.6 Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1) | Target: arm64-apple-macosx26.0
+uname: Darwin 25.6.0 arm64
+hw.model: MacBookPro18,2
+cpu: Apple M1 Max
+hw.memsize: 34359738368
+git: git version 2.54.0 (Apple Git-157)

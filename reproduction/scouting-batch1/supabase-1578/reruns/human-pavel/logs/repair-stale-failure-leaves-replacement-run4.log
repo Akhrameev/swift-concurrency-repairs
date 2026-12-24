@@ -1,0 +1,12 @@
+$ swift test --skip-build --filter staleSubscribeFailureLeavesReplacementSubscribeUntouched
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Suite RealtimeChannelSubscriptionTests started.
+􀟈  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() started.
+􁁛  Test staleSubscribeFailureLeavesReplacementSubscribeUntouched() passed after 0.016 seconds.
+􁁛  Suite RealtimeChannelSubscriptionTests passed after 0.016 seconds.
+􁁛  Test run with 1 test in 1 suite passed after 0.016 seconds.
+
+[exit=0 timed_out=False seconds=4.03]
+

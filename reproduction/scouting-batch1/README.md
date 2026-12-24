@@ -10,6 +10,8 @@ Three scouting candidates from `SCOUTING.md`, each replayed on the faulty parent
 
 These are candidates for illustrative cases I05 (#1578) and I06 (#177) in v1.2. They are outside the targeted sample and the 29-family denominator. Promotion into the report, and review by the second author, happen on the `v1.2` branch, not here.
 
+I05 and I06 were independently rerun by Pavel Akhrameev (second author), 24 December 2026: `supabase-1578/reruns/human-pavel/` and `service-lifecycle-177/reruns/human-pavel/`. Every outcome and failure line matches Ehsan's run. The negative result (supabase-1428) was also rerun for completeness, `supabase-1428/reruns/human-pavel/`; same outcome and failing line, not going into the report.
+
 ## Rules the runner enforces
 
 - Each revision is exported with `git archive`; no checkout is modified. No production source is changed.
